@@ -216,7 +216,7 @@ export default function GoogleAccountAndroidGuidePage() {
       name: "モバイル一番",
       url: "https://www.mobile-ichiban.com/",
       slug: "mobile-ichiban",
-      date: "2026年10月22日",
+      date: "2026年11月29日",
       value:
         "利用者側でGoogleアカウント（およびApple ID・iCloud）のサインアウトと端末本体のリセットを行うよう求めています。初期化忘れ等で不測の事態が起きても責任を負いかねる旨を記載しています。",
     },
