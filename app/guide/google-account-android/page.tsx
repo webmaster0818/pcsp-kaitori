@@ -248,7 +248,7 @@ export default function GoogleAccountAndroidGuidePage() {
       name: "Apple Trade In",
       url: "https://www.apple.com/jp/shop/trade-in",
       slug: "apple-trade-in",
-      date: "2026年10月22日",
+      date: "2026年11月30日",
       value:
         "Androidについて、アカウントからサインアウトしないと下取りできなくなる場合があると案内しています（Apple製品以外も下取り対象に含む公式プログラムのため、Android端末にも言及があります）。",
     },
