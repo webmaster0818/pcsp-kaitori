@@ -223,6 +223,7 @@ export default function MacbookProPage() {
             {[
               { href: "/mac/", label: "Mac・MacBookの買取", desc: "Macを扱う掲載サービスの条件比較" },
               { href: "/mac/macbook-air/", label: "MacBook Airの買取", desc: "IntelとApple siliconの見分け方と色ごとの価格行" },
+              { href: "/mac/imac/", label: "iMacの買取", desc: "年式ごとの最終対応macOSとデスクトップの付属品" },
               { href: "/tablet/ipad-pro/", label: "iPad Proの買取", desc: "Mac買取ネットのiPad Pro価格表の読み方" },
               { href: "/kaitori/mac-kaitori-net/", label: "Mac買取ネットの一次確認情報", desc: "送料・返送料・入金・データ消去" },
               { href: "/kaitori/apple-trade-in/", label: "Apple Trade Inの一次確認情報", desc: "下取りの流れと条件" },

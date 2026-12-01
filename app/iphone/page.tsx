@@ -76,6 +76,7 @@ export default function IphonePage() {
       ]}
       guides={[
         { href: "/iphone/kaitori-kakaku/", label: "iPhoneの買取価格の調べ方", desc: "6社の公式の価格表示・状態ランク・バッテリーによる減額の条件" },
+        { href: "/iphone/iphone-air/", label: "iPhone Airの買取", desc: "eSIMのみの端末を売る前の手順と、各社の価格の示し方" },
         { href: "/guide/data-shokyo/", label: "売却前のデータ消去手順", desc: "iPhoneのバックアップ・サインアウト・初期化の順番" },
         { href: "/guide/activation-lock/", label: "アクティベーションロックと「探す」の解除", desc: "「探す」の解除と遠隔削除の方法" },
         { href: "/guide/osaifu-keitai/", label: "ウォレット・電子マネーの移行手順", desc: "交通系ICなどを初期化前に移す順番" },

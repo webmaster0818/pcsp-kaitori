@@ -297,6 +297,8 @@ export default function IphoneKaitoriKakakuPage() {
               { href: "/situation/kowareta/", label: "壊れた・起動しないスマホの売却", desc: "画面割れ・水没・バッテリー劣化の場合" },
               { href: "/guide/sumaho-jumyou/", label: "スマホの寿命と買い替えの目安", desc: "平均使用年数とバッテリーの設計上の目安" },
               { href: "/tablet/ipad-pro/", label: "iPad Proの買取", desc: "Wi-Fi・Cellular・キャリア別の価格表と減額の条件" },
+              { href: "/iphone/iphone-air/", label: "iPhone Airの買取", desc: "eSIMのみの端末を売る前の手順" },
+              { href: "/tablet/kaitori-kakaku/", label: "iPadの買取価格の調べ方", desc: "4シリーズの価格表の内訳と各社の価格の示し方" },
             ].map((g) => (
               <li key={g.href}>
                 <Link href={g.href} className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
