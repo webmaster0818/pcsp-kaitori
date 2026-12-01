@@ -61,6 +61,7 @@ export default function SiteFooter() {
               { href: "/guide/honnin-kakunin/", label: "買取で本人確認が必要な理由" },
               { href: "/guide/shitadori-hikaku/", label: "スマホの下取りと買取の違い" },
               { href: "/guide/takuhai-nagare/", label: "宅配買取の流れと梱包方法" },
+              { href: "/guide/sumaho-jumyou/", label: "スマホの寿命と買い替えの目安" },
               { href: "/situation/kowareta/", label: "壊れた・起動しない端末の売却" },
               { href: "/situation/houjin/", label: "法人のPC・スマホの一括処分・買取" },
             ]}

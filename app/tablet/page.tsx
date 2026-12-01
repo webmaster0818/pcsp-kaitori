@@ -64,6 +64,7 @@ export default function TabletPage() {
         },
       ]}
       guides={[
+        { href: "/tablet/ipad-pro/", label: "iPad Proの買取", desc: "Wi-Fi・Cellular・キャリア・ガラスの種類で分かれる価格表と減額の条件" },
         { href: "/guide/data-shokyo/", label: "売却前のデータ消去手順", desc: "iPad・Androidタブレットの初期化手順" },
         { href: "/guide/activation-lock/", label: "アクティベーションロックと「探す」の解除", desc: "「探す」の解除と遠隔削除" },
         { href: "/guide/shitadori-hikaku/", label: "スマホの下取りと買取の違い", desc: "Apple Trade Inと買取店の違い" },
