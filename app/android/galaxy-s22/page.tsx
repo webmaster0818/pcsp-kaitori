@@ -241,6 +241,7 @@ export default function GalaxyS22Page() {
               { href: "/android/", label: "Androidスマホの買取", desc: "メーカーごとの準備と宅配買取サービスの条件" },
               { href: "/android/kaitori-kakaku/", label: "スマホの買取価格の調べ方", desc: "Androidを含む4社の価格表示と減額の条件" },
               { href: "/android/oppo-reno9-a/", label: "OPPO Reno9 Aの買取", desc: "A301OP・CPH2523の型番と売る前の準備" },
+              { href: "/android/xperia-5-iv/", label: "Xperia 5 IVの買取", desc: "同じ型番XQ-CQ44でも容量で分かれる価格の行" },
               { href: "/guide/google-account-android/", label: "Googleアカウントの削除", desc: "Androidを初期化する前の手順" },
               { href: "/guide/activation-lock/", label: "端末保護機能（FRP）とロックの解除", desc: "アカウントに紐付くロックの解除方法" },
               { href: "/situation/kowareta/", label: "壊れた・起動しない端末の売り方", desc: "故障品の売り方と処分先" },

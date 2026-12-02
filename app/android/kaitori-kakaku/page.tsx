@@ -239,6 +239,9 @@ export default function AndroidKaitoriKakakuPage() {
               { href: "/iphone/kaitori-kakaku/", label: "iPhoneの買取価格の調べ方", desc: "6社の価格表示と状態ランク・バッテリーの条件" },
               { href: "/android/galaxy-s22/", label: "Galaxy S22の買取", desc: "SC-51C・SCG13の型番と各社の価格の示し方" },
               { href: "/android/oppo-reno9-a/", label: "OPPO Reno9 Aの買取", desc: "A301OP・CPH2523の型番と売る前の準備" },
+              { href: "/android/xperia-5-iv/", label: "Xperia 5 IVの買取", desc: "同じ型番XQ-CQ44でも容量で分かれる価格の行" },
+              { href: "/android/aquos-wish2/", label: "AQUOS wish2の買取", desc: "SH-51C・SHG08・A204SHの3型番と修理受付" },
+              { href: "/android/oppo-reno7-a/", label: "OPPO Reno7 Aの買取", desc: "価格を掲載している会社とSIMスロットの違い" },
               { href: "/guide/google-account-android/", label: "Googleアカウントの削除", desc: "Androidを初期化する前の手順" },
               { href: "/guide/osaifu-keitai/", label: "おサイフケータイ・電子マネーの移行手順", desc: "初期化前に済ませる手続き" },
             ].map((g) => (

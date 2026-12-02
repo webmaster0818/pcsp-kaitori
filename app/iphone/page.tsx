@@ -26,7 +26,7 @@ export default function IphonePage() {
           label: `${m.name}の売却前の確認事項`,
           desc: m.summary,
         })),
-        note: "※ 上記以外の世代（iPhone 11・X・XS・XR・8・7など）も、掲載社の機種一覧には掲載されています。世代別ページを用意していない機種については、本ページの判断ポイントと各社の一次確認情報のページをご覧ください。買取価格は機種・状態・時期により大きく変動するため、当サイトでは金額・相場の数値を掲載しておりません。",
+        note: "※ 上記以外の世代（iPhone XR・XS Max・7など）も、掲載社の機種一覧には掲載されています。世代別ページを用意していない機種については、本ページの判断ポイントと各社の一次確認情報のページをご覧ください。買取価格は機種・状態・時期により大きく変動するため、当サイトでは金額・相場の数値を掲載しておりません。",
       }}
       points={[
         {
@@ -79,6 +79,8 @@ export default function IphonePage() {
         { href: "/iphone/iphone-air/", label: "iPhone Airの買取", desc: "eSIMのみの端末を売る前の手順と、各社の価格の示し方" },
         { href: "/iphone/iphone-17/", label: "iPhone 17の買取", desc: "17・17 Pro・17 Pro Max・17eの見分け方と、価格を分ける条件" },
         { href: "/iphone/iphone-x/", label: "iPhone Xの買取", desc: "SIMロック解除の有無で分かれる価格帯と売る前の確認事項" },
+        { href: "/iphone/iphone-11/", label: "iPhone 11の買取", desc: "64GBだけ分かれる未使用の金額と、11 Proとの扱いの違い" },
+        { href: "/iphone/iphone-xs/", label: "iPhone XSの買取", desc: "X・XS Max・XRとの見分け方と、SIMロックで分かれる行" },
         { href: "/iphone/iphone-8/", label: "iPhone 8の買取", desc: "容量・SIMロックで分かれる行と、下取り・修理の扱い" },
         { href: "/iphone/youryou-kakunin/", label: "iPhoneの空き容量を確認する方法", desc: "本体容量・iCloudとの違いと機種別の容量一覧" },
         { href: "/guide/data-shokyo/", label: "売却前のデータ消去手順", desc: "iPhoneのバックアップ・サインアウト・初期化の順番" },
