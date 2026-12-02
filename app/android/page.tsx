@@ -64,6 +64,9 @@ export default function AndroidPage() {
         },
       ]}
       guides={[
+        { href: "/android/kaitori-kakaku/", label: "スマホの買取価格の調べ方", desc: "Androidを含む4社の価格表示と減額・買取対象外の条件" },
+        { href: "/android/galaxy-s22/", label: "Galaxy S22の買取", desc: "SC-51C・SCG13とS22 Ultraの見分け方" },
+        { href: "/android/oppo-reno9-a/", label: "OPPO Reno9 Aの買取", desc: "ワイモバイル版A301OPとSIMフリー版CPH2523の違い" },
         { href: "/guide/data-shokyo/", label: "売却前のデータ消去手順", desc: "Androidのアカウント削除と初期化の順番" },
         { href: "/guide/activation-lock/", label: "端末保護機能（FRP）とロックの解除", desc: "Googleアカウントに紐付くロックの解除方法" },
         { href: "/guide/osaifu-keitai/", label: "おサイフケータイ・電子マネーの移行手順", desc: "初期化前に済ませる手続きの順番" },

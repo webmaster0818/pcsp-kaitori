@@ -298,6 +298,9 @@ export default function IphoneKaitoriKakakuPage() {
               { href: "/guide/sumaho-jumyou/", label: "スマホの寿命と買い替えの目安", desc: "平均使用年数とバッテリーの設計上の目安" },
               { href: "/tablet/ipad-pro/", label: "iPad Proの買取", desc: "Wi-Fi・Cellular・キャリア別の価格表と減額の条件" },
               { href: "/iphone/iphone-air/", label: "iPhone Airの買取", desc: "eSIMのみの端末を売る前の手順" },
+              { href: "/iphone/iphone-17/", label: "iPhone 17の買取", desc: "4機種の見分け方と、価格を分ける条件" },
+              { href: "/iphone/iphone-x/", label: "iPhone Xの買取", desc: "SIMロック解除の有無で分かれる価格帯" },
+              { href: "/android/kaitori-kakaku/", label: "スマホ（Android）の買取価格の調べ方", desc: "Androidを含む4社の価格表示と減額の条件" },
               { href: "/tablet/kaitori-kakaku/", label: "iPadの買取価格の調べ方", desc: "4シリーズの価格表の内訳と各社の価格の示し方" },
             ].map((g) => (
               <li key={g.href}>
