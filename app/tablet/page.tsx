@@ -64,6 +64,7 @@ export default function TabletPage() {
         },
       ]}
       guides={[
+        { href: "/pc/surface/", label: "Surfaceの買取", desc: "Windows 11対象モデルと更新の終了日" },
         { href: "/tablet/kaitori-kakaku/", label: "iPadの買取価格の調べ方", desc: "4シリーズの価格表の内訳と各社の価格の示し方・最新機種の掲載状況" },
         { href: "/tablet/ipad-pro/", label: "iPad Proの買取", desc: "Wi-Fi・Cellular・キャリア・ガラスの種類で分かれる価格表と減額の条件" },
         { href: "/tablet/ipad-air/", label: "iPad Airの買取", desc: "11インチ／13インチの見分け方と、買取店ごとの価格ページの掲載範囲" },

@@ -19,11 +19,12 @@ export default function MacPage() {
       intro="MacBook Air・MacBook Pro・iMac・Mac mini・Mac Studioは、モデルの世代とチップ（Intel／Apple silicon）、メモリ・ストレージ構成で買取条件が細かく分かれます。Macを専門に扱う買取サービスという選択肢もあり、モデルの特定や構成の確認に精通した体制を掲げている場合があります。本ページでは、Macの売却前に確認したい一般的な判断ポイントと、掲載サービスの公式サイトで確認した条件をご説明します。"
       models={{
         title: "モデル別の確認事項",
-        lead: "MacBook ProとMacBook Airは、年式・チップ・画面サイズ・色で買取店の価格表の行が分かれます。モデルの特定方法と、Mac専門の買取サービスの価格表・状態ランクの読み方を、モデル別のページで整理しています（2026年12月1日確認）。",
+        lead: "MacBook・iMac・Mac miniは、年式・チップ・画面サイズ・構成などで買取店の価格表の行が分かれます。モデルの特定方法と、Mac専門の買取サービスの価格表・状態ランクの読み方を、モデル別のページで整理しています（確認日は各ページに記載）。",
         items: [
           { href: "/mac/macbook-pro/", label: "MacBook Proの買取", desc: "モデルの特定、状態ランクと付属品による減額、価格表の読み方" },
           { href: "/mac/macbook-air/", label: "MacBook Airの買取", desc: "IntelとApple siliconの見分け方、色ごとの価格行と状態ランク" },
           { href: "/mac/imac/", label: "iMacの買取", desc: "年式ごとの最終対応macOS、キーボード・マウスの欠品と画面の状態" },
+          { href: "/mac/mac-mini/", label: "Mac miniの買取", desc: "部品番号で確かめる年式、最終対応macOSと価格表の掲載範囲" },
         ],
         note: "※ 当サイトでは機種ごとの買取価格は掲載しておりません。",
       }}

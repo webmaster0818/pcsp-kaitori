@@ -79,6 +79,8 @@ export default function IphonePage() {
         { href: "/iphone/iphone-air/", label: "iPhone Airの買取", desc: "eSIMのみの端末を売る前の手順と、各社の価格の示し方" },
         { href: "/iphone/iphone-17/", label: "iPhone 17の買取", desc: "17・17 Pro・17 Pro Max・17eの見分け方と、価格を分ける条件" },
         { href: "/iphone/iphone-x/", label: "iPhone Xの買取", desc: "SIMロック解除の有無で分かれる価格帯と売る前の確認事項" },
+        { href: "/iphone/iphone-8/", label: "iPhone 8の買取", desc: "容量・SIMロックで分かれる行と、下取り・修理の扱い" },
+        { href: "/iphone/youryou-kakunin/", label: "iPhoneの空き容量を確認する方法", desc: "本体容量・iCloudとの違いと機種別の容量一覧" },
         { href: "/guide/data-shokyo/", label: "売却前のデータ消去手順", desc: "iPhoneのバックアップ・サインアウト・初期化の順番" },
         { href: "/guide/activation-lock/", label: "アクティベーションロックと「探す」の解除", desc: "「探す」の解除と遠隔削除の方法" },
         { href: "/guide/osaifu-keitai/", label: "ウォレット・電子マネーの移行手順", desc: "交通系ICなどを初期化前に移す順番" },
