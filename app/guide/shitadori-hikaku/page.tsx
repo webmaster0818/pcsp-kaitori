@@ -166,6 +166,11 @@ export default function ShitadoriHikakuGuidePage() {
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
           スマホは下取りと買取のどちらが得か｜キャリア下取り・Apple Trade In・買取店の違い
         </h1>
+        <p className="mt-5 max-w-3xl border-l-4 border-vermilion bg-chalk-warm px-4 py-3 text-sm leading-loose text-steel-800">
+          このページは「下取りと買取のどちらを選ぶか」を決めるための比較ページです。下取りそのもののメリット・デメリット（手間・受け取り方・期限・キャンセル・データ消去の責任）を携帯電話会社の公式記載にもとづいて詳しく知りたい方は、
+          <Link href="/guide/shitadori-merit-demerit/" className="text-vermilion underline underline-offset-4">下取りのメリット・デメリット</Link>
+          のページをご覧ください。
+        </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           使わなくなったスマホの手放し方には、携帯電話会社の下取り、Apple Trade In、買取店への売却という3つの選択肢があります。いずれも古い端末を渡して対価を得る点は共通していますが、還元の形、機種変更との関係、端末の状態に対する評価は大きく異なります。本ページでは、3つの仕組みの違い、いずれが適しているかの判断材料、残債や返却プログラムといった見落としやすい注意点を、一般的な知識として整理しています。具体的な金額や還元額は変動が大きいため掲載せず、判断の考え方に絞って解説します。
         </p>

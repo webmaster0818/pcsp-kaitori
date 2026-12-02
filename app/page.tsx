@@ -119,6 +119,47 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Chromebook */}
+      <section id="chromebook" className="mx-auto max-w-site px-4 pt-14 md:pt-20">
+        <p className="kicker mb-3">CHROMEBOOK</p>
+        <h2 className="section-title mb-4">Chromebook（クロームブック）を買い取る業者</h2>
+        <p className="max-w-3xl text-sm leading-loose text-steel-600">
+          Chromebook は Windows PC・Mac とは別扱いにしている買取業者があり、PC の買取対象に入っていても受け付けないことがあります。2026年12月2日に各社公式サイトで確認した結果は次のとおりです（掲載30サービスのうち、公式に Chromebook の記載があった業者のみ）。
+        </p>
+        <div className="mt-6 max-w-3xl overflow-x-auto">
+          <table className="w-full border-collapse text-sm">
+            <thead>
+              <tr className="border-b border-steel-300 text-left">
+                <th className="py-2 pr-4 font-display">業者</th>
+                <th className="py-2 pr-4 font-display">Chromebook</th>
+                <th className="py-2 font-display">公式の記載（出典）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-chalk-line align-top">
+                <td className="py-3 pr-4"><Link href="/kaitori/hardoff/" className="text-vermilion underline">ハードオフ宅配買取</Link></td>
+                <td className="py-3 pr-4">買取対象</td>
+                <td className="py-3 text-steel-600">
+                  宅配買取ページの「タブレット・スマホ」欄の「以下のカテゴリーも買取できます」に Chromebook を掲載（
+                  <a href="https://takuhai-kaitori.hardoff.co.jp/" rel="nofollow noopener" target="_blank" className="underline">ハードオフ宅配買取 公式</a>）
+                </td>
+              </tr>
+              <tr className="border-b border-chalk-line align-top">
+                <td className="py-3 pr-4"><Link href="/kaitori/dospara-kaitori/" className="text-vermilion underline">ドスパラ中古買取</Link></td>
+                <td className="py-3 pr-4">買取対象外</td>
+                <td className="py-3 text-steel-600">
+                  「スマートフォン・タブレット・スマートウォッチ 買取対象外商品」に Chromebook（クロームブック）を掲載（
+                  <a href="https://www.dospara.co.jp/support/spr_kaitori-guarantee.html" rel="nofollow noopener" target="_blank" className="underline">ドスパラ 買取保証・対象外商品</a>）
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-4 max-w-3xl text-xs leading-relaxed text-steel-500">
+          上記以外の業者は、公式サイトで Chromebook の可否を確認できませんでした。申し込む前に各社の買取対象をご確認ください。Windows PC・Mac も含めたパソコンの売り方は <Link href="/pc/" className="text-vermilion underline">パソコンの買取比較</Link> にまとめています。
+        </p>
+      </section>
+
       {/* カテゴリ導線 */}
       <section className="mx-auto max-w-site px-4 py-16 md:py-24">
         <p className="kicker mb-3">CATEGORY</p>
