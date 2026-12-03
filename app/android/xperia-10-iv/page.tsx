@@ -186,6 +186,7 @@ const faqs = [
 ];
 
 const related = [
+  { "href": "/android/xperia/", "label": "Xperiaの買取", "desc": "シリーズ別の価格一覧397件とドコモ版の修理受付" },
   {
     "href": "/android/xperia-5-iv/",
     "label": "Xperia 5 IVの買取",

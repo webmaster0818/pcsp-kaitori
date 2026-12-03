@@ -65,6 +65,11 @@ export default function AndroidPage() {
       ]}
       guides={[
         { href: "/android/kaitori-kakaku/", label: "スマホの買取価格の調べ方", desc: "Androidを含む4社の価格表示と減額・買取対象外の条件" },
+        { href: "/android/xperia/", label: "Xperiaの買取", desc: "シリーズ別の価格一覧397件とドコモ版の修理受付" },
+        { href: "/android/oppo/", label: "OPPOの買取", desc: "価格一覧165件のシリーズ別内訳とワイモバイル版の違い" },
+        { href: "/android/aquos-r8/", label: "AQUOS R8・R8 proの買取", desc: "SH-52D・SH-R80とR8 proで分かれる価格の行" },
+        { href: "/android/xperia-1-v/", label: "Xperia 1 Vの買取", desc: "キャリア版256GBとSIMフリー版512GBの価格の行" },
+        { href: "/android/galaxy-z-fold6/", label: "Galaxy Z Fold6の買取", desc: "容量・型番の価格の行と「画面割れ」の行" },
         { href: "/android/pixel-9/", label: "Pixel 9の買取", desc: "シリーズ5機種の見分け方と価格一覧125件の内訳" },
         { href: "/android/galaxy-s24/", label: "Galaxy S24の買取", desc: "SC-51E・SCG25・SM-S921Qで分かれる価格の行" },
         { href: "/android/galaxy-s23-ultra/", label: "Galaxy S23 Ultraの買取", desc: "容量で分かれる価格の行とS23・S23 FEとの型番の違い" },

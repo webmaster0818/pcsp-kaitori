@@ -181,6 +181,7 @@ const faqs = [
 ];
 
 const related = [
+  { "href": "/android/aquos-r8/", "label": "AQUOS R8の買取", "desc": "SH-52D・SH-R80とR8 proで分かれる価格の行" },
   {
     "href": "/android/aquos-sense9/",
     "label": "AQUOS sense9の買取",

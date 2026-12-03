@@ -180,6 +180,8 @@ const faqs = [
 ];
 
 const related = [
+  { "href": "/android/xperia/", "label": "Xperiaの買取", "desc": "シリーズ別の価格一覧397件とドコモ版の修理受付" },
+  { "href": "/android/xperia-1-v/", "label": "Xperia 1 Vの買取", "desc": "キャリア版256GBとSIMフリー版512GBの価格の行" },
   {
     "href": "/android/xperia-10-iv/",
     "label": "Xperia 10 IVの買取",

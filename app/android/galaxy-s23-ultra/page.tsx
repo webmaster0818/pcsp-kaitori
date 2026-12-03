@@ -191,6 +191,7 @@ const faqs = [
 ];
 
 const related = [
+  { "href": "/android/galaxy-z-fold6/", "label": "Galaxy Z Fold6の買取", "desc": "容量・型番の価格の行と「画面割れ」の行" },
   {
     "href": "/android/galaxy-s24/",
     "label": "Galaxy S24の買取",

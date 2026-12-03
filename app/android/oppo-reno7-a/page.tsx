@@ -183,6 +183,7 @@ const faqs = [
 ];
 
 const related = [
+  { "href": "/android/oppo/", "label": "OPPOの買取", "desc": "価格一覧165件のシリーズ別内訳とワイモバイル版の違い" },
   {
     "href": "/android/aquos-wish2/",
     "label": "AQUOS wish2の買取",

@@ -233,6 +233,7 @@ export default function OppoReno9aPage() {
           <h2 className="section-title mb-6">関連ページ</h2>
           <ul className="grid gap-3 text-sm md:grid-cols-2">
             {[
+              { "href": "/android/oppo/", "label": "OPPOの買取", "desc": "価格一覧165件のシリーズ別内訳とワイモバイル版の違い" },
               { href: "/android/", label: "Androidスマホの買取", desc: "メーカーごとの準備と宅配買取サービスの条件" },
               { href: "/android/kaitori-kakaku/", label: "スマホの買取価格の調べ方", desc: "Androidを含む4社の価格表示と減額の条件" },
               { href: "/android/galaxy-s22/", label: "Galaxy S22の買取", desc: "SC-51C・SCG13の型番と各社の価格の示し方" },
