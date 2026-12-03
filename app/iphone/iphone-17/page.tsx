@@ -230,6 +230,7 @@ export default function Iphone17Page() {
           <ul className="grid gap-3 text-sm md:grid-cols-2">
             {[
               { href: "/iphone/", label: "iPhoneの買取", desc: "世代別の確認事項と宅配買取サービスの条件" },
+              { href: "/iphone/iphone-18/", label: "iPhone 18 Pro・Pro Maxの買取", desc: "モデル番号の見分け方と、未使用と中古の差" },
               { href: "/iphone/kaitori-kakaku/", label: "iPhoneの買取価格の調べ方", desc: "6社の価格表示と状態ランク・バッテリーの条件" },
               { href: "/iphone/iphone-air/", label: "iPhone Airの買取", desc: "eSIMのみの端末を売る前の手順" },
               { href: "/iphone/iphone-16/", label: "iPhone 16を売る前の確認事項", desc: "16eとの取り違え・残債・初期化" },

@@ -76,6 +76,8 @@ export default function IphonePage() {
       ]}
       guides={[
         { href: "/iphone/kaitori-kakaku/", label: "iPhoneの買取価格の調べ方", desc: "6社の公式の価格表示・状態ランク・バッテリーによる減額の条件" },
+        { href: "/iphone/iphone-18/", label: "iPhone 18 Pro・Pro Maxの買取", desc: "A3713・A3716の見分け方と、未使用と中古の差" },
+        { href: "/iphone/iphone-duo/", label: "iPhone Duoの買取", desc: "モデル番号A3719と折りたたみ端末を売る前の確認" },
         { href: "/iphone/iphone-air/", label: "iPhone Airの買取", desc: "eSIMのみの端末を売る前の手順と、各社の価格の示し方" },
         { href: "/iphone/iphone-17/", label: "iPhone 17の買取", desc: "17・17 Pro・17 Pro Max・17eの見分け方と、価格を分ける条件" },
         { href: "/iphone/iphone-x/", label: "iPhone Xの買取", desc: "SIMロック解除の有無で分かれる価格帯と売る前の確認事項" },

@@ -180,6 +180,11 @@ const related = [
     "desc": "同じ型番XQ-CQ44でも容量で分かれる価格の行"
   },
   {
+    "href": "/android/aquos-sense9/",
+    "label": "AQUOS sense9の買取",
+    "desc": "4つの型番と容量の違い"
+  },
+  {
     "href": "/android/",
     "label": "Androidスマホの買取",
     "desc": "メーカーごとの準備と宅配買取サービスの条件"
