@@ -192,6 +192,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/aquos-sense8/",
+    "label": "AQUOS sense8の買取",
+    "desc": "3つの型番と修理受付・Android 16対応"
+  },
+  {
     "href": "/android/aquos-wish2/",
     "label": "AQUOS wish2の買取",
     "desc": "SH-51C・SHG08・A204SHの3型番"

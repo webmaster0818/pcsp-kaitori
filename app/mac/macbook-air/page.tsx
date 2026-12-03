@@ -222,6 +222,7 @@ export default function MacbookAirPage() {
           <ul className="grid gap-3 text-sm md:grid-cols-2">
             {[
               { href: "/mac/", label: "Mac・MacBookの買取", desc: "Macを扱う掲載サービスの条件比較" },
+              { href: "/mac/macbook-neo/", label: "MacBook Neoの買取", desc: "部品番号と容量の見分け方" },
               { href: "/mac/macbook-pro/", label: "MacBook Proの買取", desc: "モデルの特定と価格表の上限金額の読み方" },
               { href: "/kaitori/mac-kaitori-net/", label: "Mac買取ネットの一次確認情報", desc: "送料・返送料・入金・データ消去" },
               { href: "/kaitori/apple-trade-in/", label: "Apple Trade Inの一次確認情報", desc: "下取りの流れと条件" },

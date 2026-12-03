@@ -199,6 +199,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/galaxy-s23-ultra/",
+    "label": "Galaxy S23 Ultraの買取",
+    "desc": "容量で分かれる価格の行"
+  },
+  {
     "href": "/android/galaxy-s22/",
     "label": "Galaxy S22の買取",
     "desc": "SC-51C・SCG13とS22 Ultraの見分け方"

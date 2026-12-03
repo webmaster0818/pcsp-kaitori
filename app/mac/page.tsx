@@ -23,6 +23,7 @@ export default function MacPage() {
         items: [
           { href: "/mac/macbook-pro/", label: "MacBook Proの買取", desc: "モデルの特定、状態ランクと付属品による減額、価格表の読み方" },
           { href: "/mac/macbook-air/", label: "MacBook Airの買取", desc: "IntelとApple siliconの見分け方、色ごとの価格行と状態ランク" },
+          { href: "/mac/macbook-neo/", label: "MacBook Neoの買取", desc: "部品番号8種と256GB・512GBの見分け方、付属品の条件" },
           { href: "/mac/imac/", label: "iMacの買取", desc: "年式ごとの最終対応macOS、キーボード・マウスの欠品と画面の状態" },
           { href: "/mac/mac-mini/", label: "Mac miniの買取", desc: "部品番号で確かめる年式、最終対応macOSと価格表の掲載範囲" },
         ],

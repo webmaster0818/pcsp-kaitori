@@ -181,6 +181,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/xperia-10-iv/",
+    "label": "Xperia 10 IVの買取",
+    "desc": "XQ-CC44とキャリア版で分かれる価格の行"
+  },
+  {
     "href": "/android/aquos-wish2/",
     "label": "AQUOS wish2の買取",
     "desc": "3つの型番と修理受付の終了予定"
