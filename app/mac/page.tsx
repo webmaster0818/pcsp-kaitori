@@ -77,6 +77,7 @@ export default function MacPage() {
       ]}
       guides={[
         { href: "/guide/data-shokyo/", label: "売却前のデータ消去手順", desc: "Macのサインアウトと消去の順番" },
+        { href: "/guide/apple-seihin/", label: "Apple製品の買取", desc: "iPhone・iPad・Macを受け付ける窓口とApple Trade Inの条件" },
         { href: "/guide/activation-lock/", label: "アクティベーションロックと「探す」の解除", desc: "「Macを探す」の解除と遠隔削除" },
         { href: "/situation/houjin/", label: "法人のPC・スマホの処分・買取とデータ消去証明", desc: "MDM解除とデータ消去証明の確認事項" },
         { href: "/guide/takuhai-nagare/", label: "宅配買取の流れと梱包方法", desc: "ノートPCの梱包と発送時の注意点" },

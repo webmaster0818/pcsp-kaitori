@@ -241,6 +241,7 @@ export default function AndroidKaitoriKakakuPage() {
               { href: "/android/oppo-reno9-a/", label: "OPPO Reno9 Aの買取", desc: "A301OP・CPH2523の型番と売る前の準備" },
               { href: "/android/xperia-5-iv/", label: "Xperia 5 IVの買取", desc: "同じ型番XQ-CQ44でも容量で分かれる価格の行" },
               { href: "/android/pixel-9/", label: "Pixel 9の買取", desc: "シリーズ5機種の見分け方" },
+              { href: "/android/freetel/", label: "FREETEL（フリーテル）の買取", desc: "価格一覧38件の機種別内訳と型番で行を選ぶ方法" },
               { href: "/android/aquos-wish2/", label: "AQUOS wish2の買取", desc: "SH-51C・SHG08・A204SHの3型番と修理受付" },
               { href: "/android/oppo-reno7-a/", label: "OPPO Reno7 Aの買取", desc: "価格を掲載している会社とSIMスロットの違い" },
               { href: "/guide/google-account-android/", label: "Googleアカウントの削除", desc: "Androidを初期化する前の手順" },
