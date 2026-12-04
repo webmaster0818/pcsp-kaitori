@@ -181,6 +181,7 @@ const faqs = [
 ];
 
 const related = [
+  { "href": "/android/pixel-7a/", "label": "Google Pixel 7aの買取", "desc": "キャリア版とSIMフリー版で分かれる価格の行" },
   {
     "href": "/android/galaxy-s24/",
     "label": "Galaxy S24の買取",

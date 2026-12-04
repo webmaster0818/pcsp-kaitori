@@ -84,6 +84,8 @@ export default function IphonePage() {
         { href: "/iphone/iphone-11/", label: "iPhone 11の買取", desc: "64GBだけ分かれる未使用の金額と、11 Proとの扱いの違い" },
         { href: "/iphone/iphone-xs/", label: "iPhone XSの買取", desc: "X・XS Max・XRとの見分け方と、SIMロックで分かれる行" },
         { href: "/iphone/iphone-8/", label: "iPhone 8の買取", desc: "容量・SIMロックで分かれる行と、下取り・修理の扱い" },
+        { href: "/iphone/kishu-kakunin/", label: "iPhoneの機種を確認する方法", desc: "設定画面と本体のモデル番号、日本のモデル番号の一覧" },
+        { href: "/guide/docomo-sumaho/", label: "ドコモのスマホの買取", desc: "SIMロック・ネットワーク利用制限の確認" },
         { href: "/iphone/youryou-kakunin/", label: "iPhoneの空き容量を確認する方法", desc: "本体容量・iCloudとの違いと機種別の容量一覧" },
         { href: "/guide/data-shokyo/", label: "売却前のデータ消去手順", desc: "iPhoneのバックアップ・サインアウト・初期化の順番" },
         { href: "/guide/activation-lock/", label: "アクティベーションロックと「探す」の解除", desc: "「探す」の解除と遠隔削除の方法" },

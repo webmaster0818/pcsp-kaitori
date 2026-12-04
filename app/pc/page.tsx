@@ -64,6 +64,7 @@ export default function PcPage() {
         },
       ]}
       guides={[
+        { href: "/pc/lenovo/", label: "Lenovo（レノボ）の買取", desc: "PCの受付状況とタブレットの価格一覧の内訳" },
         { href: "/pc/surface/", label: "Surfaceの買取", desc: "Windows 11対象モデルと更新の終了日、価格表のシリーズ別内訳" },
         { href: "/guide/data-shokyo/", label: "売却前のデータ消去手順", desc: "Windowsの初期化オプションとBitLocker" },
         { href: "/situation/houjin/", label: "法人のPC・スマホの処分・買取とデータ消去証明", desc: "データ消去証明と台数対応の確認事項" },

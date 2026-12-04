@@ -192,6 +192,7 @@ const faqs = [
 ];
 
 const related = [
+  { "href": "/iphone/kishu-kakunin/", "label": "iPhoneの機種を確認する方法", "desc": "設定画面と本体のモデル番号、日本のモデル番号の一覧" },
   {
     "href": "/iphone/",
     "label": "iPhoneの買取",

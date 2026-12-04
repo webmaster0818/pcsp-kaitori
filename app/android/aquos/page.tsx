@@ -1,0 +1,255 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import JsonLd, { faqPageLd } from "@/components/JsonLd";
+import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
+
+const TITLE = "AQUOSの買取｜価格一覧575件のシリーズ別・販路別の内訳と、型番で見分ける購入先【2026年12月4日確認】";
+const DESC =
+  "AQUOS（シャープ）のスマホの買取について、ゲオの価格一覧575件をシリーズ別・販路別に集計し、型番の形で購入先を見分ける方法を整理しました。シャープ公式のSIMフリー端末の修理サービス終了時期と問い合わせ先も確認しています（2026年12月4日確認）。";
+const PATH = "/android/aquos/";
+const CHECKED = "2026年12月4日";
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESC,
+  alternates: { canonical: PATH },
+};
+
+const articleLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: TITLE,
+  description: DESC,
+  datePublished: "2026-12-04",
+  dateModified: "2026-12-04",
+  mainEntityOfPage: `${SITE_URL}${PATH}`,
+  author: { "@type": "Organization", name: OPERATOR.name },
+  publisher: { "@type": "Organization", name: SITE_NAME },
+};
+
+const SRC = {
+  geo: { label: "ゲオ「AQUOS」の買取価格の検索結果", url: "https://buymobile.geo-online.co.jp/mitsumori/?search1=AQUOS" },
+  sup: { label: "シャープ「サポート｜AQUOS」", url: "https://k-tai.sharp.co.jp/support/" },
+  end: { label: "シャープ「一部SIMフリー端末の修理サービス終了のお知らせ」", url: "https://k-tai.sharp.co.jp/support/info/info040.html" },
+};
+
+const rows0: string[][] = [
+  ["AQUOS sense", "323件", "sense11〜sense2、plus・lite・basicなど"],
+  ["AQUOS wish", "99件", "wish6〜wish"],
+  ["AQUOS R", "87件", "R11〜R2、R9 pro・R8 pro・R2 compactなど"],
+  ["AQUOS ケータイ", "29件", "AQUOS ケータイの各機種"],
+  ["AQUOS zero", "19件", "zero6・zero5G basic・zero2など"],
+  ["その他（CRYSTAL・SH-M01などの旧機種・タブレットほか）", "18件", ""],
+];
+
+const rows1: string[][] = [
+  ["その他（SIMフリーなど）", "220件", "SH-M37のような「SH-M」＋数字（192件）"],
+  ["SoftBank/Y! mobile", "121件", "A502SHのような「A」＋3桁＋「SH」（66件）、それより前の機種は3桁＋「SH」（47件）"],
+  ["docomo", "97件", "SH-53Gのような「SH-」＋2桁＋英字"],
+  ["楽天モバイル", "74件", "「SH-M」＋数字（52件）、「SH-RM」＋数字（20件）"],
+  ["au/UQ mobile", "63件", "SHG14のような「SHG」＋数字（44件）、それより前の機種は「SHV」＋数字（17件）"],
+];
+
+const rows2: string[][] = [
+  ["SH-M16", "2026年9月30日"],
+  ["SH-M17（AQUOS sense5G）", "2026年9月30日"],
+  ["SH-M22（AQUOS R6）", "2026年9月30日"],
+  ["SH-M09（AQUOS R2 compact）", "2025年6月30日"],
+  ["SH-M05（AQUOS sense lite）・SH-M07（AQUOS sense plus）・SH-M08（AQUOS sense2）", "2025年3月31日"],
+];
+
+const cards3: { t: string; d: string; href?: string }[] = [
+  {
+    t: "本体の型番で、購入した販路を確かめる",
+    d: "ゲオの一覧では、同じ機種でも販路ごとに行が分かれています。設定アプリの端末情報や箱の型番を、上の表の形と照らし合わせてください。",
+    href: "/android/youryou-kakunin/",
+  },
+  {
+    t: "SIMフリー版は、修理サービスの終了時期も確かめる",
+    d: "画面割れなどを修理してから売るか、そのまま売るかを決める前に、シャープの修理サービス終了時期を確認します。キャリア版の修理は、契約している通信事業者が窓口です。",
+    href: "/situation/kowareta/",
+  },
+  {
+    t: "おサイフケータイの残高・サービスを移す",
+    d: "交通系ICや電子マネーは、初期化の前に機種変更の手続きを済ませます。",
+    href: "/guide/osaifu-keitai/",
+  },
+  {
+    t: "Googleアカウントを削除してから初期化する",
+    d: "アカウントを残したまま初期化すると、端末保護機能により次の利用者が使えない状態になることがあります。",
+    href: "/guide/google-account-android/",
+  },
+];
+
+const faqs = [
+  {
+    q: "当サイトにAQUOSの買取価格は掲載されていますか？",
+    a: "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、シリーズと販路による行の分かれ方を整理しています。",
+  },
+  {
+    q: "AQUOSの型番から、どこで買った端末かわかりますか？",
+    a: "ゲオの一覧では、docomoの行は「SH-」＋2桁＋英字、au/UQ mobileの行は「SHG」、SoftBank/Y! mobileの行は「A」＋3桁＋「SH」、SIMフリーの行は「SH-M」で始まる型番が中心でした（2026年12月4日確認）。楽天モバイルの行にも「SH-M」「SH-RM」の型番があるため、SH-Mの端末は購入先もあわせて確認してください。",
+  },
+  {
+    q: "キャリアで買ったAQUOSの修理はどこに問い合わせますか？",
+    a: "シャープのサポートページでは、docomo・SoftBank・au・Y!mobile・UQ mobile・J:COM向けの端末は通信事業者の商品として販売されており、仕様・販売・保守は契約している通信事業者に問い合わせるよう案内されています。SIMフリー端末の修理や電池交換はシャープが窓口です。",
+  },
+  {
+    q: "中古の金額は、未使用と比べてどのくらい下がりますか？",
+    a: "ゲオの575件のうち476件で、中古の下限は上限の80%でした。金額そのものは機種と販路で異なります（2026年12月4日確認）。",
+  },
+];
+
+const related = [
+  { href: "/android/aquos-sense9/", label: "AQUOS sense9の買取", desc: "4つの型番と修理受付" },
+  { href: "/android/aquos-sense8/", label: "AQUOS sense8の買取", desc: "SH-M26・SH-54D・SHG11の価格の行" },
+  { href: "/android/aquos-sense6/", label: "AQUOS sense6の買取", desc: "sense6sとの見分け方" },
+  { href: "/android/aquos-r8/", label: "AQUOS R8・R8 proの買取", desc: "型番5つの価格の行" },
+  { href: "/android/aquos-wish2/", label: "AQUOS wish2の買取", desc: "SH-51C・SHG08・A204SHの価格一覧" },
+  { href: "/guide/docomo-sumaho/", label: "ドコモのスマホの買取", desc: "SIMロック・ネットワーク利用制限の確認" },
+  { href: "/android/", label: "Androidスマホの買取", desc: "メーカーごとの準備と宅配買取サービスの条件" },
+];
+
+export default function AquosPage() {
+  return (
+    <>
+      <JsonLd data={articleLd} />
+      <JsonLd data={faqPageLd(faqs)} />
+      <Breadcrumbs
+        items={[
+          { name: "ホーム", path: "/" },
+          { name: "Androidスマホの買取", path: "/android/" },
+          { name: "AQUOSの買取", path: PATH },
+        ]}
+      />
+      <article className="mx-auto max-w-site px-4 py-10 md:py-14">
+        <p className="kicker mb-3">AQUOS</p>
+        <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
+          AQUOSの買取｜シリーズ別・販路別の件数と、型番で見分ける購入先
+        </h1>
+        <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
+          AQUOSは、ドコモ・au・ソフトバンク・ワイモバイル・楽天モバイルとSIMフリーで販売され、買取店の一覧では販路ごとに行が分かれています。本ページでは、ゲオとシャープの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果575件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+        </p>
+
+        <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
+          <h2 className="font-display text-lg text-steel-900">ゲオの575件のうち、AQUOS senseシリーズが323件でした</h2>
+          <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
+            ゲオで「AQUOS」を検索した結果（575件）を、機種名からシリーズ別に当サイトで集計したものです。1件は機種・販路・容量・色の組み合わせです。
+          </p>
+          <div className="mt-4 overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr><th>シリーズ</th><th>件数</th><th>掲載されていた主な機種</th></tr>
+              </thead>
+              <tbody>
+                {rows0.map((r) => (
+                  <tr key={r[0]}>
+                    <th>{r[0]}</th><td>{r[1]}</td><td>{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs leading-loose text-steel-500">
+            出典：<a href={SRC.geo.url} className="underline" rel="nofollow noopener" target="_blank">{SRC.geo.label}</a>（{CHECKED}確認）
+          </p>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-2">販路ごとに、型番の形が分かれていました</h2>
+          <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
+            同じ575件を、ゲオのキャリアの区分ごとに集計し、機種名に含まれる型番の形を当サイトで分類したものです。
+          </p>
+          <div className="mt-4 overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr><th>販路の区分</th><th>件数</th><th>多かった型番の形</th></tr>
+              </thead>
+              <tbody>
+                {rows1.map((r) => (
+                  <tr key={r[0]}>
+                    <th>{r[0]}</th><td>{r[1]}</td><td>{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
+            「SH-M」の型番は、SIMフリーの行のほか、楽天モバイルとSoftBank/Y! mobileの行にもありました。型番だけで決まらない場合は、購入した店舗や契約先もあわせて確認してください。
+          </p>
+          <p className="mt-3 text-xs leading-loose text-steel-500">
+            出典：<a href={SRC.geo.url} className="underline" rel="nofollow noopener" target="_blank">{SRC.geo.label}</a>（{CHECKED}確認）
+          </p>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-2">SIMフリー版の一部は、シャープの修理サービスが終了しています</h2>
+          <div className="mt-4 overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr><th>型番</th><th>修理サービス終了時期</th></tr>
+              </thead>
+              <tbody>
+                {rows2.map((r) => (
+                  <tr key={r[0]}>
+                    <th>{r[0]}</th><td>{r[1]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
+            シャープのお知らせ（2026年8月31日更新）から、2025年以降に終了した型番を抜き出しました。機種名は、シャープのサポートページの機種一覧で型番と照らし合わせたものです。シャープは、今後機種によって修理期間が変更となる可能性があるとしています。キャリア版の保守は、契約している通信事業者が窓口です。
+          </p>
+          <p className="mt-3 text-xs leading-loose text-steel-500">
+            出典：<a href={SRC.end.url} className="underline" rel="nofollow noopener" target="_blank">{SRC.end.label}</a>／<a href={SRC.sup.url} className="underline" rel="nofollow noopener" target="_blank">{SRC.sup.label}</a>（{CHECKED}確認）
+          </p>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-2">AQUOSを売る前の手順</h2>
+          <div className="mt-4 space-y-4">
+            {cards3.map((c, i) => (
+              <div key={i} className="border border-chalk-line bg-chalk-card p-5">
+                <h3 className="flex items-baseline gap-3 font-display text-base text-steel-900">
+                  <span className="font-display text-sm tracking-widest2 text-vermilion">{String(i + 1).padStart(2, "0")}</span>{c.href ? <Link href={c.href} className="hover:text-vermilion">{c.t}</Link> : c.t}
+                </h3>
+                <p className="mt-2 text-[13px] leading-loose text-steel-700">{c.d}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-6">AQUOSの買取についてよくある質問</h2>
+          <div className="space-y-4">
+            {faqs.map((f) => (
+              <div key={f.q} className="border border-chalk-line bg-chalk-card p-5">
+                <h3 className="flex gap-2 font-display text-base text-steel-900">
+                  <span aria-hidden="true" className="text-vermilion">Q.</span>
+                  {f.q}
+                </h3>
+                <p className="mt-3 text-sm leading-loose text-steel-700">{f.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-6">関連ページ</h2>
+          <ul className="grid gap-3 text-sm md:grid-cols-2">
+            {related.map((g) => (
+              <li key={g.href}>
+                <Link href={g.href} className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                  <span className="font-display text-steel-900">{g.label}</span>
+                  <span className="mt-1 block text-xs text-steel-500">{g.desc}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      </article>
+    </>
+  );
+}

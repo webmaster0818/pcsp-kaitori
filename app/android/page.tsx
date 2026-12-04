@@ -65,6 +65,9 @@ export default function AndroidPage() {
       ]}
       guides={[
         { href: "/android/kaitori-kakaku/", label: "スマホの買取価格の調べ方", desc: "Androidを含む4社の価格表示と減額・買取対象外の条件" },
+        { href: "/android/aquos/", label: "AQUOSの買取", desc: "価格一覧575件のシリーズ別・販路別の内訳と型番の見分け方" },
+        { href: "/android/pixel-7a/", label: "Google Pixel 7aの買取", desc: "キャリア版とSIMフリー版で分かれる価格の行" },
+        { href: "/guide/docomo-sumaho/", label: "ドコモのスマホの買取", desc: "SIMロック・ネットワーク利用制限の確認" },
         { href: "/android/xperia/", label: "Xperiaの買取", desc: "シリーズ別の価格一覧397件とドコモ版の修理受付" },
         { href: "/android/oppo/", label: "OPPOの買取", desc: "価格一覧165件のシリーズ別内訳とワイモバイル版の違い" },
         { href: "/android/aquos-r8/", label: "AQUOS R8・R8 proの買取", desc: "SH-52D・SH-R80とR8 proで分かれる価格の行" },
