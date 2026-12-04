@@ -69,6 +69,7 @@ export default function TabletPage() {
         { href: "/tablet/kaitori-kakaku/", label: "iPadの買取価格の調べ方", desc: "4シリーズの価格表の内訳と各社の価格の示し方・最新機種の掲載状況" },
         { href: "/tablet/ipad-pro/", label: "iPad Proの買取", desc: "Wi-Fi・Cellular・キャリア・ガラスの種類で分かれる価格表と減額の条件" },
         { href: "/tablet/ipad-air/", label: "iPad Airの買取", desc: "11インチ／13インチの見分け方と、買取店ごとの価格ページの掲載範囲" },
+        { href: "/tablet/ipad-air-2/", label: "iPad Air 2の買取", desc: "A1566・A1567の見分け方とオブソリート製品の扱い" },
         { href: "/tablet/ipad-mini/", label: "iPad miniの買取", desc: "買取店ごとに異なる世代の呼び名と価格表の内訳" },
         { href: "/guide/data-shokyo/", label: "売却前のデータ消去手順", desc: "iPad・Androidタブレットの初期化手順" },
         { href: "/guide/activation-lock/", label: "アクティベーションロックと「探す」の解除", desc: "「探す」の解除と遠隔削除" },
