@@ -50,7 +50,7 @@ const companies = [
   {
     name: "Mac買取ネット",
     slug: "mac-kaitori-net",
-    d: "「iPad Airの買取価格表」は、型番ごとの行に「新品買取上限金額」と「中古品買取上限金額」を並べています。当サイトが数えた308件では、両者はすべて同じ金額でした。最新の行は「iPad Air 6 11インチ」（部品番号MUWC3J/Aなど。ネットオフの「iPad Air M2 11インチ 第6世代」と同じ番号）で、13インチモデルとM3・M4の行はありませんでした。中古品の金額は、Macと共通の状態ランク（N・S・A・B・C・J）で決まります。",
+    d: "「iPad Airの買取価格表」は、型番ごとの行に「新品買取上限金額」と「中古品買取上限金額」を掲載しています。当サイトが数えた308件では、両者はすべて同じ金額でした。最新の行は「iPad Air 6 11インチ」（部品番号MUWC3J/Aなど。ネットオフの「iPad Air M2 11インチ 第6世代」と同じ番号）で、13インチモデルとM3・M4の行はありませんでした。中古品の金額は、Macと共通の状態ランク（N・S・A・B・C・J）で決まります。",
     src: [
       { label: "Mac買取ネット「iPad Airの買取価格表」", url: "https://www.mac-kaitori.net/buy/ipad-air-price" },
       { label: "Mac買取ネット「Macの状態ランクについて」", url: "https://www.mac-kaitori.net/rank" },

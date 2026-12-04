@@ -132,7 +132,7 @@ export default function Iphone17Page() {
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
           <h2 className="font-display text-lg text-steel-900">ゲオの185件では、同じ容量なら色とキャリアで金額は変わりませんでした</h2>
           <p className="mt-3 text-sm leading-loose text-steel-800">
-            ゲオの4機種の価格一覧（全ページ）を当サイトで集計した結果です。機種ごとの件数と、Appleの識別ページの日本のモデル番号を並べています。どの機種も、同じ容量の行は色・キャリア区分にかかわらず同じ金額で、中古の下限は上限の80%でした。
+            ゲオの4機種の価格一覧（全ページ）を当サイトで集計した結果です。機種ごとの件数と、Appleの識別ページの日本のモデル番号を掲載しています。どの機種も、同じ容量の行は色・キャリア区分にかかわらず同じ金額で、中古の下限は上限の80%でした。
           </p>
           <div className="mt-4 overflow-x-auto border border-chalk-line">
             <table className="spec-table">

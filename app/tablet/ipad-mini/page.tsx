@@ -71,7 +71,7 @@ const companies = [
   {
     name: "Mac買取ネット",
     slug: "mac-kaitori-net",
-    d: "「iPad miniの買取価格表」は、モデル名・接続方式・容量・色・型番の行ごとに「新品買取上限金額」と「中古品買取上限金額」を並べています。262件のうち新品と中古品の金額が異なるのは「iPad mini 7」の60件だけで、ほかの世代は同じ金額でした（当サイト集計）。中古品の金額は、Macと共通の状態ランク（N・S・A・B・C・J）で決まります。",
+    d: "「iPad miniの買取価格表」は、モデル名・接続方式・容量・色・型番の行ごとに「新品買取上限金額」と「中古品買取上限金額」を掲載しています。262件のうち新品と中古品の金額が異なるのは「iPad mini 7」の60件だけで、ほかの世代は同じ金額でした（当サイト集計）。中古品の金額は、Macと共通の状態ランク（N・S・A・B・C・J）で決まります。",
     src: [
       { label: "Mac買取ネット「iPad miniの買取価格表」", url: "https://www.mac-kaitori.net/buy/ipad-mini-price" },
       { label: "Mac買取ネット「Macの状態ランクについて」", url: "https://www.mac-kaitori.net/rank" },
