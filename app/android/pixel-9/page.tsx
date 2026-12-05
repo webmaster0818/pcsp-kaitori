@@ -182,6 +182,7 @@ const faqs = [
 
 const related = [
   { "href": "/android/pixel-7a/", "label": "Google Pixel 7aの買取", "desc": "キャリア版とSIMフリー版で分かれる価格の行" },
+  { "href": "/android/pixel-fold/", "label": "Google Pixel Foldの買取", "desc": "初代と9・10・11 Pro Foldの価格の行とアップデートの提供期間" },
   {
     "href": "/android/galaxy-s24/",
     "label": "Galaxy S24の買取",

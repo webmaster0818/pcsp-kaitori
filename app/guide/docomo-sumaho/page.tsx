@@ -97,6 +97,8 @@ const related = [
   { href: "/iphone/kishu-kakunin/", label: "iPhoneの機種を確認する方法", desc: "設定画面と本体のモデル番号" },
   { href: "/android/pixel-7a/", label: "Google Pixel 7aの買取", desc: "キャリア版とSIMフリー版で分かれる価格の行" },
   { href: "/guide/carrier-shitadori/", label: "キャリアの下取りプログラムの仕組みと条件", desc: "ドコモを含む4社の前提条件・還元方法・期限" },
+  { href: "/guide/au-sumaho/", label: "auのスマホの買取", desc: "SIMロック解除の設定変更とネットワーク利用制限" },
+  { href: "/guide/softbank-sumaho/", label: "ソフトバンクのスマホの買取", desc: "SIMロック解除ができない条件とネットワーク利用制限" },
   { href: "/guide/shitadori-hikaku/", label: "スマホの下取りと買取の違い", desc: "キャリア下取り・Apple Trade Inとの違い" },
   { href: "/iphone/", label: "iPhoneの買取", desc: "機種別の買取ページと売る前の準備" },
   { href: "/android/", label: "Androidスマホの買取", desc: "メーカーごとの準備と宅配買取サービスの条件" },

@@ -109,6 +109,7 @@ const related = [
   { href: "/android/", label: "Androidスマホの買取", desc: "メーカーごとの準備と宅配買取サービスの条件" },
   { href: "/android/kaitori-kakaku/", label: "スマホの買取価格の調べ方", desc: "Androidを含む4社の価格表示と減額の条件" },
   { href: "/guide/docomo-sumaho/", label: "ドコモのスマホの買取", desc: "ネットワーク利用制限とSIMロックの確認" },
+  { href: "/android/pixel-fold/", label: "Google Pixel Foldの買取", desc: "初代と9・10・11 Pro Foldの価格の行とアップデートの提供期間" },
   { href: "/guide/google-account-android/", label: "Googleアカウントの削除", desc: "Androidを初期化する前の手順" },
   { href: "/situation/kowareta/", label: "壊れた・起動しない端末の売り方", desc: "故障品の売り方と処分先" },
 ];
