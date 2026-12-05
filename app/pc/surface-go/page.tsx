@@ -52,7 +52,7 @@ const rowsLife: string[][] = [
 
 const rowsGo3: string[][] = [
   ["Surface Go3 LTE Advanced", "Core i3／8GB／128GB", "8VH-00014", "SIMフリー"],
-  ["Surface Go3", "Pentium Gold／8GB／128GB", "8VA-00030", "プラチナ"],
+  ["Surface Go3", "Pentium Gold／8GB／128GB", "8VA-00015（機種名の中は「8VA-00030」）", "プラチナ"],
   ["Surface Go3", "Pentium Gold／8GB／128GB", "8VA-00030", "マットブラック"],
 ];
 
@@ -196,7 +196,7 @@ export default function SurfaceGoPage() {
             </table>
           </div>
           <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
-            初代・LTE Advanced（第1世代）・Go 2・Go 4の行はありませんでした。価格表にない世代は、申し込み前に買取店へ受付の可否をご確認ください。
+            プラチナの行は、機種名に「8VA-00030」、型番の欄と詳細ページの「こちらの機種の型番」に「8VA-00015」と表記されています（2026年12月5日確認）。売却前に、お手元の本体の型番と価格表の行をご確認ください。初代・LTE Advanced（第1世代）・Go 2・Go 4の行はありませんでした。価格表にない世代は、申し込み前に買取店へ受付の可否をご確認ください。
           </p>
           <Src keys={["kb", "geo"]} />
         </section>
