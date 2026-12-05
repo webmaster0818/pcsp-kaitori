@@ -108,6 +108,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/pc/dell/", label: "DELL（デル）の買取", desc: "買取店ごとの対象の記載とゲオの検索結果、回収の窓口" },
   { href: "/pc/", label: "Windows PC・ノートPCの買取", desc: "データ消去の責任と売却前の判断" },
   { href: "/pc/surface/", label: "Surfaceの買取", desc: "Windows 11対象モデルと更新終了日" },
   { href: "/tablet/", label: "タブレットの買取", desc: "iPad・Androidタブレットを売る前の確認" },

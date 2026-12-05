@@ -214,6 +214,7 @@ export default function ImacPage() {
               { href: "/mac/", label: "Mac・MacBookの買取", desc: "売却前の判断ポイントと宅配買取サービスの条件" },
               { href: "/mac/macbook-air/", label: "MacBook Airの買取", desc: "IntelとApple siliconの見分け方と状態ランク" },
               { href: "/mac/mac-mini/", label: "Mac miniの買取", desc: "部品番号で確かめる年式と最終対応macOS" },
+              { href: "/mac/mac-pro/", label: "Mac Proの買取", desc: "年式ごとの部品番号と最終対応macOS" },
               { href: "/mac/macbook-pro/", label: "MacBook Proの買取", desc: "Mac買取ネットの状態ランクと付属品の減額" },
               { href: "/kaitori/mac-kaitori-net/", label: "Mac買取ネットの一次確認情報", desc: "送料・返送料・入金・データ消去" },
               { href: "/guide/pc-storage-shokyo/", label: "パソコンのストレージ消去", desc: "売る前のデータ消去" },

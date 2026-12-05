@@ -72,6 +72,8 @@ export default function PcPage() {
         { href: "/pc/surface-pro-7/", label: "Surface Pro 7の買取", desc: "価格表9件の構成とPro 7+との更新期間の違い" },
         { href: "/pc/surface-go/", label: "Surface Goの買取", desc: "世代ごとの更新期間とWindows 11への対応" },
         { href: "/pc/vaio/", label: "VAIOの買取", desc: "ソニー製とVAIO株式会社製の見分け方と回収窓口" },
+        { href: "/pc/letsnote/", label: "レッツノート（Let's note）の買取", desc: "対象メーカーの記載とリカバリーでのSSD消去、回収の窓口" },
+        { href: "/pc/dell/", label: "DELL（デル）の買取", desc: "買取店ごとの対象の記載とゲオの検索結果、回収の窓口" },
         { href: "/pc/mouse-computer/", label: "マウスコンピューターの買取・下取り", desc: "公式の下取りサービスの条件と家庭系パソコンの回収" },
         { href: "/guide/data-shokyo/", label: "売却前のデータ消去手順", desc: "Windowsの初期化オプションとBitLocker" },
         { href: "/situation/houjin/", label: "法人のPC・スマホの処分・買取とデータ消去証明", desc: "データ消去証明と台数対応の確認事項" },

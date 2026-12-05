@@ -94,6 +94,7 @@ const related = [
   { href: "/pc/", label: "Windows PC・ノートPCの買取", desc: "データ消去の責任と売却前の判断" },
   { href: "/pc/mouse-computer/", label: "マウスコンピューターの買取・下取り", desc: "下取りサービスの条件と家庭系パソコンの回収" },
   { href: "/pc/lenovo/", label: "Lenovo（レノボ）の買取", desc: "PCの受付状況とタブレットの価格一覧の内訳" },
+  { href: "/pc/letsnote/", label: "レッツノート（Let's note）の買取", desc: "対象メーカーの記載とリカバリーでのSSD消去" },
   { href: "/guide/pc-storage-shokyo/", label: "PCのストレージ消去", desc: "売却前のデータ消去の方法" },
   { href: "/kaitori/pc-koubou/", label: "パソコン工房買取", desc: "対象・送料・入金の条件" },
   { href: "/situation/kowareta/", label: "壊れた・起動しない端末の売り方", desc: "起動しないPCのデータリスクと処分先" },

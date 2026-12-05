@@ -198,6 +198,11 @@ const related = [
     "desc": "SC-51E・SCG25・SM-S921Qで分かれる価格の行"
   },
   {
+    "href": "/android/galaxy-s23/",
+    "label": "Galaxy S23の買取",
+    "desc": "SC-51D・SCG19・SM-S911Cの価格の行とS23 FEとの見分け方"
+  },
+  {
     "href": "/android/galaxy-s22/",
     "label": "Galaxy S22の買取",
     "desc": "SC-51C・SCG13とS22 Ultraの見分け方"

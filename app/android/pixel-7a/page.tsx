@@ -106,6 +106,7 @@ const faqs = [
 
 const related = [
   { href: "/android/pixel-9/", label: "Pixel 9の買取", desc: "9・9a・9 Pro・XL・Foldの見分け方" },
+  { href: "/android/pixel-6a/", label: "Google Pixel 6aの買取", desc: "au・ソフトバンク・SIMフリー版の価格の行とアップデートの提供期間" },
   { href: "/android/", label: "Androidスマホの買取", desc: "メーカーごとの準備と宅配買取サービスの条件" },
   { href: "/android/kaitori-kakaku/", label: "スマホの買取価格の調べ方", desc: "Androidを含む4社の価格表示と減額の条件" },
   { href: "/guide/docomo-sumaho/", label: "ドコモのスマホの買取", desc: "ネットワーク利用制限とSIMロックの確認" },
