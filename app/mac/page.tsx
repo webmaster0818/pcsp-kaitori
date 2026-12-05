@@ -27,6 +27,7 @@ export default function MacPage() {
           { href: "/mac/imac/", label: "iMacの買取", desc: "年式ごとの最終対応macOS、キーボード・マウスの欠品と画面の状態" },
           { href: "/mac/mac-mini/", label: "Mac miniの買取", desc: "部品番号で確かめる年式、最終対応macOSと価格表の掲載範囲" },
           { href: "/mac/mac-pro/", label: "Mac Proの買取", desc: "年式ごとの部品番号・最終対応macOSと価格表の掲載範囲" },
+          { href: "/mac/mac-studio/", label: "Mac Studioの買取", desc: "チップごとの部品番号・機種IDと価格表の掲載範囲" },
         ],
         note: "※ 当サイトでは機種ごとの買取価格は掲載しておりません。",
       }}

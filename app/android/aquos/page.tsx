@@ -104,6 +104,7 @@ const faqs = [
 const related = [
   { href: "/android/aquos-sense9/", label: "AQUOS sense9の買取", desc: "4つの型番と修理受付" },
   { href: "/android/aquos-sense8/", label: "AQUOS sense8の買取", desc: "SH-M26・SH-54D・SHG11の価格の行" },
+  { href: "/android/aquos-sense7/", label: "AQUOS sense7の買取", desc: "SH-M24・SH-53C・SHG10とsense7 plusの見分け方" },
   { href: "/android/aquos-sense6/", label: "AQUOS sense6の買取", desc: "sense6sとの見分け方" },
   { href: "/android/aquos-r8/", label: "AQUOS R8・R8 proの買取", desc: "型番5つの価格の行" },
   { href: "/android/aquos-r6/", label: "AQUOS R6の買取", desc: "SH-51B・A101SH・SH-M22の修理受付の終了日" },

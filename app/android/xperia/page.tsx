@@ -271,6 +271,11 @@ const related = [
     "desc": "XQ-CC44とキャリア版で分かれる価格の行"
   },
   {
+    "href": "/android/xperia-ace-iii/",
+    "label": "Xperia Ace IIIの買取",
+    "desc": "SO-53C・SOG08・A203SOの価格の行"
+  },
+  {
     "href": "/android/",
     "label": "Androidスマホの買取",
     "desc": "メーカーごとの準備と宅配買取サービスの条件"

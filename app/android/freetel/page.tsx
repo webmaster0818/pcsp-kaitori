@@ -84,6 +84,7 @@ const faqs = [
 const related = [
   { href: "/android/", label: "Androidの買取", desc: "Googleアカウントの削除と売却前の判断" },
   { href: "/android/kaitori-kakaku/", label: "スマホの買取価格の調べ方", desc: "4社の価格表示と減額・買取対象外の条件" },
+  { href: "/android/zenfone/", label: "ZenFone（ゼンフォン）の買取", desc: "価格一覧297件の世代別内訳と型番で行を選ぶ方法" },
   { href: "/guide/google-account-android/", label: "Googleアカウントの削除", desc: "Androidを初期化する前の手順" },
   { href: "/android/youryou-kakunin/", label: "Androidの容量を確認する方法", desc: "ROM・RAM・microSDの違い" },
   { href: "/kaitori/geo-kaitori/", label: "ゲオの買取", desc: "対象・送料・入金の条件" },

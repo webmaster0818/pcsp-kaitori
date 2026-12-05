@@ -237,6 +237,11 @@ const related = [
     "desc": "容量で分かれる価格の行とS23・S23 FEとの型番の違い"
   },
   {
+    "href": "/android/galaxy-s23-fe/",
+    "label": "Galaxy S23 FEの買取",
+    "desc": "au版SCG24の価格の行と買取店ごとの掲載状況"
+  },
+  {
     "href": "/android/galaxy-s24/",
     "label": "Galaxy S24の買取",
     "desc": "SC-51E・SCG25・SM-S921Qで分かれる価格の行"

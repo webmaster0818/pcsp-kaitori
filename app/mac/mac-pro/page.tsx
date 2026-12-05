@@ -264,6 +264,11 @@ const related = [
     "desc": "部品番号で確かめる年式、最終対応macOSと価格表の掲載範囲"
   },
   {
+    "href": "/mac/mac-studio/",
+    "label": "Mac Studioの買取",
+    "desc": "チップごとの部品番号・機種IDと価格表の掲載範囲"
+  },
+  {
     "href": "/mac/imac/",
     "label": "iMacの買取",
     "desc": "年式ごとの最終対応macOSと付属品の欠品"
