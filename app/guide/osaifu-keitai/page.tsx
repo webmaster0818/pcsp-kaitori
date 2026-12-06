@@ -196,7 +196,7 @@ export default function OsaifuKeitaiGuidePage() {
     {
       name: "ブックオフ スマホ・タブレット買取",
       field: "data_erase",
-      date: "2026年10月22日",
+      date: "2026年12月6日",
       value:
         "売る前に利用者自身でのデータ消去・ICアプリの初期化・暗証番号の初期設定番号への変更・遠隔ロック解除が必要と案内されています。",
     },
