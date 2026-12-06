@@ -200,6 +200,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/pc/asus/",
+    "label": "ASUS（エイスース）の買取",
+    "desc": "ゲオの検索結果291件の内訳とパソコンの対象の記載"
+  },
+  {
     "href": "/android/",
     "label": "Androidスマホの買取",
     "desc": "メーカーごとの準備と宅配買取サービスの条件"

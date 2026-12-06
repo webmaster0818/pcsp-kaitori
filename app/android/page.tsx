@@ -97,6 +97,8 @@ export default function AndroidPage() {
         { href: "/android/xperia-5-iii/", label: "Xperia 5 IIIの買取", desc: "キャリア版3型番とSIMフリー版XQ-BQ42で分かれる価格の行と修理受付の終了予定" },
         { href: "/android/pixel-8-pro/", label: "Google Pixel 8 Proの買取", desc: "容量と販路で分かれる価格の行と7年間のアップデート" },
         { href: "/android/pixel-5a/", label: "Google Pixel 5a（5G）の買取", desc: "ソフトバンク版とSIMフリー版の価格の行とアップデート・修理受付の終了" },
+        { href: "/android/galaxy-z-fold4/", label: "Galaxy Z Fold4の買取", desc: "ドコモ版SC-55C・au版SCG16の価格の行とAndroid 16対応" },
+        { href: "/android/galaxy-a23/", label: "Galaxy A23 5Gの買取", desc: "4つの販路の価格の行と最後のアップデート" },
         { href: "/android/oppo-reno7-a/", label: "OPPO Reno7 Aの買取", desc: "価格を掲載している会社と、キャリア版のSIMスロットの違い" },
         { href: "/android/aquos-wish2/", label: "AQUOS wish2の買取", desc: "SH-51C・SHG08・A204SHの3型番と修理受付の終了予定" },
         { href: "/android/xperia-5-iv/", label: "Xperia 5 IVの買取", desc: "同じ型番XQ-CQ44でも容量で分かれる価格の行" },

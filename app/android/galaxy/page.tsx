@@ -113,6 +113,8 @@ const related = [
   { href: "/android/galaxy-s23-ultra/", label: "Galaxy S23 Ultraの買取", desc: "容量で分かれる価格の行とS23・S23 FEとの型番の違い" },
   { href: "/android/galaxy-s22/", label: "Galaxy S22の買取", desc: "SC-51C・SCG13とS22 Ultraの見分け方" },
   { href: "/android/galaxy-z-fold6/", label: "Galaxy Z Fold6の買取", desc: "容量・型番の価格の行と「画面割れ」の行" },
+  { href: "/android/galaxy-z-fold4/", label: "Galaxy Z Fold4の買取", desc: "ドコモ版SC-55C・au版SCG16の価格の行とAndroid 16対応" },
+  { href: "/android/galaxy-a23/", label: "Galaxy A23 5Gの買取", desc: "4つの販路の価格の行と最後のアップデート" },
   { href: "/guide/au-sumaho/", label: "auのスマホの買取", desc: "SIMロック解除の設定変更とネットワーク利用制限" },
   { href: "/guide/softbank-sumaho/", label: "ソフトバンクのスマホの買取", desc: "SIMロック解除の条件とネットワーク利用制限" },
   { href: "/guide/docomo-sumaho/", label: "ドコモのスマホの買取", desc: "SIMロック・ネットワーク利用制限の確認" },
