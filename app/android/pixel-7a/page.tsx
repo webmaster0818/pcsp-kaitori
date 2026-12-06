@@ -105,6 +105,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-7/", label: "Google Pixel 7の買取", desc: "販路と容量で分かれる価格の行と5年間のアップデート" },
   { href: "/android/pixel-9/", label: "Pixel 9の買取", desc: "9・9a・9 Pro・XL・Foldの見分け方" },
   { href: "/android/pixel-6a/", label: "Google Pixel 6aの買取", desc: "au・ソフトバンク・SIMフリー版の価格の行とアップデートの提供期間" },
   { href: "/android/", label: "Androidスマホの買取", desc: "メーカーごとの準備と宅配買取サービスの条件" },

@@ -101,6 +101,7 @@ const related = [
   { href: "/android/aquos/", label: "AQUOSの買取", desc: "価格一覧のシリーズ別・販路別の内訳と型番の見分け方" },
   { href: "/android/aquos-r8/", label: "AQUOS R8・R8 proの買取", desc: "型番5つの価格の行とAndroid 16対応" },
   { href: "/android/aquos-sense6/", label: "AQUOS sense6の買取", desc: "sense6sとの見分け方" },
+  { href: "/android/aquos-zero6/", label: "AQUOS zero6の買取", desc: "SHG04・A102SH・SH-RM18の価格の行と最後のアップデート" },
   { href: "/guide/docomo-sumaho/", label: "ドコモのスマホの買取", desc: "SIMロック・ネットワーク利用制限の確認" },
   { href: "/guide/softbank-sumaho/", label: "ソフトバンクのスマホの買取", desc: "SIMロック解除の条件とネットワーク利用制限" },
   { href: "/android/", label: "Androidスマホの買取", desc: "メーカーごとの準備と宅配買取サービスの条件" },

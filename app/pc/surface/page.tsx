@@ -228,6 +228,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/pc/surface-pro-9/",
+    "label": "Surface Pro 9の買取",
+    "desc": "価格表10件の構成と2028年10月までのドライバー更新"
+  },
+  {
     "href": "/pc/surface-laptop/",
     "label": "Surface Laptopの買取",
     "desc": "価格表128件の世代・画面サイズ・CPU別の内訳と型番で分かれる行"
