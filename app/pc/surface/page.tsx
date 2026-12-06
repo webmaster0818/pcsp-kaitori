@@ -228,6 +228,16 @@ const faqs = [
 
 const related = [
   {
+    "href": "/pc/surface-laptop/",
+    "label": "Surface Laptopの買取",
+    "desc": "価格表128件の世代・画面サイズ・CPU別の内訳と型番で分かれる行"
+  },
+  {
+    "href": "/pc/surface-pro-6/",
+    "label": "Surface Pro 6の買取",
+    "desc": "価格表16件の構成とサービス終了後のWindows 11対応"
+  },
+  {
     "href": "/pc/",
     "label": "Windows PC・ノートPCの買取",
     "desc": "売却前の判断ポイントとデータ消去の責任"
