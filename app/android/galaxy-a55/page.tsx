@@ -214,6 +214,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/galaxy-a54/",
+    "label": "Galaxy A54 5Gの買取",
+    "desc": "ドコモ版SC-53D・au版SCG21の価格の行とAndroid 17対応"
+  },
+  {
     "href": "/android/galaxy/",
     "label": "Galaxyの買取価格の調べ方",
     "desc": "価格一覧のシリーズ別・販路別の内訳"

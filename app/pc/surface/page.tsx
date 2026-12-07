@@ -228,6 +228,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/pc/surface-pro-x/",
+    "label": "Surface Pro Xの買取",
+    "desc": "価格表9件のSQ1・SQ2の構成と終了したドライバー更新"
+  },
+  {
     "href": "/pc/surface-pro-9/",
     "label": "Surface Pro 9の買取",
     "desc": "価格表10件の構成と2028年10月までのドライバー更新"

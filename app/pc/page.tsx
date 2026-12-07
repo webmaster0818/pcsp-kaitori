@@ -70,6 +70,7 @@ export default function PcPage() {
         { href: "/pc/rog-ally/", label: "ROG Allyの買取", desc: "価格表に載る5つの型番と売る前の初期化" },
         { href: "/pc/surface/", label: "Surfaceの買取", desc: "Windows 11対象モデルと更新の終了日、価格表のシリーズ別内訳" },
         { href: "/pc/surface-pro-9/", label: "Surface Pro 9の買取", desc: "価格表10件の構成と2028年10月までのドライバー更新" },
+        { href: "/pc/surface-pro-x/", label: "Surface Pro Xの買取", desc: "価格表9件のSQ1・SQ2の構成と終了したドライバー更新" },
         { href: "/pc/surface-pro-7/", label: "Surface Pro 7の買取", desc: "価格表9件の構成とPro 7+との更新期間の違い" },
         { href: "/pc/surface-pro-6/", label: "Surface Pro 6の買取", desc: "価格表16件の構成とサービス終了後のWindows 11対応" },
         { href: "/pc/surface-laptop/", label: "Surface Laptopの買取", desc: "価格表128件の世代・画面サイズ・CPU別の内訳と型番で分かれる行" },

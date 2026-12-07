@@ -242,6 +242,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/pixel-8/",
+    "label": "Google Pixel 8の買取",
+    "desc": "販路で差がなく容量で分かれる価格の行と7年間のアップデート"
+  },
+  {
     "href": "/android/pixel-9/",
     "label": "Pixel 9の買取",
     "desc": "9・9a・9 Pro・XL・Foldの見分け方"

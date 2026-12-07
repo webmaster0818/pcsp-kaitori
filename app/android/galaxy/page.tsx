@@ -119,6 +119,7 @@ const related = [
   { href: "/android/galaxy-a55/", label: "Galaxy A55 5Gの買取", desc: "ドコモ版SC-53E・au版SCG27の価格の行とAndroid 17対応" },
   { href: "/android/galaxy-a52/", label: "Galaxy A52 5Gの買取", desc: "ドコモ版SC-53Bの価格の行とAndroid 14への対応" },
   { href: "/android/galaxy-a32/", label: "Galaxy A32 5Gの買取", desc: "au版SCG08の価格の行とカタログの仕様" },
+  { href: "/android/galaxy-a54/", label: "Galaxy A54 5Gの買取", desc: "ドコモ版SC-53D・au版SCG21の価格の行とAndroid 17対応" },
   { href: "/guide/au-sumaho/", label: "auのスマホの買取", desc: "SIMロック解除の設定変更とネットワーク利用制限" },
   { href: "/guide/softbank-sumaho/", label: "ソフトバンクのスマホの買取", desc: "SIMロック解除の条件とネットワーク利用制限" },
   { href: "/guide/docomo-sumaho/", label: "ドコモのスマホの買取", desc: "SIMロック・ネットワーク利用制限の確認" },

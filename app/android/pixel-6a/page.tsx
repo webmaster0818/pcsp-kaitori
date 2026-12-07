@@ -222,6 +222,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/pixel-6-pro/",
+    "label": "Google Pixel 6 Proの買取",
+    "desc": "ソフトバンク版とSIMフリー版の価格の行と5年間のアップデート"
+  },
+  {
     "href": "/android/pixel-5a/",
     "label": "Google Pixel 5a（5G）の買取",
     "desc": "ソフトバンク版とSIMフリー版の価格の行とアップデート・修理受付の終了"

@@ -200,6 +200,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/htc/",
+    "label": "HTCスマホの買取",
+    "desc": "価格一覧14件の機種別内訳とDesire 22 proの仕様"
+  },
+  {
     "href": "/pc/asus/",
     "label": "ASUS（エイスース）の買取",
     "desc": "ゲオの検索結果291件の内訳とパソコンの対象の記載"

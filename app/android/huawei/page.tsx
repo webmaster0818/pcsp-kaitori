@@ -190,6 +190,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/htc/",
+    "label": "HTCスマホの買取",
+    "desc": "価格一覧14件の機種別内訳とDesire 22 proの仕様"
+  },
+  {
     "href": "/android/",
     "label": "Androidスマホの買取",
     "desc": "メーカー別の売却前の準備と条件比較"
