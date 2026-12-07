@@ -244,6 +244,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/pixel/",
+    "label": "Google Pixelの買取価格の調べ方",
+    "desc": "価格一覧554件の世代別内訳とアップデートの提供期間"
+  },
+  {
     "href": "/android/pixel-7a/",
     "label": "Google Pixel 7aの買取",
     "desc": "キャリア版とSIMフリー版で分かれる価格の行"

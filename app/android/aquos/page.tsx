@@ -102,6 +102,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/arrows/", label: "arrowsの買取", desc: "価格一覧139件のシリーズ別内訳と販路で分かれる行" },
   { href: "/android/aquos-sense9/", label: "AQUOS sense9の買取", desc: "4つの型番と修理受付" },
   { href: "/android/aquos-sense8/", label: "AQUOS sense8の買取", desc: "SH-M26・SH-54D・SHG11の価格の行" },
   { href: "/android/aquos-sense7/", label: "AQUOS sense7の買取", desc: "SH-M24・SH-53C・SHG10とsense7 plusの見分け方" },

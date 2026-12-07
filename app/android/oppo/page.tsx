@@ -241,6 +241,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/huawei/",
+    "label": "HUAWEIスマホの買取",
+    "desc": "価格一覧198件のシリーズ別内訳と売る前の初期化"
+  },
+  {
     "href": "/android/oppo-reno9-a/",
     "label": "OPPO Reno9 Aの買取",
     "desc": "A301OPとCPH2523の違い"
