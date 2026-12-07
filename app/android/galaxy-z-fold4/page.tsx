@@ -254,6 +254,11 @@ const related = [
     "href": "/situation/kowareta/",
     "label": "壊れた・起動しない端末の売り方",
     "desc": "画面割れ・起動しない端末の売り先"
+  },
+  {
+    "href": "/android/galaxy-z-flip3/",
+    "label": "Galaxy Z Flip3 5Gの買取",
+    "desc": "ドコモ版SC-54B・au版SCG12の価格の行と終了した修理受付"
   }
 ];
 

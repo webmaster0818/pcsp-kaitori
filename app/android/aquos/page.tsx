@@ -106,6 +106,7 @@ const related = [
   { href: "/android/aquos-sense9/", label: "AQUOS sense9の買取", desc: "4つの型番と修理受付" },
   { href: "/android/aquos-sense8/", label: "AQUOS sense8の買取", desc: "SH-M26・SH-54D・SHG11の価格の行" },
   { href: "/android/aquos-sense7/", label: "AQUOS sense7の買取", desc: "SH-M24・SH-53C・SHG10とsense7 plusの見分け方" },
+  { href: "/android/aquos-sense7-plus/", label: "AQUOS sense7 plusの買取", desc: "ソフトバンク版A208SHの価格の行と修理受付の終了予定" },
   { href: "/android/aquos-zero6/", label: "AQUOS zero6の買取", desc: "SHG04・A102SH・SH-RM18の価格の行と最後のアップデート" },
   { href: "/android/aquos-sense6/", label: "AQUOS sense6の買取", desc: "sense6sとの見分け方" },
   { href: "/android/aquos-r8/", label: "AQUOS R8・R8 proの買取", desc: "型番5つの価格の行" },

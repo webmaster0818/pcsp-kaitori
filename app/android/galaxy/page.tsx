@@ -114,6 +114,7 @@ const related = [
   { href: "/android/galaxy-s22/", label: "Galaxy S22の買取", desc: "SC-51C・SCG13とS22 Ultraの見分け方" },
   { href: "/android/galaxy-z-fold6/", label: "Galaxy Z Fold6の買取", desc: "容量・型番の価格の行と「画面割れ」の行" },
   { href: "/android/galaxy-z-fold4/", label: "Galaxy Z Fold4の買取", desc: "ドコモ版SC-55C・au版SCG16の価格の行とAndroid 16対応" },
+  { href: "/android/galaxy-z-flip3/", label: "Galaxy Z Flip3 5Gの買取", desc: "ドコモ版SC-54B・au版SCG12の価格の行と終了した修理受付" },
   { href: "/android/galaxy-a23/", label: "Galaxy A23 5Gの買取", desc: "4つの販路の価格の行と最後のアップデート" },
   { href: "/android/galaxy-a53/", label: "Galaxy A53 5Gの買取", desc: "3つの型番の価格の行とAndroid 16対応" },
   { href: "/android/galaxy-a55/", label: "Galaxy A55 5Gの買取", desc: "ドコモ版SC-53E・au版SCG27の価格の行とAndroid 17対応" },

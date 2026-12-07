@@ -260,6 +260,11 @@ const related = [
     "href": "/guide/google-account-android/",
     "label": "Googleアカウントの削除",
     "desc": "Androidを初期化する前の手順"
+  },
+  {
+    "href": "/android/pixel-6/",
+    "label": "Google Pixel 6の買取",
+    "desc": "au・ソフトバンク・SIMフリー版の価格の行と5年間のアップデート"
   }
 ];
 

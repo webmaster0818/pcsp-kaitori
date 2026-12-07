@@ -255,6 +255,11 @@ const related = [
     "href": "/guide/softbank-sumaho/",
     "label": "ソフトバンクのスマホの買取",
     "desc": "SIMロック解除ができない条件とネットワーク利用制限"
+  },
+  {
+    "href": "/android/pixel-6/",
+    "label": "Google Pixel 6の買取",
+    "desc": "au・ソフトバンク・SIMフリー版の価格の行と5年間のアップデート"
   }
 ];
 

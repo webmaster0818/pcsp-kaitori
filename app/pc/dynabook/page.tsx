@@ -225,6 +225,11 @@ const related = [
     "href": "/guide/pc-storage-shokyo/",
     "label": "PCのストレージ消去",
     "desc": "売却前のデータ消去の方法"
+  },
+  {
+    "href": "/pc/nec/",
+    "label": "NECパソコンの買取",
+    "desc": "買取店の対象の記載とゲオの「LAVIE」63件の内訳、NECの回収窓口"
   }
 ];
 

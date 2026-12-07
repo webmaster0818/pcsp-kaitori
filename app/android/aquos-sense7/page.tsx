@@ -265,6 +265,11 @@ const related = [
     "href": "/guide/google-account-android/",
     "label": "Googleアカウントの削除",
     "desc": "Androidを初期化する前の手順"
+  },
+  {
+    "href": "/android/aquos-sense7-plus/",
+    "label": "AQUOS sense7 plusの買取",
+    "desc": "ソフトバンク版A208SHの価格の行と修理受付の終了予定"
   }
 ];
 
