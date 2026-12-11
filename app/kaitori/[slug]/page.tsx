@@ -163,6 +163,37 @@ export default async function KaitoriPage({
             </p>
           </section>
         )}
+        {c.fee_table && (
+          <section className="mt-8 max-w-4xl">
+            <h2 className="section-title mb-4">{c.name}でかかる手数料・費用の一覧</h2>
+            <div className="overflow-x-auto border border-chalk-line">
+              <table className="spec-table">
+                <thead>
+                  <tr>
+                    <th scope="col" className="w-32 md:w-40">項目</th>
+                    <th scope="col" className="w-28 md:w-36">費用</th>
+                    <th scope="col">公式の記載（出典）</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {c.fee_table.rows.map((r) => (
+                    <tr key={r.item}>
+                      <th scope="row">{r.item}</th>
+                      <td className="font-bold">{r.cost}</td>
+                      <td>
+                        {r.detail}
+                        <span className="mt-1 block text-xs text-steel-500">出典: {r.source}</span>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs text-steel-500">
+              {c.name}公式サイトにて{jaDate(c.fee_table.checked)}に確認。「買取店による」は、依頼する買取店ごとに条件が異なる項目です。取引前に買取店の条件をご確認ください。
+            </p>
+          </section>
+        )}
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           {c.name}のサービス条件を、公式サイトの記載にもとづき一次確認しています（確認日: {jaDate(c.confirmed_date)}{c.seo?.modified ? `、最終更新: ${jaDate(c.seo.modified)}` : ""}）。
           サービス形態: {serviceTypeOf(c)}。対象: {fmt(c.target)}。対応エリア: {fmt(c.area)}。{c.price_table ? "買取価格は日々変動するため、下記の価格は公式が公開している参考価格を確認日付きで転記したものに限り、当サイト独自の推計値は掲載していません。" : "買取価格は日々変動するため本ページには掲載せず、条件のみを整理しています。"}
@@ -179,9 +210,9 @@ export default async function KaitoriPage({
                   <table className="spec-table">
                     <thead>
                       <tr>
-                        <th scope="col">機種・容量（公式表記）</th>
-                        <th scope="col">未使用品</th>
-                        <th scope="col">中古品</th>
+                        {(c.price_table!.headers ?? ["機種・容量（公式表記）", "未使用品", "中古品"]).map((h) => (
+                          <th key={h} scope="col">{h}</th>
+                        ))}
                       </tr>
                     </thead>
                     <tbody>
@@ -189,7 +220,7 @@ export default async function KaitoriPage({
                         <tr key={r.model}>
                           <th scope="row">{r.model}</th>
                           <td>{r.unused}</td>
-                          <td>{r.used}</td>
+                          {(c.price_table!.headers?.length ?? 3) >= 3 && <td>{r.used ?? "—"}</td>}
                         </tr>
                       ))}
                     </tbody>

@@ -71,10 +71,17 @@ export interface Company {
   price_table?: {
     title: string;
     intro: string;
-    groups: { label: string; rows: { model: string; unused: string; used: string }[] }[];
+    /** 列見出し（未指定なら「機種・容量／未使用品／中古品」。2つだけ指定すると中古品の列を出さない） */
+    headers?: string[];
+    groups: { label: string; rows: { model: string; unused: string; used?: string }[] }[];
     notes: string[];
     source: string;
     checked: string;
+  } | null;
+  /** 手数料・費用の一覧表（項目ごとに公式の記載と出典。冒頭の答えの直下に出す） */
+  fee_table?: {
+    checked: string;
+    rows: { item: string; cost: string; detail: string; source: string }[];
   } | null;
   /** 業者別の追加FAQ（スマホ・PCを売る人向けの論点） */
   extra_faq?: { q: string; a: string }[] | null;
