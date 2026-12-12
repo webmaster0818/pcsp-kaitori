@@ -229,6 +229,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/aquos-sense4/",
+    "label": "AQUOS sense4の買取価格",
+    "desc": "型番で分かれる3社の金額と修理受付の状況"
+  },
+  {
     "href": "/android/aquos-sense8/",
     "label": "AQUOS sense8の買取",
     "desc": "販路で分かれない22件の価格と修理受付"

@@ -86,6 +86,7 @@ export default function AndroidPage() {
         { href: "/android/galaxy-s23/", label: "Galaxy S23の買取", desc: "SC-51D・SCG19・SM-S911Cの価格の行とS23 Ultra・S23 FEとの見分け方" },
         { href: "/android/xperia-10-iv/", label: "Xperia 10 IVの買取", desc: "XQ-CC44とキャリア版で分かれる価格の行" },
         { href: "/android/aquos-sense8/", label: "AQUOS sense8の買取", desc: "SH-M26・SH-54D・SHG11の価格一覧とAndroid 16対応" },
+        { href: "/android/aquos-sense4/", label: "AQUOS sense4の買取価格", desc: "型番で分かれる3社の金額と修理受付の状況" },
         { href: "/android/aquos-sense6/", label: "AQUOS sense6の買取", desc: "sense6sとの型番の違いと64GB・128GB" },
         { href: "/android/aquos-sense9/", label: "AQUOS sense9の買取", desc: "4つの型番と容量・修理受付の終了予定" },
         { href: "/android/galaxy-s22/", label: "Galaxy S22の買取", desc: "SC-51C・SCG13とS22 Ultraの見分け方" },

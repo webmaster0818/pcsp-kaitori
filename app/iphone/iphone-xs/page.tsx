@@ -184,6 +184,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/iphone/iphone-xr/",
+    "label": "iPhone XRの買取価格",
+    "desc": "容量別の3社の金額とiOS 27の対応状況"
+  },
+  {
     "href": "/iphone/",
     "label": "iPhoneの買取",
     "desc": "世代別の確認事項と宅配買取サービスの条件"

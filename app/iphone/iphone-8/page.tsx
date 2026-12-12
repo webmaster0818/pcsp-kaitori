@@ -178,6 +178,16 @@ const faqs = [
 
 const related = [
   {
+    "href": "/iphone/iphone-7/",
+    "label": "iPhone 7の買取価格",
+    "desc": "容量別の3社の金額とSIMロック解除による差"
+  },
+  {
+    "href": "/iphone/iphone-6s/",
+    "label": "iPhone 6sの買取価格",
+    "desc": "3社の金額の比較と容量で異なる修理の区分"
+  },
+  {
     "href": "/iphone/",
     "label": "iPhoneの買取",
     "desc": "世代別の確認事項と宅配買取サービスの条件"

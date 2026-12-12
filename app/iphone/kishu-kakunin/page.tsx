@@ -352,6 +352,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/iphone/iphone-5s/", label: "iPhone 5sの買取価格", desc: "容量別の金額とキャリア版の扱い" },
   { href: "/iphone/", label: "iPhoneの買取", desc: "機種別の買取ページと売る前の準備" },
   { href: "/iphone/youryou-kakunin/", label: "iPhoneの空き容量を確認する方法", desc: "本体容量・iCloudとの違いと機種別の容量一覧" },
   { href: "/iphone/kaitori-kakaku/", label: "iPhoneの買取価格の調べ方", desc: "6社の公式の価格表示と状態ランク" },
