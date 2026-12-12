@@ -13,6 +13,14 @@ export const metadata: Metadata = {
 
 const catNumbers = ["01", "02", "03", "04", "05"];
 
+/** パソコン関連の専用ページへの導線 */
+const pcLinks = [
+  { href: "/pc/", label: "パソコン買取（Windows PC・ノートPC）", desc: "買取サービスの送料・入金・データ消去の条件と、売却前の確認点" },
+  { href: "/mac/", label: "Mac・MacBook の買取", desc: "Mac を扱う買取サービスの条件と初期化の要点" },
+  { href: "/pc/mouse-computer/", label: "マウスコンピューターの下取り・買取", desc: "メーカー公式の下取りサービスの条件" },
+  { href: "/situation/kowareta/", label: "壊れた・起動しないパソコンの売り方", desc: "故障品の受付条件と処分先" },
+];
+
 const guides = [
   {
     href: "/guide/data-shokyo/",
@@ -124,7 +132,7 @@ export default function HomePage() {
         <p className="kicker mb-3">CHROMEBOOK</p>
         <h2 className="section-title mb-4">Chromebook（クロームブック）を買い取る業者</h2>
         <p className="max-w-3xl text-sm leading-loose text-steel-600">
-          Chromebook は Windows PC・Mac とは別扱いにしている買取業者があり、PC の買取対象に入っていても受け付けないことがあります。2026年12月2日に各社公式サイトで確認した結果は次のとおりです（掲載30サービスのうち、公式に Chromebook の記載があった業者のみ）。
+          Chromebook は、ラクウル（ソフマップ）・イオシス・ハードオフ宅配買取の3社が、公式サイトで買取対象として案内しています。一方、ドスパラは買取対象外です。PC を買い取る業者でも Chromebook は受け付けないことがあるため、公式サイトに記載があった業者を表にまとめました（2026年12月12日確認）。
         </p>
         <div className="mt-6 max-w-3xl overflow-x-auto">
           <table className="w-full border-collapse text-sm">
@@ -136,6 +144,22 @@ export default function HomePage() {
               </tr>
             </thead>
             <tbody>
+              <tr className="border-b border-chalk-line align-top">
+                <td className="py-3 pr-4"><Link href="/kaitori/rakuuru-sofmap/" className="text-vermilion underline">ラクウル（ソフマップ）</Link></td>
+                <td className="py-3 pr-4">買取対象</td>
+                <td className="py-3 text-steel-600">
+                  買取カテゴリに Chromebook と Chromebox を掲載。買取検索では ASUS・Acer・Lenovo などの Chromebook 28件が表示され、金額は公開されていない（
+                  <a href="https://raku-uru.sofmap.com/contents/index.aspx?cid=W_GUIDE_POINTS" rel="nofollow noopener" target="_blank" className="underline">ラクウル 買取に出す前に</a>）
+                </td>
+              </tr>
+              <tr className="border-b border-chalk-line align-top">
+                <td className="py-3 pr-4"><Link href="/kaitori/iosys-kaitori/" className="text-vermilion underline">イオシス買取</Link></td>
+                <td className="py-3 pr-4">買取対象</td>
+                <td className="py-3 text-steel-600">
+                  ノートPCの買取一覧に「Chromebookも高価買取中です！」と記載（
+                  <a href="https://k-tai-iosys.com/pricelist/notepc/" rel="nofollow noopener" target="_blank" className="underline">イオシス ノートPC買取一覧</a>）
+                </td>
+              </tr>
               <tr className="border-b border-chalk-line align-top">
                 <td className="py-3 pr-4"><Link href="/kaitori/hardoff/" className="text-vermilion underline">ハードオフ宅配買取</Link></td>
                 <td className="py-3 pr-4">買取対象</td>
@@ -156,8 +180,31 @@ export default function HomePage() {
           </table>
         </div>
         <p className="mt-4 max-w-3xl text-xs leading-relaxed text-steel-500">
-          上記以外の業者は、公式サイトで Chromebook の可否を確認できませんでした。申し込む前に各社の買取対象をご確認ください。Windows PC・Mac も含めたパソコンの売り方は <Link href="/pc/" className="text-vermilion underline">パソコンの買取比較</Link> にまとめています。
+          上記以外の掲載サービスは、Chromebook の可否を公式サイトの記載で確認できていません。申し込む前に各社の買取対象をご確認ください。
         </p>
+        <h3 className="mt-10 font-display text-lg text-steel-900">Chromebook を売る前の初期化（Powerwash）</h3>
+        <ol className="mt-4 max-w-3xl list-decimal space-y-2 pl-5 text-sm leading-loose text-steel-700">
+          <li>ダウンロードフォルダ内を含む本体のファイルは消去されるため、Google ドライブか外付けドライブに保存します。</li>
+          <li>Chromebook からログアウトし、Ctrl＋Alt＋Shift＋R キーを長押しして「再起動」を選びます。</li>
+          <li>表示されたボックスで「Powerwash」「続行」の順に選びます。</li>
+          <li>初期化のあと最初にログインしたアカウントが所有者になるため、ご自身の Google アカウントではログインせずに引き渡します。</li>
+        </ol>
+        <p className="mt-3 max-w-3xl text-xs leading-relaxed text-steel-500">
+          職場や学校で使っている Chromebook は利用者側で初期化できず、管理者への連絡が必要です。出典：
+          <a href="https://support.google.com/chromebook/answer/183084?hl=ja" rel="nofollow noopener" target="_blank" className="underline">Chromebook ヘルプ「Chromebook を初期状態にリセットする」</a>（2026年12月12日確認）
+        </p>
+
+        <h3 className="mt-10 font-display text-lg text-steel-900">パソコン（PC）の買取・下取りを調べる</h3>
+        <ul className="mt-4 grid max-w-3xl gap-3 text-sm md:grid-cols-2">
+          {pcLinks.map((l) => (
+            <li key={l.href}>
+              <Link href={l.href} className="block h-full border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">{l.label}</span>
+                <span className="mt-1 block text-xs text-steel-500">{l.desc}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {/* カテゴリ導線 */}

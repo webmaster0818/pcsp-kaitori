@@ -21,7 +21,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PUBLISHED_DATE,
-  dateModified: "2026-11-05",
+  dateModified: "2026-12-12",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -90,6 +90,15 @@ export default function ActivationLockGuidePage() {
     },
   ];
 
+  const ipadRows = [
+    { label: "ロックがかかっているか", value: "設定 → 自分の名前 →「探す」→「iPad を探す」がオンなら、ロックも有効です。iPadOS 15 以降は、ロックされたままの端末の電源を入れると「所有者にロックされています」という画面が出ます。「こんにちは」の画面が出れば、新しい持ち主が使える状態です。" },
+    { label: "自分の iPad で、手元にある", value: "ロックの画面の案内に沿って、設定に使った Apple Account とパスワード、または iPad のパスコードを入力すると解除できます。売る前なら「iPad を探す」をオフにしてサインアウトします。" },
+    { label: "オフライン・手元にない", value: "iCloud.com/find にサインインし、対象の iPad を選んで「このデバイスを削除」をクリックします。" },
+    { label: "中古で買った・譲り受けた", value: "以前の持ち主にパスワードを入力してもらうか、iCloud.com/find で持ち主のアカウントから iPad を削除してもらいます。" },
+    { label: "Apple Account やパスワードが不明", value: "Apple Account の確認とパスワードのリセットを先に試します。解除できず、購入証明書がある場合は、Apple にアクティベーションロックのサポートをリクエストできます。" },
+    { label: "会社・学校の iPad", value: "個人では解除せず、IT 部門や管理者に問い合わせます。" },
+  ];
+
   const remoteSteps = [
     {
       t: "別の端末のブラウザで iCloud.com にサインインする",
@@ -124,7 +133,7 @@ export default function ActivationLockGuidePage() {
     },
     {
       t: "中古で購入した端末で、前の持ち主のロックが残っていた",
-      d: "ご自身の Apple ID でサインアウトしても、前の持ち主の Apple ID が残っている端末は解除できません。前の持ち主に連絡して iCloud.com から削除してもらう以外に、一般的な解除方法はありません。購入時の販売店に相談するのも選択肢です。",
+      d: "ご自身の Apple ID でサインアウトしても、前の持ち主の Apple ID が残っている端末は解除できません。前の持ち主に連絡して iCloud.com から削除してもらうのが基本です。連絡が取れない場合は、購入時の販売店に相談します。購入証明書がある場合は、Apple にアクティベーションロックのサポートをリクエストできます。",
     },
     {
       t: "パスワードを忘れて「探す」をオフにできない",
@@ -170,6 +179,10 @@ export default function ActivationLockGuidePage() {
 
   const faqs = [
     {
+      q: "iPad がアクティベーションロックされました。パスワードが分からない場合はどうすればよいですか？",
+      a: "Apple Account の確認とパスワードのリセットを先に試します。iPad のパスコードを覚えていれば、ロックの画面の案内に沿ってパスコードでも解除できます。どちらも使えず、購入証明書がある場合は、Apple にアクティベーションロックのサポートをリクエストできます。中古で購入した iPad は、以前の持ち主に iCloud.com/find から削除してもらう必要があります（Apple サポート、2026年12月12日確認）。",
+    },
+    {
       q: "アクティベーションロックがかかっているか確認する方法は？",
       a: "自分の端末は、設定 → 自分の名前 → 「探す」で「iPhone を探す」がオンならロックも有効です（Apple は「探す」をオンにすると自動的に有効になると案内しています）。初期化後や中古の端末は、電源を入れたときに「iPhoneは所有者にロックされています」画面が出るか（iOS・iPadOS 15 以降）、初期設定の途中で以前の持ち主の Apple アカウントの入力を求められるかで確認します。「こんにちは」画面が出れば利用できる状態です（Apple サポート、2026年11月5日確認）。",
     },
@@ -183,7 +196,7 @@ export default function ActivationLockGuidePage() {
     },
     {
       q: "Apple ID のパスワードを忘れました。解除できますか？",
-      a: "「探す」のオフとサインアウトにはパスワードが必要なため、先に Apple ID のパスワードをリセットします。設定アプリの自分の名前 → 「サインインとセキュリティ」→「パスワードの変更」や、iforgot.apple.com からの手順が一般的で、信頼できる電話番号や別の Apple 端末があればその場でリセットできる場合が多くあります。リセットできない場合は Apple のサポートに相談するのが基本で、パスワードなしでロックを外す一般的な方法はありません。",
+      a: "「探す」のオフとサインアウトにはパスワードが必要なため、先に Apple ID のパスワードをリセットします。設定アプリの自分の名前 → 「サインインとセキュリティ」→「パスワードの変更」や、iforgot.apple.com からの手順が一般的で、信頼できる電話番号や別の Apple 端末があればその場でリセットできる場合が多くあります。リセットできない場合は、購入証明書があれば Apple にアクティベーションロックのサポートをリクエストできます（Apple サポート、2026年12月12日確認）。",
     },
     {
       q: "初期化したあとに「iPhone がアクティベーションロックされています」と表示されました。",
@@ -252,6 +265,33 @@ export default function ActivationLockGuidePage() {
             ／
             <a href="https://support.apple.com/ja-jp/102542" rel="nofollow noopener" target="_blank" className="underline underline-offset-4 hover:text-vermilion">Apple サポート「Apple Watchを売却、譲渡、下取りに出す前にやっておくべきこと」</a>
             （確認日：2026年11月5日）
+          </p>
+        </section>
+
+        {/* iPad */}
+        <section id="ipad" className="mt-14">
+          <h2 className="section-title mb-2">iPad のアクティベーションロックを確認・解除する方法</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            iPad のアクティベーションロックは、設定に使った Apple Account のパスワードか iPad のパスコードで解除します。手元にない iPad は iCloud.com/find から削除でき、どちらも分からない場合は購入証明書を用意して Apple に相談します。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <tbody>
+                {ipadRows.map((r) => (
+                  <tr key={r.label}>
+                    <th className="w-40 md:w-56">{r.label}</th>
+                    <td>{r.value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs leading-relaxed text-steel-500">
+            出典：
+            <a href="https://support.apple.com/ja-jp/108934" rel="nofollow noopener" target="_blank" className="underline underline-offset-4 hover:text-vermilion">Apple サポート「アクティベーションロックの解除方法」</a>
+            ／
+            <a href="https://support.apple.com/ja-jp/108794" rel="nofollow noopener" target="_blank" className="underline underline-offset-4 hover:text-vermilion">Apple サポート「iPhoneとiPadのアクティベーションロック」</a>
+            （確認日：2026年12月12日）
           </p>
         </section>
 
