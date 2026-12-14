@@ -418,6 +418,12 @@ export default function ShitadoriDekinaiGuidePage() {
           <h2 className="section-title mb-6">関連ページ</h2>
           <ul className="grid gap-3 text-sm md:grid-cols-2">
             <li>
+              <Link href="/guide/akarom/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">赤ロムのスマホは買取できるか</span>
+                <span className="mt-1 block text-xs text-steel-500">ネットワーク利用制限「×」「△」の買取店ごとの扱い</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/guide/shitadori-hikaku/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">下取りと買取はどちらが得か</span>
                 <span className="mt-1 block text-xs text-steel-500">還元のかたちと仕組みの違いを比較</span>

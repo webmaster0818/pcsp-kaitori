@@ -358,6 +358,12 @@ export default function KowaretaSituationPage() {
           <h2 className="section-title mb-6">関連ページ</h2>
           <ul className="grid gap-3 text-sm md:grid-cols-2">
             <li>
+              <Link href="/guide/sumaho-shobun/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">売れない端末の処分方法</span>
+                <span className="mt-1 block text-xs text-steel-500">携帯電話会社のショップでの無料回収と出す前の準備</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/guide/data-shokyo/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">売る前のデータ消去ガイド</span>
                 <span className="mt-1 block text-xs text-steel-500">iPhone・Android・Mac・Windowsの初期化手順</span>

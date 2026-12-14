@@ -52,6 +52,7 @@ export default function Iphone16Page() {
       ]}
       variantLinks={[
         { href: "/iphone/iphone-16-pro/", label: "iPhone 16 Proの買取", desc: "5つの販路で同じ金額、容量4つで分かれる価格の行" },
+        { href: "/iphone/iphone-16-pro-max/", label: "iPhone 16 Pro Maxの買取", desc: "5つの販路で同じ金額、容量3つで分かれる価格の行" },
       ]}
       faqs={[
         {

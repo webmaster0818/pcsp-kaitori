@@ -250,6 +250,11 @@ const related = [
     "desc": "16世代の区分と状態ごとの受付条件"
   },
   {
+    "href": "/iphone/iphone-16-pro-max/",
+    "label": "iPhone 16 Pro Maxの買取",
+    "desc": "容量3つで分かれる価格の行と、16 Proとの見分け方"
+  },
+  {
     "href": "/iphone/iphone-15-pro-max/",
     "label": "iPhone 15 Pro Maxの買取",
     "desc": "5つの販路で同じ金額、容量で分かれる価格の行"

@@ -52,6 +52,7 @@ export default function Iphone15Page() {
       ]}
       variantLinks={[
         { href: "/iphone/iphone-15-pro-max/", label: "iPhone 15 Pro Maxの買取", desc: "5つの販路で同じ金額、容量で分かれる価格の行" },
+        { href: "/iphone/iphone-15-pro/", label: "iPhone 15 Proの買取", desc: "5つの販路で同じ金額、容量4つで分かれる価格の行" },
       ]}
       faqs={[
         {
