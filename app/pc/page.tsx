@@ -83,6 +83,7 @@ export default function PcPage() {
         { href: "/pc/asus/", label: "ASUS（エイスース）の買取", desc: "ゲオの検索結果291件の内訳とパソコンの対象の記載、ASUSの回収" },
         { href: "/pc/dynabook/", label: "dynabook（ダイナブック）の買取", desc: "買取店の「東芝」の記載とdynabookリサイクルセンターの回収" },
         { href: "/pc/mouse-computer/", label: "マウスコンピューターの買取・下取り", desc: "公式の下取りサービスの条件と家庭系パソコンの回収" },
+        { href: "/guide/pc-shobun/", label: "パソコンの処分方法", desc: "メーカーの無償回収（PCリサイクルマーク）と小型家電回収の窓口" },
         { href: "/guide/data-shokyo/", label: "売却前のデータ消去手順", desc: "Windowsの初期化オプションとBitLocker" },
         { href: "/situation/houjin/", label: "法人のPC・スマホの処分・買取とデータ消去証明", desc: "データ消去証明と台数対応の確認事項" },
         { href: "/situation/kowareta/", label: "壊れた・起動しない端末の売り方", desc: "起動しないPCのデータリスクと処分先" },

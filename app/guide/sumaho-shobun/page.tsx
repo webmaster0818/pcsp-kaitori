@@ -272,6 +272,11 @@ const related = [
     "desc": "iPad・Androidタブレットを回収する窓口"
   },
   {
+    "href": "/guide/pc-shobun/",
+    "label": "パソコンの処分方法",
+    "desc": "メーカーの無償回収（PCリサイクルマーク）と小型家電回収"
+  },
+  {
     "href": "/guide/osaifu-keitai/",
     "label": "おサイフケータイ・電子マネーの移行",
     "desc": "初期化前に済ませる順番"

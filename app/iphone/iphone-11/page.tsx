@@ -200,6 +200,16 @@ const related = [
     "desc": "故障品の売り方と処分先"
   },
   {
+    "href": "/iphone/iphone-11-pro/",
+    "label": "iPhone 11 Proの買取",
+    "desc": "SIMロック解除で分かれる中古の価格の行"
+  },
+  {
+    "href": "/iphone/iphone-11-pro-max/",
+    "label": "iPhone 11 Pro Maxの買取",
+    "desc": "SIMロック解除で分かれる中古の価格の行"
+  },
+  {
     "href": "/iphone/iphone-12/",
     "label": "iPhone 12を売る前の確認事項",
     "desc": "12シリーズの確認事項"
