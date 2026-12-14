@@ -1,6 +1,7 @@
 import Link from "next/link";
 import ServiceNotice from "@/components/ServiceNotice";
 import { Company, ctaFor, fmt, serviceTypeOf } from "@/lib/companies";
+import AffPixel from "@/components/AffPixel";
 
 /** カテゴリハブ・TOPで使うサービス比較カード（companies.jsonのみが情報源） */
 export default function CompanyCard({ company }: { company: Company }) {
@@ -63,7 +64,7 @@ export default function CompanyCard({ company }: { company: Company }) {
           className="btn-primary flex-1 text-sm"
         >
           公式サイトへ
-        </a>
+        </a><AffPixel src={cta.pixel} />
         <Link
           href={`/kaitori/${company.slug}/`}
           className="btn-ghost flex-1 text-sm"

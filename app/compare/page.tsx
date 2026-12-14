@@ -12,6 +12,7 @@ import {
   serviceTypeOf,
 } from "@/lib/companies";
 import { CHECKED_RANGE_LABEL } from "@/lib/site";
+import AffPixel from "@/components/AffPixel";
 
 export const metadata: Metadata = {
   title: "PC・スマホ買取サービスの比較表【送料・返送料・入金・データ消去を公式確認】",
@@ -76,7 +77,7 @@ export default function ComparePage() {
                         className="mt-2 block text-[11px] text-steel-500 hover:text-vermilion"
                       >
                         公式サイト ↗
-                      </a>
+                      </a><AffPixel src={cta.pixel} />
                       <ServiceNotice company={c} />
                     </td>
                     <td>
@@ -140,7 +141,7 @@ export default function ComparePage() {
                         className="mt-2 block text-[11px] text-steel-500 hover:text-vermilion"
                       >
                         公式サイト ↗
-                      </a>
+                      </a><AffPixel src={cta.pixel} />
                       <ServiceNotice company={c} />
                     </td>
                     <td>{serviceTypeOf(c)}</td>

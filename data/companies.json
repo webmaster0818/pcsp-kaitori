@@ -3,7 +3,8 @@
     "slug": "furuichi",
     "name": "古本市場（ふるいち）スマホ買取",
     "official_url": "https://furumoba.jp/",
-    "affiliateUrl": null,
+    "affiliateUrl": "https://t.felmat.net/fmcl?ak=B12006I.1.W165091B.B144051H",
+    "affiliateImpression": "https://t.felmat.net/fmimp/B12006I.W165091B.B144051H",
     "kind": "kaitori",
     "operator": {
       "name": "株式会社テイツー",
@@ -420,7 +421,8 @@
     "slug": "mac-kaitori-net",
     "name": "Mac買取ネット",
     "official_url": "https://www.mac-kaitori.net/",
-    "affiliateUrl": null,
+    "affiliateUrl": "https://t.felmat.net/fmcl?ak=C11178F.1.T154212C.B144051H",
+    "affiliateImpression": "https://t.felmat.net/fmimp/C11178F.T154212C.B144051H",
     "kind": "kaitori",
     "operator": {
       "name": "GEEKS株式会社",
