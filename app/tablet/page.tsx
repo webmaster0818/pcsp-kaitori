@@ -3,9 +3,9 @@ import CategoryHub from "@/components/CategoryHub";
 import { getCategory } from "@/lib/companies";
 
 export const metadata: Metadata = {
-  title: "iPad・タブレットの買取｜Wi-Fi/セルラーの違いと売却前の準備・条件比較",
+  title: "iPad買取はどこがいい？目的別の売り先と送料・故障品の条件を比較｜売る前の準備",
   description:
-    "iPad・Androidタブレットの売却前に確認したい判断ポイント（Wi-Fiモデルとセルラーモデルの違い・世代特定・アクティベーションロック・Apple Pencil等の付属品）と、宅配買取サービスの送料・返送料・入金・データ消去の扱いを、公式サイトでの一次確認にもとづき比較しています（確認日：2026年9月5日）。",
+    "iPadはどこで売るのがいいかを、Apple Trade In（下取り）・送料無料の宅配買取・店頭買取・故障品の買取・一括査定に分けて、掲載社の公式の記載で整理しました。Wi-Fi/Cellularの違いや「探す」の解除など、売る前の準備もまとめています。",
   alternates: { canonical: "/tablet/" },
 };
 
@@ -15,6 +15,20 @@ export default function TabletPage() {
     <CategoryHub
       cat={cat}
       kicker="TABLET"
+      answer={{
+        heading: "iPadはどこで売るのがいい？目的別の売り先と、掲載社の公式の記載",
+        text: "iPadの売り先は、Appleの下取り（Apple Trade In）、宅配買取、店頭買取、故障品を受け付ける買取店、一括査定の5つに分かれます。新しいApple製品を買うなら下取り、すぐに売りたいなら店頭、自宅から送りたいなら送料無料の宅配買取が候補です。買取価格は日々変わるため、同じモデル・容量・通信方式（Wi-Fi／Wi-Fi + Cellular）で2〜3社の査定額を比べてから決めると、差を見落としにくくなります。",
+        columns: ["目的", "売り先と公式の記載", "詳しい条件"],
+        rows: [
+          { cells: ["新しいApple製品を買う", "Apple Trade In（下取り）。新しいApple製品の購入代金から下取り額分を割り引くか、Apple Gift Cardで受け取ります。オンライン（宅配）とApple Store店頭の2方式で、宅配の送料は無料です。シリーズ別の最大下取り額は「iPadの買取価格の調べ方」に掲載しています。"], links: [{ href: "/kaitori/apple-trade-in/", label: "Apple Trade In" }, { href: "/tablet/kaitori-kakaku/", label: "iPadの買取価格の調べ方" }] },
+          { cells: ["自宅から送料をかけずに送る", "送料無料の宅配買取。ゲオ（ヤマト運輸がダンボールを持参して集荷）、ネットオフ（1点から送料無料）、にこスマ（コンビニ等から発送）、ブックオフ（宅配は送料・手数料無料）、携帯市場（集荷の送料無料）が該当します。一方、買取ルデヤ（元払い）とツクモ（発払い）は送料が利用者負担です。"], links: [{ href: "/kaitori/geo-kaitori/", label: "ゲオ" }, { href: "/kaitori/netoff/", label: "ネットオフ" }, { href: "/kaitori/nicosuma-kaitori/", label: "にこスマ" }, { href: "/kaitori/bookoff-mobile/", label: "ブックオフ" }, { href: "/kaitori/keitai-ichiba/", label: "携帯市場" }] },
+          { cells: ["近くの店ですぐ売る", "店頭買取。ブックオフ（全国の店舗・予約不要）、大黒屋（全国の店舗）、古本市場（全国の店舗。一部店舗は取扱なし）、セカンドストリート（スマホ・タブレットは店頭買取のみ）などが対応しています。"], links: [{ href: "/kaitori/bookoff-mobile/", label: "ブックオフ" }, { href: "/kaitori/daikoku-mobile/", label: "大黒屋" }, { href: "/kaitori/furuichi/", label: "古本市場" }, { href: "/kaitori/2nd-street/", label: "セカンドストリート" }] },
+          { cells: ["画面割れ・故障がある", "故障品の買取を公式に記載している社。携帯市場（「壊れたものでもすべて買取できます」と記載）、にこスマ（機能不良品をCグレードとして査定）、イオシス（画面割れ・破損品をDランク・ジャンクとして買取。起動・充電ができないものは不可）。一方、ネットオフと、ブックオフの宅配買取は、電源が入らないなどの動作不良品を受け付けていません。"], links: [{ href: "/kaitori/keitai-ichiba/", label: "携帯市場" }, { href: "/kaitori/nicosuma-kaitori/", label: "にこスマ" }, { href: "/kaitori/iosys-kaitori/", label: "イオシス" }] },
+          { cells: ["未開封の新品を売る", "買取ルデヤは、よくある質問で新品・未開封の商品を基本の買取対象としています（中古品はNintendo Switch本体に限ると記載）。使用済みのiPadは、上の各社が対象です。"], links: [{ href: "/kaitori/kaitori-rudeya/", label: "買取ルデヤ" }] },
+          { cells: ["複数の買取店の査定額を比べる", "一括査定・価格比較サービス。おいくら・ヒカカク！などで、複数の買取店から見積もりを受け取れます。取引は見積もりを出した買取店と直接行います。"], links: [{ href: "/kaitori/oikura/", label: "おいくら" }, { href: "/kaitori/hikakaku/", label: "ヒカカク！" }] },
+        ],
+        note: "※ 表の記載は、各社の業者ページに掲載している公式サイトの確認内容の要約です（確認日は各社ページに記載）。当サイトは機種ごとの買取価格を掲載していないため、金額は各社の公式サイトや査定でご確認ください。",
+      }}
       h1="iPad・タブレットの買取｜モデルの見分け方と宅配買取サービスの条件比較"
       intro="iPadは「iPad」「iPad Air」「iPad Pro」「iPad mini」の各シリーズに複数の世代があり、さらにWi-FiモデルとWi-Fi + Cellularモデルで条件が分かれます。Androidタブレットはメーカー・型番の幅が広く、対象外となる機種もあります。本ページでは、タブレットの売却前に確認したい一般的な判断ポイントと、掲載サービスの公式サイトで確認した条件をご説明します。"
       points={[
@@ -50,6 +64,10 @@ export default function TabletPage() {
         },
       ]}
       faqs={[
+        {
+          q: "iPadはどこで売るのがいいですか？",
+          a: "目的で分かれます。新しいApple製品を買うならApple Trade In（下取り）、自宅から送りたいなら送料無料の宅配買取（ゲオ・ネットオフ・にこスマ・ブックオフ・携帯市場など）、すぐに売りたいなら店頭買取（ブックオフ・大黒屋・古本市場など）が候補です。画面割れや故障がある場合は、故障品の買取を公式に記載している社（携帯市場・にこスマ・イオシスなど）を選びます。各社の条件は、このページ冒頭の表と各社ページでご確認ください。",
+        },
         {
           q: "Wi-FiモデルとCellularモデルで売り方は変わりますか？",
           a: "初期化や「探す」解除の手順は同じですが、Cellularモデルはキャリア契約に紐づく端末のため、ネットワーク利用制限の確認とSIMカードの取り出しが追加で必要です。買取条件が両モデルで分かれるのも一般的なため、お申し込みの際は、どちらのモデルかを正確に選択してください。",

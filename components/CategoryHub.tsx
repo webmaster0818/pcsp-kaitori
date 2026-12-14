@@ -27,6 +27,14 @@ export interface HubProps {
   faqs: { q: string; a: string }[];
   /** 関連ガイドへの導線 */
   guides?: { href: string; label: string; desc: string }[];
+  /** 冒頭の答え（売り先の選び方の表。任意・掲載社データの記載にもとづく） */
+  answer?: {
+    heading: string;
+    text: string;
+    columns: [string, string, string];
+    rows: { cells: [string, string]; links: { href: string; label: string }[] }[];
+    note: string;
+  };
   /** 世代別・機種別ページへの導線（任意） */
   models?: {
     title: string;
@@ -46,6 +54,7 @@ export default function CategoryHub({
   faqs,
   guides = [],
   models,
+  answer,
 }: HubProps) {
   const hubCompanies = cat.companySlugs.map((s) => getCompany(s));
   const otherCats = categories.filter((c) => c.slug !== cat.slug);
@@ -65,6 +74,42 @@ export default function CategoryHub({
           {h1}
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">{intro}</p>
+
+        {/* 冒頭の答え：売り先の選び方（任意） */}
+        {answer && (
+          <section className="mt-8 max-w-4xl border-2 border-vermilion bg-chalk-warm p-5 md:p-6">
+            <h2 className="font-display text-base text-steel-900 md:text-lg">{answer.heading}</h2>
+            <p className="mt-3 text-sm leading-loose text-steel-800">{answer.text}</p>
+            <div className="mt-4 overflow-x-auto border border-chalk-line bg-chalk-card">
+              <table className="spec-table min-w-[640px]">
+                <thead>
+                  <tr>
+                    {answer.columns.map((h) => (
+                      <th key={h} scope="col">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {answer.rows.map((r) => (
+                    <tr key={r.cells[0]}>
+                      <th scope="row" className="w-40 md:w-48">{r.cells[0]}</th>
+                      <td>{r.cells[1]}</td>
+                      <td>
+                        {r.links.map((l, i) => (
+                          <span key={l.href}>
+                            {i > 0 && "・"}
+                            <Link href={l.href} className="text-vermilion underline underline-offset-4">{l.label}</Link>
+                          </span>
+                        ))}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-xs leading-relaxed text-steel-500">{answer.note}</p>
+          </section>
+        )}
 
         {/* 世代別・機種別ページ（任意） */}
         {models && models.items.length > 0 && (
