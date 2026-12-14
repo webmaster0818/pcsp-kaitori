@@ -50,6 +50,11 @@ export default function Iphone12Page() {
           d: "掲載各社の一覧では、「iPhone 12 mini」が無印とは別の項目として掲載されています。小型の端末を売却する場合は、miniの項目を選択してください。機種名は「設定」→「一般」→「情報」で確認できます。電源が入らない端末は、にこスマ買取が刻印や検査ツールでのIMEI確認に触れています。",
         },
       ]}
+      variantLinks={[
+        { href: "/iphone/iphone-12-mini/", label: "iPhone 12 miniの買取", desc: "容量とSIMロック解除で分かれる価格の行と、iPhone 12との見分け方" },
+        { href: "/iphone/iphone-12-pro/", label: "iPhone 12 Proの買取", desc: "未使用は同じでSIMロック解除で中古が分かれる価格の行" },
+        { href: "/iphone/iphone-12-pro-max/", label: "iPhone 12 Pro Maxの買取", desc: "容量とSIMロック解除で分かれる価格の行と、12 Proとの見分け方" },
+      ]}
       faqs={[
         {
           q: "画面が割れたiPhone 12は、どこに出せばよいですか？",

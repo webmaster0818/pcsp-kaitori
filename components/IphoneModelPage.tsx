@@ -163,6 +163,8 @@ export interface IphoneModelPageProps {
   /** 世代固有の注意点 */
   genPoints: { t: string; d: string }[];
   faqs: { q: string; a: string }[];
+  /** 同じ世代のモデル別ページへのリンク（関連ページの先頭に表示） */
+  variantLinks?: { href: string; label: string; desc: string }[];
 }
 
 export default function IphoneModelPage({
@@ -177,6 +179,7 @@ export default function IphoneModelPage({
   restrictionNote,
   genPoints,
   faqs,
+  variantLinks = [],
 }: IphoneModelPageProps) {
   const others = otherIphoneModels(model.slug);
   const sources = LINEUP_SOURCES.map((s) => ({ ...s, company: getCompany(s.slug) }));
@@ -405,6 +408,14 @@ export default function IphoneModelPage({
         <section className="mt-14">
           <h2 className="section-title mb-6">関連ページ</h2>
           <ul className="grid gap-3 text-sm md:grid-cols-2">
+            {variantLinks.map((v) => (
+              <li key={v.href}>
+                <Link href={v.href} className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                  <span className="font-display text-steel-900">{v.label}</span>
+                  <span className="mt-1 block text-xs text-steel-500">{v.desc}</span>
+                </Link>
+              </li>
+            ))}
             {others.map((m) => (
               <li key={m.slug}>
                 <Link href={m.path} className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
