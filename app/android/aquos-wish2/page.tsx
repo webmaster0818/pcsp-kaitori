@@ -174,6 +174,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/aquos-wish4/", label: "AQUOS wish4の買取", desc: "5つの型番の価格の行と修理受付の期限" },
   {
     "href": "/android/xperia-5-iv/",
     "label": "Xperia 5 IVの買取",

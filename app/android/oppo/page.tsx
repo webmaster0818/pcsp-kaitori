@@ -240,6 +240,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/oppo-reno10-pro/", label: "OPPO Reno10 Pro 5Gの買取", desc: "A302OP・CPH2541の価格の行と行がない窓口" },
   {
     "href": "/android/huawei/",
     "label": "HUAWEIスマホの買取",

@@ -102,6 +102,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/aquos-wish4/", label: "AQUOS wish4の買取", desc: "5つの型番の価格の行と修理受付の期限" },
   { href: "/android/arrows/", label: "arrowsの買取", desc: "価格一覧139件のシリーズ別内訳と販路で分かれる行" },
   { href: "/android/aquos-sense9/", label: "AQUOS sense9の買取", desc: "4つの型番と修理受付" },
   { href: "/android/aquos-sense8/", label: "AQUOS sense8の買取", desc: "SH-M26・SH-54D・SHG11の価格の行" },

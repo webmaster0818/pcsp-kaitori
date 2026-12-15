@@ -276,6 +276,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/iphone/iphone-xs-max/", label: "iPhone XS Maxの買取", desc: "SIMロックと容量で変わる価格の行とモデル番号の確認" },
   {
     "href": "/iphone/iphone-11/",
     "label": "iPhone 11の買取",

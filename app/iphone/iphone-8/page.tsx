@@ -177,6 +177,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/iphone/iphone-8-plus/", label: "iPhone 8 Plusの買取", desc: "128GBの扱いが異なる3社の一覧とレッドの修理の区分" },
   {
     "href": "/iphone/iphone-7/",
     "label": "iPhone 7の買取価格",
