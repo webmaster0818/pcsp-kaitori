@@ -19,6 +19,16 @@ const LINEUP_SOURCES = [
   { slug: "daikoku-mobile", url: "https://kaitori.e-daikoku.com/mobile/" },
 ];
 
+/** 買取価格表に載っている機種・容量（data/companies.json の price_table と合わせる） */
+const PRICE_SCOPE: Record<string, string> = {
+  "/iphone/iphone-12/": "iPhone 12（64GB）",
+  "/iphone/iphone-13/": "iPhone 13（128GB）",
+  "/iphone/iphone-14/": "iPhone 14（128GB）",
+  "/iphone/iphone-15/": "iPhone 15・15 Pro（128GB）",
+  "/iphone/iphone-16/": "iPhone 16シリーズの一部の機種・容量",
+  "/iphone/iphone-se/": "iPhone SE（第2世代・第3世代、64GB）",
+};
+
 /** 売る前の準備（掲載社の公式記載に基づく共通手順） */
 const PREP_STEPS: { t: string; d: string }[] = [
   {
@@ -215,7 +225,7 @@ export default function IphoneModelPage({
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">{intro}</p>
         <p className="mt-4 max-w-3xl text-xs leading-loose text-steel-500">
-          公開日: {IPHONE_MODEL_PUBLISHED_LABEL}／掲載社の条件は、公式サイトで一次確認した内容です。買取価格は機種・状態・時期により大きく変動するため、当サイトでは買取価格・相場の数値を掲載しておりません。最新の金額は、各社公式サイトの表示をご確認ください。
+          公開日: {IPHONE_MODEL_PUBLISHED_LABEL}／掲載社の条件は、公式サイトで一次確認した内容です。買取価格は機種・状態・時期により大きく変動するため、本ページには買取価格・相場の数値を掲載しておりません。{PRICE_SCOPE[model.path] ?? model.name}の買取価格は、<Link href="/kaitori/furuichi/" className="text-vermilion underline underline-offset-4">古本市場の買取価格表</Link>{model.path === "/iphone/iphone-16/" && <>と<Link href="/kaitori/daikoku-mobile/" className="text-vermilion underline underline-offset-4">大黒屋の買取価格表</Link></>}に掲載しています。最新の金額は、各社公式サイトの表示をご確認ください。
         </p>
 
         {/* 冒頭の要点 */}

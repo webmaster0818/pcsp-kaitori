@@ -356,7 +356,7 @@ export default function Page() {
           Mac Studioの買取｜チップごとの部品番号と、価格表に掲載されている構成
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          {"Mac Studioは、Appleのデスクトップ型のMacです。本ページでは、Apple、Mac買取ネットの公式ページを2026年12月6日に開いて確認した内容と、価格表の部品番号をAppleの一覧と照合した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。"}
+          {"Mac Studioは、Appleのデスクトップ型のMacです。本ページでは、Apple、Mac買取ネットの公式ページを2026年12月6日に開いて確認した内容と、価格表の部品番号をAppleの一覧と照合した結果を整理しています。Mac Studioの買取店の金額は当サイトでは掲載しておりません。"}
         </p>
 
         {sections.map((s, i) =>

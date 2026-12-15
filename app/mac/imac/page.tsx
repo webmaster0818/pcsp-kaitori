@@ -106,7 +106,10 @@ export default function ImacPage() {
           iMacの買取｜年式と最終対応macOSの確認、デスクトップならではの付属品と画面の状態
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          iMacは、2021年以降のApple silicon（24インチ）と、それ以前のIntel（21.5インチ・27インチ）で、対応するmacOSの範囲が分かれます。デスクトップのため、キーボード・マウス・電源ケーブルの欠品や、画面の曇り・光漏れも査定に関わります。本ページでは、Appleの識別ページの年式・機種ID・最終対応のmacOSと、Mac買取ネットの価格表の内訳、減額の条件を、{CHECKED}に公式ページを開いて確認した内容で整理しています。機種ごとの金額は当サイトでは掲載しておりません。
+          iMacは、2021年以降のApple silicon（24インチ）と、それ以前のIntel（21.5インチ・27インチ）で、対応するmacOSの範囲が分かれます。デスクトップのため、キーボード・マウス・電源ケーブルの欠品や、画面の曇り・光漏れも査定に関わります。本ページでは、Appleの識別ページの年式・機種ID・最終対応のmacOSと、Mac買取ネットの価格表の内訳、減額の条件を、{CHECKED}に公式ページを開いて確認した内容で整理しています。iMacの買取店の金額は当サイトでは掲載しておりません。
+          Appleの最大下取り額は、
+          <Link href="/kaitori/apple-trade-in/" className="text-vermilion underline underline-offset-4">Apple Trade Inのページ</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import CategoryHub from "@/components/CategoryHub";
 import { getCategory } from "@/lib/companies";
 import { iphoneModels } from "@/lib/iphone-models";
@@ -26,7 +27,7 @@ export default function IphonePage() {
           label: `${m.name}の売却前の確認事項`,
           desc: m.summary,
         })),
-        note: "※ 上記以外の世代（iPhone XR・XS Max・7など）も、掲載社の機種一覧には掲載されています。世代別ページを用意していない機種については、本ページの判断ポイントと各社の一次確認情報のページをご覧ください。買取価格は機種・状態・時期により大きく変動するため、当サイトでは金額・相場の数値を掲載しておりません。",
+        note: <>※ 上記以外の世代（iPhone XR・XS Max・7など）も、掲載社の機種一覧には掲載されています。世代別ページを用意していない機種については、本ページの判断ポイントと各社の一次確認情報のページをご覧ください。主な機種の買取価格は、<Link href="/kaitori/furuichi/" className="text-vermilion underline underline-offset-4">古本市場の買取価格表</Link>と<Link href="/kaitori/daikoku-mobile/" className="text-vermilion underline underline-offset-4">大黒屋の買取価格表</Link>に掲載しています。</>,
       }}
       points={[
         {

@@ -300,7 +300,7 @@ export default function OppoPage() {
           OPPOの買取｜シリーズ別の件数と、販路で分かれる価格の行
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          OPPOのスマホは、SIMフリーのほか楽天モバイル・ワイモバイル・UQモバイルなどで販売され、買取店の一覧では販路ごとに行が分かれています。本ページでは、OPPO、ゲオ、にこスマ買取、ネットオフの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果165件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          OPPOのスマホは、SIMフリーのほか楽天モバイル・ワイモバイル・UQモバイルなどで販売され、買取店の一覧では販路ごとに行が分かれています。本ページでは、OPPO、ゲオ、にこスマ買取、ネットオフの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果165件を当サイトで集計した結果を整理しています。OPPOの買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

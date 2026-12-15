@@ -264,7 +264,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "当サイトにSurface Laptopの買取価格は掲載されていますか？",
-    "a": "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、価格表に掲載されている構成の内訳と、更新期間の情報を整理しています。"
+    "a": "本ページには買取店の価格を掲載しておりません。状態で分かれ、日々更新されるためです。Surface Laptop 2〜5、第7世代、13インチ（第1版）のパソコン工房の買取上限価格は、「Surfaceの買取のページ」に掲載しています。本ページでは、価格表に掲載されている構成の内訳と、更新期間の情報を整理しています。"
   },
   {
     "q": "初代のSurface Laptopは買い取ってもらえますか？",
@@ -399,7 +399,10 @@ export default function Page() {
           Surface Laptopの買取｜世代・画面サイズ・CPUで分かれる価格表の行と、型番の確かめ方
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          {"Surface Laptopは、2017年から販売されているMicrosoftのノートPCのシリーズです。本ページでは、パソコン工房のSurface買取価格表と、Microsoftのサポートページを2026年12月6日に開いて確認した内容を整理しています。件数・倍率は当サイトで集計したもので、買取店の金額は当サイトでは掲載しておりません。Surface Laptop Go・Surface Laptop Studioは別の行として数え、本ページの集計には含めていません。"}
+          {"Surface Laptopは、2017年から販売されているMicrosoftのノートPCのシリーズです。本ページでは、パソコン工房のSurface買取価格表と、Microsoftのサポートページを2026年12月6日に開いて確認した内容を整理しています。件数・倍率は当サイトで集計したもので、買取店の金額は本ページには掲載しておりません。Surface Laptop Go・Surface Laptop Studioは別の行として数え、本ページの集計には含めていません。"}
+          Surface Laptop 2〜5、第7世代、13インチ（第1版）のパソコン工房の買取上限価格は、
+          <Link href="/pc/surface/" className="text-vermilion underline underline-offset-4">Surfaceの買取のページ</Link>
+          に掲載しています。
         </p>
 
         {sections.map((s, i) =>

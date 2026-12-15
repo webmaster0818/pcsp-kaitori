@@ -85,7 +85,7 @@ const cards3: { t: string; d: string; href?: string }[] = [
 const faqs = [
   {
     q: "当サイトにAQUOSの買取価格は掲載されていますか？",
-    a: "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、シリーズと販路による行の分かれ方を整理しています。",
+    a: "本ページには買取店の価格を掲載しておりません。状態で分かれ、日々更新されるためです。AQUOS sense4とsense6・sense6sの買取価格は、「AQUOS sense4」と「AQUOS sense6」のページに、AQUOS R9 pro・sense9・wish2の新品の買取価格は、「大黒屋の買取価格表」に掲載しています。本ページでは、シリーズと販路による行の分かれ方を整理しています。",
   },
   {
     q: "AQUOSの型番から、どこで買った端末かわかりますか？",
@@ -135,7 +135,14 @@ export default function AquosPage() {
           AQUOSの買取｜シリーズ別・販路別の件数と、型番で見分ける購入先
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          AQUOSは、ドコモ・au・ソフトバンク・ワイモバイル・楽天モバイルとSIMフリーで販売され、買取店の一覧では販路ごとに行が分かれています。本ページでは、ゲオとシャープの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果575件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          AQUOSは、ドコモ・au・ソフトバンク・ワイモバイル・楽天モバイルとSIMフリーで販売され、買取店の一覧では販路ごとに行が分かれています。本ページでは、ゲオとシャープの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果575件を当サイトで集計した結果を整理しています。買取店の金額は本ページには掲載しておりません。
+          AQUOS sense4とsense6・sense6sの買取価格は、
+          <Link href="/android/aquos-sense4/" className="text-vermilion underline underline-offset-4">AQUOS sense4</Link>
+          と
+          <Link href="/android/aquos-sense6/" className="text-vermilion underline underline-offset-4">AQUOS sense6</Link>
+          のページに、AQUOS R9 pro・sense9・wish2の新品の買取価格は、
+          <Link href="/kaitori/daikoku-mobile/" className="text-vermilion underline underline-offset-4">大黒屋の買取価格表</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

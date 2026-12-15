@@ -183,7 +183,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "当サイトにSurface Pro 6の買取価格は掲載されていますか？",
-    "a": "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、価格表に掲載されている構成と、更新期間の情報を整理しています。"
+    "a": "本ページには買取店の価格を掲載しておりません。状態で分かれ、日々更新されるためです。Surface Pro 6のパソコン工房の買取上限価格は、「Surfaceの買取のページ」に掲載しています。本ページでは、価格表に掲載されている構成と、更新期間の情報を整理しています。"
   },
   {
     "q": "Surface Pro 6はWindows 11にできますか？",
@@ -318,7 +318,10 @@ export default function Page() {
           Surface Pro 6の買取｜価格表16件の構成と、サービス終了後の更新・Windows 11への対応
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          {"Surface Pro 6は、2018年10月16日にリリースされたMicrosoftのSurface Proシリーズのモデルです。本ページでは、パソコン工房のSurface買取価格表と、Microsoftのサポートページを2026年12月6日に開いて確認した内容を整理しています。件数・倍率は当サイトで集計したもので、買取店の金額は当サイトでは掲載しておりません。"}
+          {"Surface Pro 6は、2018年10月16日にリリースされたMicrosoftのSurface Proシリーズのモデルです。本ページでは、パソコン工房のSurface買取価格表と、Microsoftのサポートページを2026年12月6日に開いて確認した内容を整理しています。件数・倍率は当サイトで集計したもので、買取店の金額は本ページには掲載しておりません。"}
+          Surface Pro 6のパソコン工房の買取上限価格は、
+          <Link href="/pc/surface/" className="text-vermilion underline underline-offset-4">Surfaceの買取のページ</Link>
+          に掲載しています。
         </p>
 
         {sections.map((s, i) =>

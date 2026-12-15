@@ -230,7 +230,7 @@ export default function MacbookNeoPage() {
           MacBook Neoの買取｜部品番号と容量の見分け方、付属品と状態ランクの条件
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          MacBook Neoは、A18 Proチップと8GBメモリを搭載し、256GBと512GBの2つのモデルがあるMacです。本ページでは、Appleの仕様・サポートページと、Mac買取ネットの価格表・状態ランクのページを{CHECKED}に開いて確認した内容と、価格表8件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          MacBook Neoは、A18 Proチップと8GBメモリを搭載し、256GBと512GBの2つのモデルがあるMacです。本ページでは、Appleの仕様・サポートページと、Mac買取ネットの価格表・状態ランクのページを{CHECKED}に開いて確認した内容と、価格表8件を当サイトで集計した結果を整理しています。MacBook Neoの買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

@@ -348,7 +348,7 @@ export default function Page() {
           Google Pixelの買取価格の調べ方｜世代別の価格の行とアップデートの提供期間
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          {"Google Pixelは毎年新しい世代が発売され、同じ世代でも無印・Pro・Pro XL・a・Foldと機種が分かれます。本ページでは、ゲオ・にこスマ買取の買取価格のページと、Google Pixel ヘルプのアップデートの案内を2026年12月7日に開いて確認した内容を整理しています。買取店の金額は日々変わるため、当サイトでは掲載しておりません。"}
+          {"Google Pixelは毎年新しい世代が発売され、同じ世代でも無印・Pro・Pro XL・a・Foldと機種が分かれます。本ページでは、ゲオ・にこスマ買取の買取価格のページと、Google Pixel ヘルプのアップデートの案内を2026年12月7日に開いて確認した内容を整理しています。Google Pixelの買取店の金額は日々変わるため、当サイトでは掲載しておりません。"}
         </p>
 
         {sections.map((s, i) =>

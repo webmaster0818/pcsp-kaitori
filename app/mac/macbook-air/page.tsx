@@ -103,7 +103,10 @@ export default function MacbookAirPage() {
           MacBook Airの買取｜IntelとApple siliconの見分け方、色ごとの価格行と状態ランク
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          MacBook Airは、同じ2020年でもEarly 2020はIntel（Core i3・Core i5など）、Late 2020はApple M1と、年式の表記でチップが分かれます（Mac買取ネットの価格表の表記）。IntelのモデルとApple siliconのモデルが並存しており、さらに13インチと15インチ、色によって価格表の行が分かれます。本ページでは、Apple公式の識別ページでモデルを特定する方法、Mac専門の買取サービスであるMac買取ネットの価格表の内訳と状態ランク・付属品の減額条件を、{CHECKED}に公式ページを開いて確認した内容で整理しています。機種ごとの金額は当サイトでは掲載しておりません。
+          MacBook Airは、同じ2020年でもEarly 2020はIntel（Core i3・Core i5など）、Late 2020はApple M1と、年式の表記でチップが分かれます（Mac買取ネットの価格表の表記）。IntelのモデルとApple siliconのモデルが並存しており、さらに13インチと15インチ、色によって価格表の行が分かれます。本ページでは、Apple公式の識別ページでモデルを特定する方法、Mac専門の買取サービスであるMac買取ネットの価格表の内訳と状態ランク・付属品の減額条件を、{CHECKED}に公式ページを開いて確認した内容で整理しています。MacBook Airの買取店の金額は当サイトでは掲載しておりません。
+          Appleの最大下取り額は、
+          <Link href="/kaitori/apple-trade-in/" className="text-vermilion underline underline-offset-4">Apple Trade Inのページ</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

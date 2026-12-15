@@ -239,7 +239,7 @@ export default function OppoReno7aPage() {
           OPPO Reno7 Aの買取｜価格を掲載している会社と、SIMスロット・付属品の違い
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          OPPO Reno7 Aは、価格の一覧に載せている会社と載せていない会社が分かれる機種です。本ページでは、OPPOの公式の仕様ページ、ゲオ・にこスマ買取・ネットオフの公式ページを{CHECKED}に開いて確認した内容を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          OPPO Reno7 Aは、価格の一覧に載せている会社と載せていない会社が分かれる機種です。本ページでは、OPPOの公式の仕様ページ、ゲオ・にこスマ買取・ネットオフの公式ページを{CHECKED}に開いて確認した内容を整理しています。OPPO Reno7 Aの買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import CategoryHub from "@/components/CategoryHub";
 import { getCategory } from "@/lib/companies";
 
@@ -27,7 +28,7 @@ export default function TabletPage() {
           { cells: ["未開封の新品を売る", "買取ルデヤは、よくある質問で新品・未開封の商品を基本の買取対象としています（中古品はNintendo Switch本体に限ると記載）。使用済みのiPadは、上の各社が対象です。"], links: [{ href: "/kaitori/kaitori-rudeya/", label: "買取ルデヤ" }] },
           { cells: ["複数の買取店の査定額を比べる", "一括査定・価格比較サービス。おいくら・ヒカカク！などで、複数の買取店から見積もりを受け取れます。取引は見積もりを出した買取店と直接行います。"], links: [{ href: "/kaitori/oikura/", label: "おいくら" }, { href: "/kaitori/hikakaku/", label: "ヒカカク！" }] },
         ],
-        note: "※ 表の記載は、各社の業者ページに掲載している公式サイトの確認内容の要約です（確認日は各社ページに記載）。当サイトは機種ごとの買取価格を掲載していないため、金額は各社の公式サイトや査定でご確認ください。",
+        note: <>※ 表の記載は、各社の業者ページに掲載している公式サイトの確認内容の要約です（確認日は各社ページに記載）。iPadの世代・容量別の買取価格は、<Link href="/tablet/kaitori-kakaku/" className="text-vermilion underline underline-offset-4">iPadの買取価格</Link>・<Link href="/tablet/ipad-pro/" className="text-vermilion underline underline-offset-4">iPad Pro</Link>・<Link href="/tablet/ipad-air/" className="text-vermilion underline underline-offset-4">iPad Air</Link>・<Link href="/tablet/ipad-mini/" className="text-vermilion underline underline-offset-4">iPad mini</Link>のページに掲載しています。最新の金額は、各社の公式サイトや査定でご確認ください。</>,
       }}
       h1="iPad・タブレットの買取｜モデルの見分け方と宅配買取サービスの条件比較"
       intro="iPadは「iPad」「iPad Air」「iPad Pro」「iPad mini」の各シリーズに複数の世代があり、さらにWi-FiモデルとWi-Fi + Cellularモデルで条件が分かれます。Androidタブレットはメーカー・型番の幅が広く、対象外となる機種もあります。本ページでは、タブレットの売却前に確認したい一般的な判断ポイントと、掲載サービスの公式サイトで確認した条件をご説明します。"

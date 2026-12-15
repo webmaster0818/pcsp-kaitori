@@ -103,7 +103,10 @@ export default function MacbookProPage() {
           MacBook Proの買取｜モデルの特定、状態ランクと付属品による減額、公式の価格表の読み方
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          MacBook Proは、画面サイズ・チップ・メモリ・ストレージの組み合わせで買取価格が細かく分かれます。本ページでは、Appleの公式の案内でモデルを特定する方法、Mac専門の買取サービスであるMac買取ネットが公開している状態ランクと付属品の減額条件、価格表の金額が何を指すかを、{CHECKED}に公式ページを開いて確認した内容で整理しています。機種ごとの金額は当サイトでは掲載しておりません。
+          MacBook Proは、画面サイズ・チップ・メモリ・ストレージの組み合わせで買取価格が細かく分かれます。本ページでは、Appleの公式の案内でモデルを特定する方法、Mac専門の買取サービスであるMac買取ネットが公開している状態ランクと付属品の減額条件、価格表の金額が何を指すかを、{CHECKED}に公式ページを開いて確認した内容で整理しています。MacBook Proの買取店の金額は当サイトでは掲載しておりません。
+          Appleの最大下取り額は、
+          <Link href="/kaitori/apple-trade-in/" className="text-vermilion underline underline-offset-4">Apple Trade Inのページ</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

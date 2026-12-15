@@ -74,7 +74,7 @@ const steps: { t: string; d: string; href?: string }[] = [
 const faqs = [
   {
     q: "当サイトにiPad Air 2の買取価格は掲載されていますか？",
-    a: "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、モデルの見分け方と、価格ページの分け方・状態の基準を整理しています。",
+    a: "本ページには買取店の価格を掲載しておりません。状態で分かれ、日々更新されるためです。iPad Air 2の買取価格は、「iPad Airの買取のページ」に掲載しています。本ページでは、モデルの見分け方と、価格ページの分け方・状態の基準を整理しています。",
   },
   {
     q: "iPad Air 2はAppleで修理できますか？",
@@ -149,7 +149,10 @@ export default function IpadAir2Page() {
           iPad Air 2の買取｜A1566・A1567の見分け方と、オブソリート製品の扱い
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          iPad Air 2は、Appleが2014年後期に発売したiPadです。本ページでは、Appleのサポートページと、ネットオフ・パソコン工房の公式ページを{CHECKED}に開いて確認した内容を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          iPad Air 2は、Appleが2014年後期に発売したiPadです。本ページでは、Appleのサポートページと、ネットオフ・パソコン工房の公式ページを{CHECKED}に開いて確認した内容を整理しています。買取店の金額は本ページには掲載しておりません。
+          iPad Air 2の買取価格は、
+          <Link href="/tablet/ipad-air/" className="text-vermilion underline underline-offset-4">iPad Airの買取のページ</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

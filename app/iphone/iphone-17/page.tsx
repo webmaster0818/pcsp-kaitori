@@ -92,7 +92,7 @@ const steps = [
 const faqs = [
   {
     q: "当サイトにiPhone 17の機種ごとの買取価格は掲載されていますか？",
-    a: "各社の買取価格は掲載しておりません。日々更新され、状態でも変わるためです。本ページでは、価格を分ける条件（ゲオの一覧では容量）と、各社の価格の示し方を整理しています。Apple Trade Inの最大下取り額は、Appleの公式ページの掲載値（2026年12月2日確認）です。",
+    a: "本ページには各社の買取価格を掲載しておりません。日々更新され、状態でも変わるためです。iPhone 17シリーズの一部の機種・容量の買取価格は、「古本市場の買取価格表」と「大黒屋の買取価格表」に掲載しています。本ページでは、価格を分ける条件（ゲオの一覧では容量）と、各社の価格の示し方を整理しています。Apple Trade Inの最大下取り額は、Appleの公式ページの掲載値（2026年12月2日確認）です。",
   },
   {
     q: "キャリアで買ったiPhone 17は、SIMフリーより安くなりますか？",
@@ -127,6 +127,11 @@ export default function Iphone17Page() {
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           iPhone 17シリーズは、2025年発売の17・17 Pro・17 Pro Maxと、2026年発売の17eの4機種です。買取店の一覧でも4機種は別の項目になっているため、まず機種と容量を正確に特定することが大切です。本ページでは、Appleの識別ページ、ゲオ・ネットオフ・Apple Trade Inの公式ページを{CHECKED}に開いて確認した内容と、ゲオの価格一覧185件を当サイトで集計した結果をもとに、売る前の確認事項を整理しています。
+          iPhone 17シリーズの一部の機種・容量の買取価格は、
+          <Link href="/kaitori/furuichi/" className="text-vermilion underline underline-offset-4">古本市場の買取価格表</Link>
+          と
+          <Link href="/kaitori/daikoku-mobile/" className="text-vermilion underline underline-offset-4">大黒屋の買取価格表</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

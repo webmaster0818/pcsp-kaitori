@@ -79,7 +79,7 @@ const steps: { t: string; d: string; href?: string }[] = [
 const faqs = [
   {
     q: "当サイトにSurface Goの買取価格は掲載されていますか？",
-    a: "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、世代ごとの更新期間と、価格表の掲載状況を整理しています。",
+    a: "本ページには買取店の価格を掲載しておりません。状態で分かれ、日々更新されるためです。Surface Go 3のパソコン工房の買取上限価格は、「Surfaceの買取のページ」に掲載しています。初代・Go 2・Go 4の価格は、当サイトでは掲載しておりません。本ページでは、世代ごとの更新期間と、価格表の掲載状況を整理しています。",
   },
   {
     q: "初代のSurface GoはWindows 11にできますか？",
@@ -154,7 +154,10 @@ export default function SurfaceGoPage() {
           Surface Goの買取｜初代〜Go 4の更新期間とWindows 11への対応、価格表に載る3件
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Surface Goは、2018年の初代から2023年のGo 4まで、世代ごとに更新の期間が異なります。本ページでは、Microsoftのサポートページと、パソコン工房のSurface買取価格表、ゲオの検索結果を{CHECKED}に開いて確認した内容を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          Surface Goは、2018年の初代から2023年のGo 4まで、世代ごとに更新の期間が異なります。本ページでは、Microsoftのサポートページと、パソコン工房のSurface買取価格表、ゲオの検索結果を{CHECKED}に開いて確認した内容を整理しています。買取店の金額は本ページには掲載しておりません。
+          Surface Go 3のパソコン工房の買取上限価格は、
+          <Link href="/pc/surface/" className="text-vermilion underline underline-offset-4">Surfaceの買取のページ</Link>
+          に掲載しています。初代・Go 2・Go 4の価格は、当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

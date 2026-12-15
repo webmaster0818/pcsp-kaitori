@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import CategoryHub from "@/components/CategoryHub";
 import { getCategory } from "@/lib/companies";
 
@@ -26,7 +27,7 @@ export default function MacPage() {
           { cells: ["自宅に来てもらう（出張）", "ハードオフ（パソコンは出張買取に対応）、エコリング（スマホ・PCは店頭・出張の品目に掲載）、セカンドストリート（パソコンを含む家電は店頭・宅配・出張）が出張買取を掲載しています。"], links: [{ href: "/kaitori/hardoff/", label: "ハードオフ" }, { href: "/kaitori/eco-ring/", label: "エコリング" }, { href: "/kaitori/2nd-street/", label: "セカンドストリート" }] },
           { cells: ["送料の負担に注意する社", "ツクモ（配送買取は発払い）、買取けんさく君、買取ルデヤ（元払い）は、送料が利用者負担です。買取ルデヤは新品・未開封の商品を基本の買取対象とし、Mac bookは「アップル保証開始済は買取不可」と記載しています。"], links: [{ href: "/kaitori/tsukumo-kaitori/", label: "ツクモ" }, { href: "/kaitori/kaitori-kensakukun/", label: "買取けんさく君" }, { href: "/kaitori/kaitori-rudeya/", label: "買取ルデヤ" }] },
         ],
-        note: "※ 表の記載は、各社の業者ページに掲載している公式サイトの確認内容の要約です（確認日は各社ページに記載）。当サイトは機種ごとの買取価格を掲載していないため、金額は各社の公式サイトや査定でご確認ください。",
+        note: <>※ 表の記載は、各社の業者ページに掲載している公式サイトの確認内容の要約です（確認日は各社ページに記載）。当サイトではMacの買取店の価格を機種ごとに掲載していないため、金額は各社の公式サイトや査定でご確認ください。</>,
       }}
       h1="Mac・MacBookの買取｜専門サービスへの発送前に確認したい判断ポイント"
       intro="MacBook Air・MacBook Pro・iMac・Mac mini・Mac Studioは、モデルの世代とチップ（Intel／Apple silicon）、メモリ・ストレージ構成で買取条件が細かく分かれます。Macを専門に扱う買取サービスという選択肢もあり、モデルの特定や構成の確認に精通した体制を掲げている場合があります。本ページでは、Macの売却前に確認したい一般的な判断ポイントと、掲載サービスの公式サイトで確認した条件をご説明します。"
@@ -42,7 +43,7 @@ export default function MacPage() {
           { href: "/mac/mac-pro/", label: "Mac Proの買取", desc: "年式ごとの部品番号・最終対応macOSと価格表の掲載範囲" },
           { href: "/mac/mac-studio/", label: "Mac Studioの買取", desc: "チップごとの部品番号・機種IDと価格表の掲載範囲" },
         ],
-        note: "※ 当サイトでは機種ごとの買取価格は掲載しておりません。",
+        note: <>※ Macの買取店の機種ごとの価格は、当サイトでは掲載しておりません。Appleのシリーズ別の最大下取り額は、<Link href="/kaitori/apple-trade-in/" className="text-vermilion underline underline-offset-4">Apple Trade Inのページ</Link>に掲載しています。</>,
       }}
       points={[
         {

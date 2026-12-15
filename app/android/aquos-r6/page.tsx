@@ -126,7 +126,7 @@ export default function AquosR6Page() {
           AQUOS R6の買取｜3つの型番の価格の行と、販路で異なる修理受付の終了日
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          AQUOS R6は、ドコモ（SH-51B）・ソフトバンク（A101SH）・SIMフリー（SH-M22）で販売され、買取店の一覧では型番ごとに行が分かれています。本ページでは、ゲオ・NTTドコモ・ソフトバンク・シャープの公式ページを{CHECKED}に開いて確認した内容を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          AQUOS R6は、ドコモ（SH-51B）・ソフトバンク（A101SH）・SIMフリー（SH-M22）で販売され、買取店の一覧では型番ごとに行が分かれています。本ページでは、ゲオ・NTTドコモ・ソフトバンク・シャープの公式ページを{CHECKED}に開いて確認した内容を整理しています。AQUOS R6の買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

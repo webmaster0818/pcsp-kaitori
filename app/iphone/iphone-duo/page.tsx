@@ -166,7 +166,7 @@ const cards3: { t: string; d: string; href?: string }[] = [
 const faqs = [
   {
     "q": "当サイトにiPhone Duoの買取価格は掲載されていますか？",
-    "a": "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、価格の行の分かれ方と、各社の公式の条件を整理しています。"
+    "a": "本ページには買取店の価格を掲載しておりません。状態で分かれ、日々更新されるためです。iPhone Duoの新品の買取価格は、「大黒屋の買取価格表」に掲載しています。本ページでは、価格の行の分かれ方と、各社の公式の条件を整理しています。"
   },
   {
     "q": "キャリアで買ったiPhone Duoは、金額が下がりますか？",
@@ -238,7 +238,10 @@ export default function IphoneDuoPage() {
           iPhone Duoの買取｜容量で分かれる価格の行と、折りたたみ端末を売る前の確認
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          iPhone Duoは、2026年発売の折りたたみ式のiPhoneです。本ページでは、Appleの仕様・識別ページと、ゲオ・ネットオフ・にこスマ買取・Apple Trade Inの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果40件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          iPhone Duoは、2026年発売の折りたたみ式のiPhoneです。本ページでは、Appleの仕様・識別ページと、ゲオ・ネットオフ・にこスマ買取・Apple Trade Inの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果40件を当サイトで集計した結果を整理しています。買取店の金額は本ページには掲載しておりません。
+          iPhone Duoの新品の買取価格は、
+          <Link href="/kaitori/daikoku-mobile/" className="text-vermilion underline underline-offset-4">大黒屋の買取価格表</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

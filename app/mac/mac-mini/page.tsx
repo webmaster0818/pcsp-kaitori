@@ -228,7 +228,10 @@ export default function MacMiniPage() {
           Mac miniの買取｜部品番号で確かめる年式と、最終対応macOS・価格表の掲載範囲
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Mac miniは外観が似た世代が多く、年式と構成は機種IDと部品番号で見分けます。本ページでは、Appleの識別ページに載っている部品番号とMac買取ネットのMac mini価格表18件を照合した結果と、状態ランク・付属品の条件、Apple Trade Inの扱いを、{CHECKED}に公式ページを開いて確認した内容で整理しています。買取店の金額は当サイトでは掲載しておりません。
+          Mac miniは外観が似た世代が多く、年式と構成は機種IDと部品番号で見分けます。本ページでは、Appleの識別ページに載っている部品番号とMac買取ネットのMac mini価格表18件を照合した結果と、状態ランク・付属品の条件、Apple Trade Inの扱いを、{CHECKED}に公式ページを開いて確認した内容で整理しています。Mac miniの買取店の金額は当サイトでは掲載しておりません。
+          Appleの最大下取り額は、
+          <Link href="/kaitori/apple-trade-in/" className="text-vermilion underline underline-offset-4">Apple Trade Inのページ</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

@@ -89,7 +89,7 @@ const faqs = [
   },
   {
     q: "当サイトにドコモ版スマホの買取価格は掲載されていますか？",
-    a: "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、ゲオの一覧の構成と、売る前の確認事項を整理しています。",
+    a: "本ページには買取店の価格を掲載しておりません。状態で分かれ、日々更新されるためです。iPhoneやAndroidの一部の機種の買取価格は、「古本市場の買取価格表」と「大黒屋の買取価格表」などに掲載しています。本ページでは、ゲオの一覧の構成と、売る前の確認事項を整理しています。",
   },
 ];
 
@@ -123,7 +123,12 @@ export default function DocomoSumahoPage() {
           ドコモのスマホの買取｜SIMロック・ネットワーク利用制限の確認と、価格一覧の内訳
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          ドコモで購入したスマホやiPhoneは、買取店の一覧で「docomo」の行に分かれ、SIMロックやネットワーク利用制限の状態が査定に関わります。本ページでは、NTTドコモ、ゲオ、にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオのdocomoの区分を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          ドコモで購入したスマホやiPhoneは、買取店の一覧で「docomo」の行に分かれ、SIMロックやネットワーク利用制限の状態が査定に関わります。本ページでは、NTTドコモ、ゲオ、にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオのdocomoの区分を当サイトで集計した結果を整理しています。買取店の金額は本ページには掲載しておりません。
+          iPhoneやAndroidの一部の機種の買取価格は、
+          <Link href="/kaitori/furuichi/" className="text-vermilion underline underline-offset-4">古本市場の買取価格表</Link>
+          と
+          <Link href="/kaitori/daikoku-mobile/" className="text-vermilion underline underline-offset-4">大黒屋の買取価格表</Link>
+          などに掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

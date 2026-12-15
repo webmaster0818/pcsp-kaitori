@@ -88,7 +88,7 @@ const cards3: { t: string; d: string; href?: string }[] = [
 const faqs = [
   {
     q: "当サイトにGalaxyの買取価格は掲載されていますか？",
-    a: "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、価格一覧のシリーズと販路による行の分かれ方を整理しています。",
+    a: "本ページには買取店の価格を掲載しておりません。状態で分かれ、日々更新されるためです。Galaxy S25・S24・A55 5Gの新品の買取価格は、「大黒屋の買取価格表」に掲載しています。本ページでは、価格一覧のシリーズと販路による行の分かれ方を整理しています。",
   },
   {
     q: "Samsung公式でGalaxyを買い取ってもらえますか？",
@@ -145,7 +145,10 @@ export default function GalaxyPage() {
           Galaxyの買取価格の調べ方｜シリーズ別・販路別の件数と、Samsung公式の買取りサービス
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Galaxyは、ドコモ・au・ソフトバンク・楽天モバイルとSIMフリーで販売され、買取店の一覧では販路・容量・色ごとに行が分かれています。本ページでは、ゲオとSamsungの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果654件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          Galaxyは、ドコモ・au・ソフトバンク・楽天モバイルとSIMフリーで販売され、買取店の一覧では販路・容量・色ごとに行が分かれています。本ページでは、ゲオとSamsungの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果654件を当サイトで集計した結果を整理しています。買取店の金額は本ページには掲載しておりません。
+          Galaxy S25・S24・A55 5Gの新品の買取価格は、
+          <Link href="/kaitori/daikoku-mobile/" className="text-vermilion underline underline-offset-4">大黒屋の買取価格表</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

@@ -103,7 +103,7 @@ const steps = [
 const faqs = [
   {
     q: "当サイトにiPhone Airの買取価格は掲載されていますか？",
-    a: "各社の買取価格は掲載しておりません。容量・色・キャリア・状態で分かれ、日々更新されるためです。Apple Trade Inの最大下取り額（最大108,000円）は、Appleの公式ページの掲載値（2026年12月2日確認）です。",
+    a: "本ページには各社の買取価格を掲載しておりません。容量・色・キャリア・状態で分かれ、日々更新されるためです。iPhone Airの買取価格は、「古本市場の買取価格表」と「大黒屋の買取価格表」に掲載しています。Apple Trade Inの最大下取り額（最大108,000円）は、Appleの公式ページの掲載値（2026年12月2日確認）です。",
   },
   {
     q: "iPhone AirにSIMカードは入っていますか？",
@@ -138,6 +138,11 @@ export default function IphoneAirPage() {
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           iPhone Airは2025年発売の機種で、SIMトレイがなくeSIMのみで使用します。そのため、売る前の準備ではSIMカードを抜くかわりに、eSIMプロファイルを消去する必要があります。本ページでは、Appleの識別ページと売却前の案内、ゲオ・ネットオフ・Apple Trade Inの公式ページを{CHECKED}に開いて確認した内容で、モデルの確認方法と価格の示し方、売る前の手順を整理しています。
+          iPhone Airの買取価格は、
+          <Link href="/kaitori/furuichi/" className="text-vermilion underline underline-offset-4">古本市場の買取価格表</Link>
+          と
+          <Link href="/kaitori/daikoku-mobile/" className="text-vermilion underline underline-offset-4">大黒屋の買取価格表</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

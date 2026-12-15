@@ -245,7 +245,7 @@ export default function Xperia1VPage() {
           Xperia 1 Vの買取｜型番と容量で分かれる価格の行
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Xperia 1 Vは、ドコモ・au・ソフトバンクの256GBと、SIMフリーの512GBがある機種です。本ページでは、NTTドコモ、ゲオ、ネットオフ、にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果のうちXperia 1 Vの10件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          Xperia 1 Vは、ドコモ・au・ソフトバンクの256GBと、SIMフリーの512GBがある機種です。本ページでは、NTTドコモ、ゲオ、ネットオフ、にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果のうちXperia 1 Vの10件を当サイトで集計した結果を整理しています。Xperia 1 Vの買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

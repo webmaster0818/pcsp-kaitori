@@ -147,7 +147,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "当サイトにSurface Pro 9の買取価格は掲載されていますか？",
-    "a": "買取店の金額は掲載しておりません。状態や在庫で日々変わるためです。本ページでは、価格表にどの構成の行があるかと、金額の並び方を整理しています。"
+    "a": "本ページには買取店の金額を掲載しておりません。状態や在庫で日々変わるためです。Surface Pro 9のパソコン工房の買取上限価格は、「Surfaceの買取のページ」に掲載しています。本ページでは、価格表にどの構成の行があるかと、金額の並び方を整理しています。"
   },
   {
     "q": "色で買取の金額は変わりますか？",
@@ -282,7 +282,10 @@ export default function Page() {
           Surface Pro 9の買取｜価格表の4つの構成と、ドライバー更新の終了日
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          {"Surface Pro 9は、2022年10月25日にリリースされたSurface Proです。本ページでは、パソコン工房のSurface買取価格表、ゲオの検索結果、Microsoftのライフサイクルの表を2026年12月7日に開いて確認した内容と、価格表の行を当サイトで集計した結果を整理しています。買取店の金額は日々変わるため、当サイトでは掲載しておりません。"}
+          {"Surface Pro 9は、2022年10月25日にリリースされたSurface Proです。本ページでは、パソコン工房のSurface買取価格表、ゲオの検索結果、Microsoftのライフサイクルの表を2026年12月7日に開いて確認した内容と、価格表の行を当サイトで集計した結果を整理しています。買取店の金額は日々変わるため、本ページには掲載しておりません。"}
+          Surface Pro 9のパソコン工房の買取上限価格は、
+          <Link href="/pc/surface/" className="text-vermilion underline underline-offset-4">Surfaceの買取のページ</Link>
+          に掲載しています。
         </p>
 
         {sections.map((s, i) =>

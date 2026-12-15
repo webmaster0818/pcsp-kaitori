@@ -112,7 +112,7 @@ const howTo = [
 const faqs = [
   {
     q: "当サイトにスマホの機種ごとの買取価格は掲載されていますか？",
-    a: "掲載しておりません。買取価格は日々更新され、同じ機種でも状態・容量・キャリア・型番で変わるためです。本ページでは、各社の公式の価格の調べ方と減額の条件を整理しています。金額は、各社の公式サイトで最新の表示をご確認ください。",
+    a: "本ページには掲載しておりません。AQUOS sense4とsense6・sense6sの買取価格は、「AQUOS sense4」と「AQUOS sense6」のページに、Galaxy・Xperia・AQUOS・arrowsの一部の機種の新品の買取価格は、「大黒屋の買取価格表」に掲載しています。買取価格は日々更新され、同じ機種でも状態・容量・キャリア・型番で変わるためです。本ページでは、各社の公式の価格の調べ方と減額の条件を整理しています。金額は、各社の公式サイトで最新の表示をご確認ください。",
   },
   {
     q: "Androidもバッテリーの状態で減額されますか？",
@@ -147,6 +147,13 @@ export default function AndroidKaitoriKakakuPage() {
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           スマホの買取価格は、各社の公式サイトで調べられます。ただし、表示されている金額が未開封品の価格なのか、中古の上限なのか、状態グレードごとの金額なのかは、社によって異なります。特にAndroidは機種と型番が多く、価格の探し方そのものが社ごとに違います。本ページでは、ゲオ・ネットオフ・にこスマ買取・フルモバの公式ページを{CHECKED}に開いて確認した内容と、ゲオのスマホ一覧の件数を当サイトで数えた結果をもとに、価格の調べ方を整理しています。
+          AQUOS sense4とsense6・sense6sの買取価格は、
+          <Link href="/android/aquos-sense4/" className="text-vermilion underline underline-offset-4">AQUOS sense4</Link>
+          と
+          <Link href="/android/aquos-sense6/" className="text-vermilion underline underline-offset-4">AQUOS sense6</Link>
+          のページに、Galaxy・Xperia・AQUOS・arrowsの一部の機種の新品の買取価格は、
+          <Link href="/kaitori/daikoku-mobile/" className="text-vermilion underline underline-offset-4">大黒屋の買取価格表</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

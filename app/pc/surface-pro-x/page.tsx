@@ -186,7 +186,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "当サイトにSurface Pro Xの買取価格は掲載されていますか？",
-    "a": "買取店の金額は掲載しておりません。状態や在庫で日々変わるためです。本ページでは、価格表にどの構成の行があるかと、金額の並び方を整理しています。"
+    "a": "本ページには買取店の金額を掲載しておりません。状態や在庫で日々変わるためです。Surface Pro Xのパソコン工房の買取上限価格は、「Surfaceの買取のページ」に掲載しています。本ページでは、価格表にどの構成の行があるかと、金額の並び方を整理しています。"
   },
   {
     "q": "SQ1とSQ2で買取の金額は違いますか？",
@@ -321,7 +321,10 @@ export default function Page() {
           Surface Pro Xの買取｜価格表のSQ1・SQ2の構成と、ドライバー更新の終了日
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          {"Surface Pro Xは、プロセッサにMicrosoft SQ1またはSQ2を搭載したSurfaceです。本ページでは、パソコン工房のSurface買取価格表、ゲオの検索結果、Microsoftのライフサイクルのページを2026年12月8日に開いて確認した内容を整理しています。買取店の金額は日々変わるため、当サイトでは掲載しておりません。"}
+          {"Surface Pro Xは、プロセッサにMicrosoft SQ1またはSQ2を搭載したSurfaceです。本ページでは、パソコン工房のSurface買取価格表、ゲオの検索結果、Microsoftのライフサイクルのページを2026年12月8日に開いて確認した内容を整理しています。買取店の金額は日々変わるため、本ページには掲載しておりません。"}
+          Surface Pro Xのパソコン工房の買取上限価格は、
+          <Link href="/pc/surface/" className="text-vermilion underline underline-offset-4">Surfaceの買取のページ</Link>
+          に掲載しています。
         </p>
 
         {sections.map((s, i) =>

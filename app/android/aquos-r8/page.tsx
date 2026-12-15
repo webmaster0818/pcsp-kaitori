@@ -276,7 +276,7 @@ export default function AquosR8Page() {
           AQUOS R8・R8 proの買取｜型番の見分け方と、売る前に確かめる項目
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          AQUOS R8とAQUOS R8 proは、どちらも2023年に発売された256GBの機種です。買取店の一覧では別の機種として扱われ、AQUOS R8には販路による違いもありました。本ページでは、NTTドコモ、ゲオ、ネットオフ、にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果11件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          AQUOS R8とAQUOS R8 proは、どちらも2023年に発売された256GBの機種です。買取店の一覧では別の機種として扱われ、AQUOS R8には販路による違いもありました。本ページでは、NTTドコモ、ゲオ、ネットオフ、にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果11件を当サイトで集計した結果を整理しています。AQUOS R8の買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

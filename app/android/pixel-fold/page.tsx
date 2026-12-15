@@ -116,7 +116,7 @@ export default function PixelFoldPage() {
           Google Pixel Foldの買取｜世代・販路・容量で分かれる価格の行と、アップデートの提供期間
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Google Pixelの折りたたみモデルは、初代のGoogle Pixel Foldと、Pixel 9 Pro Fold・10 Pro Fold・11 Pro Foldの4世代があり、買取店の一覧では世代・販路・容量・色ごとに行が分かれています。本ページでは、ゲオとGoogleの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果39件を当サイトで整理した結果を掲載しています。買取店の金額は当サイトでは掲載しておりません。
+          Google Pixelの折りたたみモデルは、初代のGoogle Pixel Foldと、Pixel 9 Pro Fold・10 Pro Fold・11 Pro Foldの4世代があり、買取店の一覧では世代・販路・容量・色ごとに行が分かれています。本ページでは、ゲオとGoogleの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果39件を当サイトで整理した結果を掲載しています。Google Pixel Foldの買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

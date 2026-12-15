@@ -149,7 +149,7 @@ export default function VaioPage() {
           VAIOの買取｜ソニー製とVAIO株式会社製の見分け方と、売らない場合の回収窓口
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          VAIOには、ソニー株式会社が製造したものと、2014年に設立されたVAIO株式会社が製造したものがあります。本ページでは、VAIO、パソコン工房、ゲオの公式ページを{CHECKED}に開いて確認した内容を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          VAIOには、ソニー株式会社が製造したものと、2014年に設立されたVAIO株式会社が製造したものがあります。本ページでは、VAIO、パソコン工房、ゲオの公式ページを{CHECKED}に開いて確認した内容を整理しています。VAIOの買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

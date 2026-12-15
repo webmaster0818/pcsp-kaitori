@@ -238,7 +238,7 @@ const cards4: { t: string; d: string; href?: string }[] = [
 const faqs = [
   {
     "q": "当サイトにXperiaの買取価格は掲載されていますか？",
-    "a": "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、シリーズと販路による行の分かれ方と、各社の掲載状況を整理しています。"
+    "a": "本ページには買取店の価格を掲載しておりません。状態で分かれ、日々更新されるためです。Xperia 1 VI・10 V・10 IVの新品の買取価格は、「大黒屋の買取価格表」に掲載しています。本ページでは、シリーズと販路による行の分かれ方と、各社の掲載状況を整理しています。"
   },
   {
     "q": "SIMフリー版のXperiaはキャリア版より高いですか？",
@@ -325,7 +325,10 @@ export default function XperiaPage() {
           Xperiaの買取｜シリーズ・販路で分かれる価格の行と、修理受付の状況
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Xperiaは、1・5・10・Aceなどのシリーズがあり、同じ機種でもキャリア版とSIMフリー版で型番と容量が異なります。本ページでは、ゲオ、ネットオフ、にこスマ買取、NTTドコモの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果397件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          Xperiaは、1・5・10・Aceなどのシリーズがあり、同じ機種でもキャリア版とSIMフリー版で型番と容量が異なります。本ページでは、ゲオ、ネットオフ、にこスマ買取、NTTドコモの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果397件を当サイトで集計した結果を整理しています。買取店の金額は本ページには掲載しておりません。
+          Xperia 1 VI・10 V・10 IVの新品の買取価格は、
+          <Link href="/kaitori/daikoku-mobile/" className="text-vermilion underline underline-offset-4">大黒屋の買取価格表</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

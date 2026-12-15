@@ -252,7 +252,7 @@ export default function GalaxyS23UltraPage() {
           Galaxy S23 Ultraの買取｜容量で分かれる価格の行と、売る前に確かめる項目
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Galaxy S23 Ultraは、ドコモ（SC-52D）・au（SCG20）・SIMフリー（SM-S918Q）の型番があり、容量は256GB・512GB・1TBの3種類です。本ページでは、NTTドコモの公式ページ、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          Galaxy S23 Ultraは、ドコモ（SC-52D）・au（SCG20）・SIMフリー（SM-S918Q）の型番があり、容量は256GB・512GB・1TBの3種類です。本ページでは、NTTドコモの公式ページ、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果を当サイトで集計した結果を整理しています。Galaxy S23 Ultraの買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

@@ -244,7 +244,7 @@ export default function GalaxyZFold6Page() {
           Galaxy Z Fold6の買取｜容量と型番で分かれる価格の行、画面割れの扱い
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Galaxy Z Fold6は、折りたたむ内側の画面と外側の画面を持ち、256GB・512GB・1TBがある機種です。本ページでは、NTTドコモ、ゲオ、ネットオフ、にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果15件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          Galaxy Z Fold6は、折りたたむ内側の画面と外側の画面を持ち、256GB・512GB・1TBがある機種です。本ページでは、NTTドコモ、ゲオ、ネットオフ、にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果15件を当サイトで集計した結果を整理しています。Galaxy Z Fold6の買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

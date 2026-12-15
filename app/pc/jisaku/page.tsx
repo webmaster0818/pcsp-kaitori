@@ -151,7 +151,7 @@ export default function JisakuPcPage() {
           自作PCの買取｜3社の受付条件と、OSが「なし」扱いになるライセンスの種類
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          自作PCは、メーカー製PCと違って型番では査定できないため、各社ともパーツ構成から査定します。本ページでは、ドスパラ、パソコン工房、パソコン買取.comの公式ページを{CHECKED}に開いて確認した受付条件と、査定でつまずきやすいOSのライセンスの扱いを整理しています。買取店の金額は当サイトでは掲載しておりません。
+          自作PCは、メーカー製PCと違って型番では査定できないため、各社ともパーツ構成から査定します。本ページでは、ドスパラ、パソコン工房、パソコン買取.comの公式ページを{CHECKED}に開いて確認した受付条件と、査定でつまずきやすいOSのライセンスの扱いを整理しています。自作PCの買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

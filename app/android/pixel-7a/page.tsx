@@ -134,7 +134,7 @@ export default function Pixel7aPage() {
           Google Pixel 7aの買取｜キャリア版とSIMフリー版で分かれる価格の行
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Pixel 7aは、ドコモ・au・ソフトバンクのほか、SIMフリー版も販売されています。本ページでは、Google、ゲオ、にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果16件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          Pixel 7aは、ドコモ・au・ソフトバンクのほか、SIMフリー版も販売されています。本ページでは、Google、ゲオ、にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果16件を当サイトで集計した結果を整理しています。Pixel 7aの買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

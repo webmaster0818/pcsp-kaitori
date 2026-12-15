@@ -351,7 +351,7 @@ export default function Page() {
           Galaxy S23 FEの買取｜au版SCG24の価格の行と、各社の掲載状況
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          {"Galaxy S23 FEは、auとUQ mobileから型番SCG24で販売されたサムスン電子のスマートフォンです。本ページでは、au、ゲオ、ネットオフ、にこスマ買取の公式ページを2026年12月6日に開いて確認した内容を整理しています。買取店の金額は当サイトでは掲載しておりません。"}
+          {"Galaxy S23 FEは、auとUQ mobileから型番SCG24で販売されたサムスン電子のスマートフォンです。本ページでは、au、ゲオ、ネットオフ、にこスマ買取の公式ページを2026年12月6日に開いて確認した内容を整理しています。Galaxy S23 FEの買取店の金額は当サイトでは掲載しておりません。"}
         </p>
 
         {sections.map((s, i) =>

@@ -133,7 +133,7 @@ export default function RogAllyPage() {
           ROG Allyの買取｜価格表に載る5つの型番と、売る前の初期化の手順
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          ROG Allyは、ASUSの携帯型のゲーミングPCで、中身はWindows PCです。本ページでは、パソコン工房のポータブルゲーミングPC買取価格表と、ASUSのサポートページを{CHECKED}に開いて確認した内容を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          ROG Allyは、ASUSの携帯型のゲーミングPCで、中身はWindows PCです。本ページでは、パソコン工房のポータブルゲーミングPC買取価格表と、ASUSのサポートページを{CHECKED}に開いて確認した内容を整理しています。ROG Allyの買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

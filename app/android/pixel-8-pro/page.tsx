@@ -368,7 +368,7 @@ export default function Page() {
           Google Pixel 8 Proの買取｜容量と販路で分かれる価格の行と、アップデート・修理受付の期間
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          {"Google Pixel 8 Proは、Google Tensor G3を搭載したGoogleのスマートフォンです。本ページでは、Google、ソフトバンク、ゲオ、にこスマ買取の公式ページを2026年12月6日に開いて確認した内容と、ゲオの検索結果を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。"}
+          {"Google Pixel 8 Proは、Google Tensor G3を搭載したGoogleのスマートフォンです。本ページでは、Google、ソフトバンク、ゲオ、にこスマ買取の公式ページを2026年12月6日に開いて確認した内容と、ゲオの検索結果を当サイトで集計した結果を整理しています。Google Pixel 8 Proの買取店の金額は当サイトでは掲載しておりません。"}
         </p>
 
         {sections.map((s, i) =>

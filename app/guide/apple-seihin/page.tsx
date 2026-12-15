@@ -71,7 +71,7 @@ const steps: { t: string; d: string; href?: string }[] = [
 const faqs = [
   {
     q: "当サイトにApple製品の買取価格は掲載されていますか？",
-    a: "買取店の価格は掲載しておりません。機種と状態で分かれ、日々更新されるためです。本ページでは、各社の受付の範囲と手続きの条件を整理しています。",
+    a: "本ページには買取店の価格を掲載しておりません。機種と状態で分かれ、日々更新されるためです。iPhoneとiPadの一部の機種の買取価格は、「古本市場の買取価格表」と「iPadの買取価格のページ」などに掲載しています。Macの買取店の価格は、当サイトでは掲載しておりません。本ページでは、各社の受付の範囲と手続きの条件を整理しています。",
   },
   {
     q: "Apple Trade Inの下取り額はどのように受け取りますか？",
@@ -129,7 +129,12 @@ export default function AppleSeihinPage() {
           Apple製品の買取｜iPhone・iPad・Macを受け付ける窓口と、Apple Trade Inの条件
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Apple製品は、Apple自身の下取り（Apple Trade In）と、買取店の買取のどちらでも手放せます。本ページでは、Apple、パソコン工房、ドスパラの公式ページを{CHECKED}に開いて確認した受付の範囲と条件を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          Apple製品は、Apple自身の下取り（Apple Trade In）と、買取店の買取のどちらでも手放せます。本ページでは、Apple、パソコン工房、ドスパラの公式ページを{CHECKED}に開いて確認した受付の範囲と条件を整理しています。買取店の金額は本ページには掲載しておりません。
+          iPhoneとiPadの一部の機種の買取価格は、
+          <Link href="/kaitori/furuichi/" className="text-vermilion underline underline-offset-4">古本市場の買取価格表</Link>
+          と
+          <Link href="/tablet/kaitori-kakaku/" className="text-vermilion underline underline-offset-4">iPadの買取価格のページ</Link>
+          などに掲載しています。Macの買取店の価格は、当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

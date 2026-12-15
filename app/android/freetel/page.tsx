@@ -125,7 +125,7 @@ export default function FreetelPage() {
           FREETEL（フリーテル）の買取｜価格一覧の機種別内訳と、型番で行を選ぶ方法
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          FREETELのスマホは、買取店の価格表に載っているかどうかが会社によって分かれます。本ページでは、ゲオとパソコン工房の価格一覧を{CHECKED}に開いて確認し、ゲオの検索結果38件を当サイトで機種別に集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          FREETELのスマホは、買取店の価格表に載っているかどうかが会社によって分かれます。本ページでは、ゲオとパソコン工房の価格一覧を{CHECKED}に開いて確認し、ゲオの検索結果38件を当サイトで機種別に集計した結果を整理しています。FREETELの買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

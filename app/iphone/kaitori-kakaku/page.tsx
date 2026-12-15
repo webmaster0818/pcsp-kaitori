@@ -133,7 +133,7 @@ const howTo = [
 const faqs = [
   {
     q: "当サイトに機種ごとのiPhoneの買取価格は掲載されていますか？",
-    a: "掲載しておりません。買取価格は日々更新され、同じ機種でも状態・容量・キャリア・キャンペーンで変わるため、本ページでは各社の公式の価格の調べ方と、減額の条件を整理しています。金額は、各社の公式サイトで最新の表示をご確認ください。",
+    a: "本ページには掲載しておりません。iPhone 12〜18シリーズなどの主な機種の買取価格は、「古本市場の買取価格表」と「大黒屋の買取価格表」に、iPhone 11以前の一部の機種は「iPhone 11」・「iPhone XS」・「iPhone XR」・「iPhone 7」などの機種別ページに掲載しています。買取価格は日々更新され、同じ機種でも状態・容量・キャリア・キャンペーンで変わるため、本ページでは各社の公式の価格の調べ方と、減額の条件を整理しています。金額は、各社の公式サイトで最新の表示をご確認ください。",
   },
   {
     q: "公式サイトの買取価格と実際の査定額が違うのはなぜですか？",
@@ -167,7 +167,20 @@ export default function IphoneKaitoriKakakuPage() {
           iPhoneの買取価格の調べ方｜6社の公式の価格表示と、状態ランク・バッテリーによる減額の条件
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          iPhoneの買取価格は、各社の公式サイトで公開されていますが、表示されている金額の意味は社によって異なります。本ページでは、宅配買取・店頭買取・下取りの6社について、公式サイトで価格をどこでどう調べるか、表示価格が何を指すか、状態ランクとバッテリーによる減額の条件を、{CHECKED}に各社の公式ページを開いて確認した内容で整理しています。機種ごとの金額は日々変わるため、当サイトでは掲載しておりません。
+          iPhoneの買取価格は、各社の公式サイトで公開されていますが、表示されている金額の意味は社によって異なります。本ページでは、宅配買取・店頭買取・下取りの6社について、公式サイトで価格をどこでどう調べるか、表示価格が何を指すか、状態ランクとバッテリーによる減額の条件を、{CHECKED}に各社の公式ページを開いて確認した内容で整理しています。機種ごとの金額は日々変わるため、本ページには掲載しておりません。
+          iPhone 12〜18シリーズなどの主な機種の買取価格は、
+          <Link href="/kaitori/furuichi/" className="text-vermilion underline underline-offset-4">古本市場の買取価格表</Link>
+          と
+          <Link href="/kaitori/daikoku-mobile/" className="text-vermilion underline underline-offset-4">大黒屋の買取価格表</Link>
+          に、iPhone 11以前の一部の機種は
+          <Link href="/iphone/iphone-11/" className="text-vermilion underline underline-offset-4">iPhone 11</Link>
+          ・
+          <Link href="/iphone/iphone-xs/" className="text-vermilion underline underline-offset-4">iPhone XS</Link>
+          ・
+          <Link href="/iphone/iphone-xr/" className="text-vermilion underline underline-offset-4">iPhone XR</Link>
+          ・
+          <Link href="/iphone/iphone-7/" className="text-vermilion underline underline-offset-4">iPhone 7</Link>
+          などの機種別ページに掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

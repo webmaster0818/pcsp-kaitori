@@ -242,7 +242,7 @@ export default function Xperia5ivPage() {
           Xperia 5 IVの買取｜SO-54C・SOG09・A204SO・XQ-CQ44の違いと、売る前の準備
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Xperia 5 IVは、キャリア版の128GBとSIMフリー版の256GBがある機種です。本ページでは、NTTドコモの公式ページ、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの価格一覧15件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          Xperia 5 IVは、キャリア版の128GBとSIMフリー版の256GBがある機種です。本ページでは、NTTドコモの公式ページ、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの価格一覧15件を当サイトで集計した結果を整理しています。Xperia 5 IVの買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

@@ -237,7 +237,7 @@ export default function Iphone8Page() {
           iPhone 8の買取｜容量とSIMロックで分かれる金額の行と、下取り・修理の扱い
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          iPhone 8は2017年発売の4.7インチモデルで、64GB・128GB・256GBがあります。本ページでは、Appleの識別ページ・下取り額の一覧・ビンテージ製品の一覧と、ゲオ・ネットオフの公式ページを{CHECKED}に開いて確認した内容、ゲオの価格一覧77件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          iPhone 8は2017年発売の4.7インチモデルで、64GB・128GB・256GBがあります。本ページでは、Appleの識別ページ・下取り額の一覧・ビンテージ製品の一覧と、ゲオ・ネットオフの公式ページを{CHECKED}に開いて確認した内容、ゲオの価格一覧77件を当サイトで集計した結果を整理しています。iPhone 8の買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

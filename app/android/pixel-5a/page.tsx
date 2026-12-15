@@ -296,7 +296,7 @@ export default function Page() {
           Google Pixel 5a（5G）の買取｜価格の行と、アップデート・修理受付が終了した端末を売る前の確認
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          {"Google Pixel 5a（5G）は、2021年に販売が始まったGoogleのスマートフォンです。本ページでは、Google、ソフトバンク、ゲオ、にこスマ買取の公式ページを2026年12月6日に開いて確認した内容と、ゲオの検索結果を当サイトで確認した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。"}
+          {"Google Pixel 5a（5G）は、2021年に販売が始まったGoogleのスマートフォンです。本ページでは、Google、ソフトバンク、ゲオ、にこスマ買取の公式ページを2026年12月6日に開いて確認した内容と、ゲオの検索結果を当サイトで確認した結果を整理しています。Google Pixel 5a（5G）の買取店の金額は当サイトでは掲載しておりません。"}
         </p>
 
         {sections.map((s, i) =>

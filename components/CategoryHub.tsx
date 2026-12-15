@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CompanyCard from "@/components/CompanyCard";
@@ -33,13 +34,13 @@ export interface HubProps {
     text: string;
     columns: [string, string, string];
     rows: { cells: [string, string]; links: { href: string; label: string }[] }[];
-    note: string;
+    note: ReactNode;
   };
   /** 世代別・機種別ページへの導線（任意） */
   models?: {
     title: string;
     lead: string;
-    note?: string;
+    note?: ReactNode;
     items: { href: string; label: string; desc: string }[];
   };
 }

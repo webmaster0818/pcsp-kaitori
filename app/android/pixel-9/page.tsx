@@ -238,7 +238,7 @@ export default function Pixel9Page() {
           Pixel 9の買取｜シリーズ5機種の取り違えを防ぐ確認と、価格が分かれる条件
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Pixel 9シリーズは、9・9a・9 Pro・9 Pro XL・9 Pro Foldと名称が似ており、買取店でも別の行になっています。本ページでは、GoogleとNTTドコモの公式ページ、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          Pixel 9シリーズは、9・9a・9 Pro・9 Pro XL・9 Pro Foldと名称が似ており、買取店でも別の行になっています。本ページでは、GoogleとNTTドコモの公式ページ、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果を当サイトで集計した結果を整理しています。Pixel 9の買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

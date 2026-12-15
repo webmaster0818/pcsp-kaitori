@@ -174,7 +174,7 @@ const cards3: { t: string; d: string; href?: string }[] = [
 const faqs = [
   {
     "q": "当サイトにAQUOS sense9の買取価格は掲載されていますか？",
-    "a": "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、価格の行の分かれ方と、各社の公式の条件を整理しています。"
+    "a": "本ページには買取店の価格を掲載しておりません。状態で分かれ、日々更新されるためです。AQUOS sense9の新品の買取価格は、「大黒屋の買取価格表」に掲載しています。本ページでは、価格の行の分かれ方と、各社の公式の条件を整理しています。"
   },
   {
     "q": "SIMフリー版とキャリア版で金額は違いますか？",
@@ -251,7 +251,10 @@ export default function AquosSense9Page() {
           AQUOS sense9の買取｜4つの型番と容量の違い、売る前に確かめる項目
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          AQUOS sense9は、SIMフリー・楽天モバイル（SH-M29）、ドコモ（SH-53E）、au・UQモバイル（SHG14）、ソフトバンク系（A405SH）の型番がある機種です。本ページでは、シャープ・NTTドコモ・楽天モバイルの公式ページ、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果41件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          AQUOS sense9は、SIMフリー・楽天モバイル（SH-M29）、ドコモ（SH-53E）、au・UQモバイル（SHG14）、ソフトバンク系（A405SH）の型番がある機種です。本ページでは、シャープ・NTTドコモ・楽天モバイルの公式ページ、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果41件を当サイトで集計した結果を整理しています。買取店の金額は本ページには掲載しておりません。
+          AQUOS sense9の新品の買取価格は、
+          <Link href="/kaitori/daikoku-mobile/" className="text-vermilion underline underline-offset-4">大黒屋の買取価格表</Link>
+          に掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
