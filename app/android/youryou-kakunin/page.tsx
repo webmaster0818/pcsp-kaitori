@@ -158,6 +158,11 @@ const related = [
     "desc": "メーカーごとの準備と宅配買取サービスの条件"
   },
   {
+    "href": "/android/redmi-note-11/",
+    "label": "Redmi Note 11の買取",
+    "desc": "64GBのNote 11と128GBのPro 5Gの見分け方"
+  },
+  {
     "href": "/android/kaitori-kakaku/",
     "label": "スマホの買取価格の調べ方",
     "desc": "Androidを含む4社の価格表示と減額の条件"

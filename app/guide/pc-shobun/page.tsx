@@ -352,6 +352,11 @@ const related = [
     "desc": "データ消去の責任と売却前の判断ポイント"
   },
   {
+    "href": "/guide/furui-pc/",
+    "label": "古いパソコンの買取",
+    "desc": "CPUの世代・OS・製造年の条件を5社の公式ページで比較"
+  },
+  {
     "href": "/guide/data-shokyo/",
     "label": "スマホ・PCを売る前のデータ消去",
     "desc": "iPhone・Android・Windows・Mac別の手順"

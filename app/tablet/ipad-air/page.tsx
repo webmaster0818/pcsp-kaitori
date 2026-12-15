@@ -489,6 +489,7 @@ export default function IpadAirPage() {
               { href: "/tablet/ipad-air-2/", label: "iPad Air 2の買取", desc: "A1566・A1567の見分け方とオブソリート製品の扱い" },
               { href: "/kaitori/mac-kaitori-net/", label: "Mac買取ネットの一次確認情報", desc: "送料・返送料・入金・データ消去" },
               { href: "/guide/activation-lock/", label: "アクティベーションロックの解除", desc: "「iPadを探す」の解除" },
+              { href: "/guide/ipad-battery/", label: "iPadのバッテリーの状態を確認する方法", desc: "最大容量を表示できるモデルと見方" },
               { href: "/guide/data-shokyo/", label: "売る前のデータ消去の手順", desc: "iPadの初期化の順番" },
             ].map((g) => (
               <li key={g.href}>

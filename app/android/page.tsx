@@ -93,6 +93,7 @@ export default function AndroidPage() {
         { href: "/android/oppo-reno9-a/", label: "OPPO Reno9 Aの買取", desc: "ワイモバイル版A301OPとSIMフリー版CPH2523の違い" },
         { href: "/android/xperia-ace-iii/", label: "Xperia Ace IIIの買取", desc: "SO-53C・SOG08・A203SOの価格の行とAndroid 14までのアップデート" },
         { href: "/android/galaxy-s23-fe/", label: "Galaxy S23 FEの買取", desc: "au版SCG24の価格の行と買取店ごとの掲載状況" },
+        { href: "/android/redmi-note-11/", label: "Redmi Note 11の買取", desc: "Pro 5Gとの型番の違いと修理受付の終了" },
         { href: "/android/zenfone/", label: "ZenFone（ゼンフォン）の買取", desc: "価格一覧297件の世代別内訳と型番で行を選ぶ方法" },
         { href: "/android/aquos-sense7/", label: "AQUOS sense7の買取", desc: "SH-M24・SH-53C・SHG10の価格の行とsense7 plusとの見分け方" },
         { href: "/android/xperia-5-iii/", label: "Xperia 5 IIIの買取", desc: "キャリア版3型番とSIMフリー版XQ-BQ42で分かれる価格の行と修理受付の終了予定" },

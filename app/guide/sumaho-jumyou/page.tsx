@@ -282,6 +282,7 @@ export default function SumahoJumyouGuidePage() {
             {[
               { href: "/guide/shitadori-hikaku/", label: "スマホは下取りと買取のどちらが得か", desc: "還元の形と機種変更との関係" },
               { href: "/situation/kowareta/", label: "壊れた・起動しないスマホやPCの売却", desc: "故障後に手放す場合の選択肢" },
+              { href: "/guide/pc-jumyou/", label: "パソコンの寿命と買い替えの目安", desc: "平均使用年数7.7年とOS・修理部品の期限" },
               { href: "/guide/data-shokyo/", label: "売る前のデータ消去の手順", desc: "iPhone・Android・Windows・Mac別" },
               { href: "/guide/osaifu-keitai/", label: "おサイフケータイ・電子マネーの移行", desc: "初期化前に済ませる順番" },
               { href: "/iphone/", label: "iPhoneの買取", desc: "売却前の準備と宅配買取サービスの条件" },

@@ -91,6 +91,7 @@ export default function TabletPage() {
         { href: "/tablet/ipad-air-2/", label: "iPad Air 2の買取", desc: "A1566・A1567の見分け方とオブソリート製品の扱い" },
         { href: "/tablet/ipad-mini/", label: "iPad miniの買取", desc: "買取店ごとに異なる世代の呼び名と価格表の内訳" },
         { href: "/guide/data-shokyo/", label: "売却前のデータ消去手順", desc: "iPad・Androidタブレットの初期化手順" },
+        { href: "/guide/ipad-battery/", label: "iPadのバッテリーの状態を確認する方法", desc: "最大容量を表示できるモデルと表示されない場合の見方" },
         { href: "/guide/tablet-shobun/", label: "タブレットの処分方法", desc: "iPadはAppleが無料でリサイクル、ドコモショップでの回収" },
         { href: "/guide/activation-lock/", label: "アクティベーションロックと「探す」の解除", desc: "「探す」の解除と遠隔削除" },
         { href: "/guide/shitadori-hikaku/", label: "スマホの下取りと買取の違い", desc: "Apple Trade Inと買取店の違い" },
