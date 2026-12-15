@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
+import PriceTable from "@/components/PriceTable";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "Surfaceの買取｜Windows 11対象モデルと更新終了日、価格表210件のシリーズ別内訳【2026年12月3日確認】";
+const TITLE = "Surface（サーフェス）の買取価格｜Pro・Laptop・Goのシリーズ別上限とWindows 11対象モデル【2026年12月15日確認】";
 const DESC =
-  "Surfaceを売る前に確認したい、Windows 11にアップグレードできるモデル、ドライバーとファームウェアのサービス終了日（Microsoft公式）と、パソコン工房のSurface買取価格表210件のシリーズ別の件数、付属品・初期化の条件を整理しました（2026年12月3日確認）。";
+  "Surface（サーフェス）の買取価格をシリーズ別に、パソコン工房の価格表209件から整理しました。買取上限はPro 9が46,000〜86,000円、Pro 7が9,000〜33,000円、Laptop 5が45,000〜85,000円（2026年12月15日確認）。Windows 11対応モデルも掲載しています。";
 const PATH = "/pc/surface/";
 const CHECKED = "2026年12月3日";
 
@@ -22,7 +23,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-03",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-15",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -207,10 +208,135 @@ const cards3: { t: string; d: string; href?: string }[] = [
   }
 ];
 
+const price = {
+  "heading": "サーフェスの買取上限は、Surface Pro 9で46,000〜86,000円、Pro 7で9,000〜33,000円です",
+  "lead": "パソコン工房の「Surface 買取価格表」209件を、シリーズごとに最も低い行と最も高い行でまとめました。同じシリーズでも、CPU・メモリ・ストレージで金額が変わります。金額は各社が公開している表示を転記したもので、当サイトの査定額ではありません。日々変わるため、申し込む前に各社のページをご確認ください。",
+  "tables": [
+    {
+      "head": [
+        "シリーズ",
+        "掲載件数",
+        "買取上限価格",
+        "最も低い構成〜最も高い構成"
+      ],
+      "rows": [
+        [
+          "Surface Laptop（第7世代・Snapdragon）",
+          "40件",
+          "64,000〜107,000円",
+          "13.8インチ/X Plus/16GB/256GB〜15インチ/X Elite/32GB/1TB"
+        ],
+        [
+          "Surface Laptop 13インチ（第1版）",
+          "4件",
+          "60,000〜63,000円",
+          "X Plus/16GB/256GB〜X Plus/16GB/512GB"
+        ],
+        [
+          "Surface Laptop 5",
+          "13件",
+          "45,000〜85,000円",
+          "13.5インチ/i5-1235U/8GB/256GB〜15インチ/i7-1255U/32GB/1TB"
+        ],
+        [
+          "Surface Laptop 4",
+          "17件",
+          "26,000〜70,000円",
+          "13.5インチ/R5 4680U/8GB/256GB〜15インチ/i7-1185G7/32GB/1TB"
+        ],
+        [
+          "Surface Laptop 3",
+          "22件",
+          "17,000〜35,000円",
+          "15インチ/R5 3580U/8GB/128GB〜13.5インチ/i7-1065G7/16GB/1TB"
+        ],
+        [
+          "Surface Laptop 2",
+          "32件",
+          "9,000〜23,000円",
+          "13.5インチ Core i5/8GB/128GB〜13.5インチ Core i7/16GB/1TB"
+        ],
+        [
+          "Surface Laptop Studio",
+          "4件",
+          "50,000〜75,000円",
+          "Core i5/16GB/256GB〜Core i7/32GB/1TB"
+        ],
+        [
+          "Surface Laptop Go 3",
+          "8件",
+          "40,000〜51,000円",
+          "12.4インチ/i5-1235U/8GB/128GB〜12.4インチ/i5-1235U/16GB/256GB"
+        ],
+        [
+          "Surface Laptop Go 2",
+          "8件",
+          "26,000〜30,000円",
+          "12.4インチ/i5-1135G7/8GB/128GB〜12.4インチ/i5-1135G7/8GB/256GB"
+        ],
+        [
+          "Surface Laptop Go",
+          "7件",
+          "12,000〜19,000円",
+          "12.4インチ/i5-1035G1/4GB/64GB〜12.4インチ/i5-1035G1/8GB/128GB"
+        ],
+        [
+          "Surface Pro 9",
+          "10件",
+          "46,000〜86,000円",
+          "Core i5-1235U/8GB/128GB〜Core i7-1255U/16GB/512GB"
+        ],
+        [
+          "Surface Pro 8",
+          "7件",
+          "34,000〜58,000円",
+          "Core i5-1135G7/8GB/128GB〜Core i7-1185G7/16GB/512GB"
+        ],
+        [
+          "Surface Pro X",
+          "9件",
+          "18,000〜32,000円",
+          "SQ1/8GB/128GB〜SQ2/16GB/512GB"
+        ],
+        [
+          "Surface Pro 7",
+          "9件",
+          "9,000〜33,000円",
+          "Core i3-1005G1/4GB/128GB〜Core i7-1065G7/16GB/512GB"
+        ],
+        [
+          "Surface Pro 6",
+          "16件",
+          "8,000〜21,000円",
+          "Core i5-8250U/8GB/128GB〜Core i7-8650U/16GB/1TB"
+        ],
+        [
+          "Surface Go 3",
+          "3件",
+          "12,000〜20,000円",
+          "Pentium Gold/8GB/128GB〜LTE Advanced Core i3/8GB/128GB"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "「買取上限価格」は、傷や付属品の欠品がある場合に減額される金額です。",
+    "土日祝と5の付く日に申し込むと、表示が10%高い「中古の日適用」の金額になると案内されています。表は適用前の金額です。",
+    "Surface Pro 10・Pro 11の行は、価格表にありませんでした。"
+  ],
+  "sources": [
+    {
+      "label": "パソコン工房「Surface 買取価格表」",
+      "url": "https://www.pc-koubou.jp/kaitori/re/microsoft_pricelist.html"
+    }
+  ],
+  "checked": "2026年12月15日"
+};
+
 const faqs = [
   {
-    "q": "当サイトにSurfaceの買取価格は掲載されていますか？",
-    "a": "掲載しておりません。価格はCPU・メモリ・ストレージ・色・状態で分かれ、日々更新されるためです。本ページでは、シリーズごとの掲載状況と公式の条件を整理しています。"
+    q: "サーフェスは今いくらで売れますか？",
+    a: "2026年12月15日のパソコン工房の買取価格表では、買取上限がSurface Pro 9で46,000〜86,000円、Pro 8で34,000〜58,000円、Pro 7で9,000〜33,000円、Laptop 5で45,000〜85,000円、Laptop 4で26,000〜70,000円です。傷や付属品の欠品があると減額されます。",
   },
   {
     "q": "サービス終了日を過ぎたSurfaceは、Windowsの更新も受けられなくなりますか？",
@@ -294,11 +420,13 @@ export default function SurfacePage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">SURFACE</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          Surfaceの買取｜Windows 11に対応するモデルと更新の終了日、価格表に載っているシリーズ
+          Surface（サーフェス）の買取価格｜シリーズ別の買取上限と、Windows 11に対応するモデル
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          SurfaceはPro・Laptop・Goなどのシリーズに分かれ、同じ名前でも世代によってWindows 11への対応や、Microsoftによる更新の期間が異なります。本ページでは、Microsoftの公式ページの対象モデルとサービス終了日、パソコン工房のSurface買取価格表の内訳、買取の対象条件を、{CHECKED}に開いて確認した内容で整理しています。機種ごとの買取価格は当サイトでは掲載しておりません。
+          SurfaceはPro・Laptop・Goなどのシリーズに分かれ、同じ名前でも世代によってWindows 11への対応や、Microsoftによる更新の期間が異なります。本ページでは、Microsoftの公式ページの対象モデルとサービス終了日、パソコン工房のSurface買取価格表の内訳、買取の対象条件を、{CHECKED}に開いて確認した内容で整理しています。買取価格は、2026年12月15日に各社のページで確認した表示を次の表に転記しています。
         </p>
+
+        <PriceTable {...price} />
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
           <h2 className="font-display text-lg text-steel-900">更新の終了日を過ぎたSurface Pro 6やSurface Laptop 2も、価格表に掲載されています</h2>

@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
+import PriceTable from "@/components/PriceTable";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "iPad miniの買取｜A20 Pro・A17 Pro・第6世代の呼び名の違いと、価格表262件の内訳【2026年12月2日確認】";
+const TITLE = "iPad miniの買取価格｜第8世代・mini 7（A17 Pro）・mini 6・5・4の容量別の金額【2026年12月15日確認】";
 const DESC =
-  "iPad miniは買取店によって「iPad mini 7」「第7世代 (A17 Pro)」と呼び名が異なります。Appleのモデル番号との対応、Mac買取ネットの価格表262件の内訳、ネットオフ・ゲオ・Apple Trade Inの価格の示し方と買取できない条件を整理しました（2026年12月2日確認）。";
+  "iPad miniの買取価格を世代・容量別に、ゲオ・Mac買取ネット・ネットオフの公式ページで確認しました。ゲオの中古はmini 7（A17 Pro）の128GBが38,400〜48,000円、mini 6の64GBが26,400〜33,000円です（Wi-Fi、2026年12月15日確認）。";
 const PATH = "/tablet/ipad-mini/";
 const CHECKED = "2026年12月2日";
 
@@ -22,7 +23,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-02",
-  dateModified: "2026-12-02",
+  dateModified: "2026-12-15",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -126,10 +127,206 @@ const checks = [
   },
 ];
 
+const price = {
+  "heading": "iPad mini 7の中古は、Wi-Fi 128GBがゲオで最大48,000円、mini 6の64GBは最大33,000円です",
+  "lead": "世代・容量ごとに、3社の公式ページの表示を並べました。金額は各社が公開している表示を転記したもので、当サイトの査定額ではありません。日々変わるため、申し込む前に各社のページをご確認ください。",
+  "tables": [
+    {
+      "caption": "Wi-Fiモデル",
+      "head": [
+        "世代・容量",
+        "ゲオ 未使用",
+        "ゲオ 中古",
+        "Mac買取ネット 中古の上限",
+        "ネットオフ 未開封品"
+      ],
+      "rows": [
+        [
+          "iPad mini（A20 Pro）標準ガラス 128GB",
+          "85,800円",
+          "62,400〜78,000円",
+          "—",
+          "90,300円"
+        ],
+        [
+          "iPad mini（A20 Pro）標準ガラス 256GB",
+          "110,000円",
+          "80,000〜100,000円",
+          "—",
+          "105,000円"
+        ],
+        [
+          "iPad mini（A20 Pro）標準ガラス 512GB",
+          "138,600円",
+          "100,800〜126,000円",
+          "—",
+          "126,000円"
+        ],
+        [
+          "iPad mini 7（A17 Pro）128GB",
+          "57,200円",
+          "38,400〜48,000円",
+          "38,000円",
+          "66,150円"
+        ],
+        [
+          "iPad mini 7（A17 Pro）256GB",
+          "66,000円",
+          "44,000〜55,000円",
+          "45,000円",
+          "70,350円"
+        ],
+        [
+          "iPad mini 7（A17 Pro）512GB",
+          "85,800円",
+          "52,000〜65,000円",
+          "50,000円",
+          "80,850円"
+        ],
+        [
+          "iPad mini 6（第6世代）64GB",
+          "36,300円",
+          "26,400〜33,000円",
+          "24,000円",
+          "39,900円"
+        ],
+        [
+          "iPad mini 6（第6世代）256GB",
+          "48,400円",
+          "32,000〜40,000円",
+          "29,000円",
+          "46,200円"
+        ],
+        [
+          "iPad mini 5（第5世代）64GB",
+          "18,000円",
+          "11,200〜14,000円",
+          "7,000円",
+          "21,000円"
+        ],
+        [
+          "iPad mini 5（第5世代）256GB",
+          "—",
+          "—",
+          "11,000円",
+          "25,200円"
+        ],
+        [
+          "iPad mini 4 16GB",
+          "5,500円",
+          "2,000〜2,500円",
+          "400円",
+          "1,050円"
+        ],
+        [
+          "iPad mini 4 32GB",
+          "6,600円",
+          "2,800〜3,500円",
+          "500円",
+          "1,050円"
+        ],
+        [
+          "iPad mini 4 64GB",
+          "7,700円",
+          "3,200〜4,000円",
+          "2,000円",
+          "2,100円"
+        ],
+        [
+          "iPad mini 4 128GB",
+          "8,800円",
+          "3,600〜4,500円",
+          "2,500円",
+          "2,100円"
+        ]
+      ]
+    },
+    {
+      "caption": "Wi-Fi + Cellularモデル（Mac買取ネットはキャリアで異なる金額の幅）",
+      "head": [
+        "世代・容量",
+        "ゲオ 未使用",
+        "ゲオ 中古",
+        "Mac買取ネット 中古の上限",
+        "ネットオフ 未開封品"
+      ],
+      "rows": [
+        [
+          "iPad mini 7（A17 Pro）128GB",
+          "60,500円",
+          "40,000〜50,000円",
+          "45,000〜52,000円",
+          "82,950円"
+        ],
+        [
+          "iPad mini 7（A17 Pro）256GB",
+          "71,500円",
+          "48,000〜60,000円",
+          "52,000〜63,000円",
+          "87,150円"
+        ],
+        [
+          "iPad mini 7（A17 Pro）512GB",
+          "90,200円",
+          "56,000〜70,000円",
+          "59,000〜67,000円",
+          "96,600円"
+        ],
+        [
+          "iPad mini 6（第6世代）64GB",
+          "41,800円",
+          "30,400〜38,000円",
+          "25,000〜27,000円",
+          "44,100円"
+        ],
+        [
+          "iPad mini 6（第6世代）256GB",
+          "52,800円",
+          "38,400〜48,000円",
+          "31,000〜34,000円",
+          "50,400円"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "ゲオは「買取価格の検索結果」の中古の下限〜上限、Mac買取ネットは「中古品買取上限金額」、ネットオフは未開封品の金額です。条件が異なるため、同じ列どうしで比べてください。",
+    "「—」は、確認した日のページに該当する行がなかったものです。",
+    "ゲオのWi-Fi + Cellularモデルは、キャリア版とSIMフリー版が同じ金額でした。"
+  ],
+  "sources": [
+    {
+      "label": "ゲオ「iPad mini 8.3」の買取価格の検索結果",
+      "url": "https://buymobile.geo-online.co.jp/mitsumori/?search1=iPad+mini+8.3"
+    },
+    {
+      "label": "ゲオ「iPadの買取価格」（iPad miniの世代別の一覧）",
+      "url": "https://buymobile.geo-online.co.jp/iPad/"
+    },
+    {
+      "label": "Mac買取ネット「iPad miniの買取価格表」",
+      "url": "https://www.mac-kaitori.net/buy/ipad-mini-price"
+    },
+    {
+      "label": "ネットオフ「iPad 買取」",
+      "url": "https://www.netoff.co.jp/mobilebuy/tablet/ipad/"
+    }
+  ],
+  "checked": "2026年12月15日"
+};
+
 const faqs = [
   {
-    q: "当サイトにiPad miniの世代ごとの買取価格は掲載されていますか？",
-    a: "掲載しておりません。価格は世代・接続方式・キャリア・容量・色・状態で分かれ、日々更新されるためです。本ページでは、各社の価格表の読み方と、世代の呼び名の対応、買取できない条件を整理しています。金額は各社の公式サイトでご確認ください。",
+    q: "iPad mini 7は今いくらで売れますか？",
+    a: "2026年12月15日の表示では、iPad mini 7（A17 Pro）のWi-Fiモデルの中古は、ゲオで128GBが38,400〜48,000円、256GBが44,000〜55,000円、512GBが52,000〜65,000円です。Mac買取ネットの中古の上限は128GB 38,000円、256GB 45,000円、512GB 50,000円でした。実際の金額は査定で決まります。",
+  },
+  {
+    q: "iPad mini 6は今いくらで売れますか？",
+    a: "2026年12月15日の表示では、iPad mini 6（第6世代）のWi-Fiモデルの中古は、ゲオで64GBが26,400〜33,000円、256GBが32,000〜40,000円です。Wi-Fi + Cellularモデルは64GBが30,400〜38,000円、256GBが38,400〜48,000円でした。",
+  },
+  {
+    q: "iPad mini 4はまだ売れますか？",
+    a: "2026年12月15日の時点で、ゲオ・Mac買取ネット・ネットオフの3社に買取の行があります。ゲオの中古は16GBが2,000〜2,500円、128GBが3,600〜4,500円です。",
   },
   {
     q: "「iPad mini 7」と「iPad mini（A17 Pro）」は同じ機種ですか？",
@@ -160,11 +357,13 @@ export default function IpadMiniPage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">IPAD MINI</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          iPad miniの買取｜買取店ごとに異なる世代の呼び名と、価格表の行の分かれ方
+          iPad miniの買取価格｜世代・容量別の3社の金額と、買取店ごとに異なる世代の呼び名
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          iPad miniは、同じ機種でも買取店によって「iPad mini 7」「第7世代 (A17 Pro)」「mini 8.3インチ (A17 Pro)」のように呼び名が異なります。申し込みの際に世代を取り違えると、別の機種として査定されるおそれがあります。本ページでは、Appleの識別ページのモデル番号と3社の価格ページの表記の対応、Mac買取ネットの価格表の内訳、減額と買取できない条件を、{CHECKED}に各社の公式ページを開いて確認した内容で整理しています。機種ごとの金額は当サイトでは掲載しておりません。
+          iPad miniは、同じ機種でも買取店によって「iPad mini 7」「第7世代 (A17 Pro)」「mini 8.3インチ (A17 Pro)」のように呼び名が異なります。申し込みの際に世代を取り違えると、別の機種として査定されるおそれがあります。本ページでは、Appleの識別ページのモデル番号と3社の価格ページの表記の対応、Mac買取ネットの価格表の内訳、減額と買取できない条件を、{CHECKED}に各社の公式ページを開いて確認した内容で整理しています。買取価格は、2026年12月15日に各社のページで確認した表示を次の表に転記しています。
         </p>
+
+        <PriceTable {...price} />
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
           <h2 className="font-display text-lg text-steel-900">新しい4世代の呼び名は、Appleと3社でそれぞれ異なります</h2>

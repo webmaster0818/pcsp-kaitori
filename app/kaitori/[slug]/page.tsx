@@ -164,6 +164,56 @@ export default async function KaitoriPage({
             </p>
           </section>
         )}
+        {c.reviews && (
+          <section className="mt-10 max-w-4xl">
+            <h2 className="section-title mb-4">{c.reviews.title}</h2>
+            <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-700">{c.reviews.intro}</p>
+            <div className="max-w-xl overflow-x-auto border border-chalk-line">
+              <table className="spec-table">
+                <thead>
+                  <tr>
+                    {c.reviews.headers.map((h) => (
+                      <th key={h} scope="col">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {c.reviews.rows.map((r) => (
+                    <tr key={r[0]}>
+                      <th scope="row">{r[0]}</th>
+                      {r.slice(1).map((v) => (
+                        <td key={v}>{v}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="mt-6 grid gap-4 md:grid-cols-2">
+              {[
+                { t: "良い口コミの傾向", items: c.reviews.good },
+                { t: "低い評価の口コミの傾向", items: c.reviews.bad },
+              ].map((b) => (
+                <div key={b.t} className="border border-chalk-line bg-chalk-card p-5">
+                  <h3 className="font-display text-base text-steel-900">{b.t}</h3>
+                  <ul className="mt-3 space-y-2 text-[13px] leading-loose text-steel-700">
+                    {b.items.map((x) => (
+                      <li key={x}>・{x}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+            <p className="mt-3 max-w-3xl text-xs leading-relaxed text-steel-500">{c.reviews.note}</p>
+            <p className="mt-2 text-xs text-steel-500">
+              出典：
+              <a href={c.reviews.source.url} rel="nofollow noopener" target="_blank" className="underline underline-offset-4 hover:text-vermilion">
+                {c.reviews.source.label}
+              </a>
+              （確認日：{jaDate(c.reviews.checked)}）
+            </p>
+          </section>
+        )}
         {c.fee_table && (
           <section className="mt-8 max-w-4xl">
             <h2 className="section-title mb-4">{c.name}でかかる手数料・費用の一覧</h2>

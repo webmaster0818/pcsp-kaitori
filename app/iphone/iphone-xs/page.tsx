@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
+import PriceTable from "@/components/PriceTable";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "iPhone XSの買取｜価格一覧64件の内訳と、ビンテージ製品・下取り額の扱い【2026年12月3日確認】";
+const TITLE = "iPhone XSの買取価格｜64GB・256GB・512GBの3社の金額と、ビンテージ製品・下取り額の扱い【2026年12月15日確認】";
 const DESC =
-  "iPhone XSは、ゲオの価格一覧64件で、SIMロック解除済みの64GBだけ中古の上限が未使用と同じ金額でした。日本のモデル番号A2098、ビンテージ製品の掲載、Appleの下取り額、ネットオフ・にこスマ買取の条件を整理しています（2026年12月3日確認）。";
+  "iPhone XSの買取価格を容量別に、ゲオ・ネットオフ・にこスマ買取の公式ページで確認しました。中古はゲオの64GBが5,600〜9,000円、256GBが7,200〜12,000円、512GBが8,000〜13,000円です。SIMロック解除の差と下取り額も整理しています（2026年12月15日確認）。";
 const PATH = "/iphone/iphone-xs/";
 const CHECKED = "2026年12月3日";
 
@@ -22,7 +23,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-03",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-15",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -163,10 +164,94 @@ const cards3: { t: string; d: string; href?: string }[] = [
   }
 ];
 
+const price = {
+  "heading": "iPhone XSの中古は、ゲオで64GBが最大9,000円、512GBが最大13,000円です",
+  "lead": "容量とSIMロック解除の有無ごとに、3社の公式ページの表示を並べました。ゲオの中古の上限は、解除済みのほうが64GBで2,000円、256GB・512GBで3,000円高く表示されています（SIMフリーの行も解除済みと同じ金額）。金額は各社が公開している表示を転記したもので、当サイトの査定額ではありません。日々変わるため、申し込む前に各社のページをご確認ください。",
+  "tables": [
+    {
+      "head": [
+        "容量・SIMロック",
+        "ゲオ 未使用",
+        "ゲオ 中古",
+        "ネットオフ 未開封品",
+        "にこスマ買取 A（良品）"
+      ],
+      "rows": [
+        [
+          "64GB（解除済み・SIMフリー）",
+          "9,000円",
+          "7,200〜9,000円",
+          "12,600円",
+          "8,000円"
+        ],
+        [
+          "64GB（未解除）",
+          "9,000円",
+          "5,600〜7,000円",
+          "12,600円",
+          "8,000円"
+        ],
+        [
+          "256GB（解除済み・SIMフリー）",
+          "13,000円",
+          "9,600〜12,000円",
+          "13,650円",
+          "11,000円"
+        ],
+        [
+          "256GB（未解除）",
+          "13,000円",
+          "7,200〜9,000円",
+          "13,650円",
+          "11,000円"
+        ],
+        [
+          "512GB（解除済み・SIMフリー）",
+          "14,000円",
+          "10,400〜13,000円",
+          "14,700円",
+          "12,000円"
+        ],
+        [
+          "512GB（未解除）",
+          "14,000円",
+          "8,000〜10,000円",
+          "14,700円",
+          "12,000円"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "ネットオフの金額は、キャンペーン適用後の未開封品の表示です。",
+    "にこスマ買取は、本体が割れているBグレードが64GB 2,400円・256GB 3,300円・512GB 3,600円、機能不良があるCグレードが750円・1,100円・1,200円です。キャリアによる金額の変更はないとしています。",
+    "XS Maxは別の機種として扱われるため、この表には含みません。"
+  ],
+  "sources": [
+    {
+      "label": "ゲオ「iPhoneXSの買取価格一覧」（全64件）",
+      "url": "https://buymobile.geo-online.co.jp/mitsumori/?model_name=iPhoneXS"
+    },
+    {
+      "label": "ネットオフ「iPhone XS 買取」",
+      "url": "https://www.netoff.co.jp/mobilebuy/smartphone/iphone/iphonex/iphonexs.html"
+    },
+    {
+      "label": "にこスマ買取「iPhone XSの買取価格一覧」",
+      "url": "https://www.nicosuma.com/sell/smartphone/iphone/iphone-xs"
+    }
+  ],
+  "checked": "2026年12月15日"
+};
+
 const faqs = [
   {
-    "q": "当サイトにiPhone XSの買取価格は掲載されていますか？",
-    "a": "買取店の価格は掲載しておりません。容量・SIMロック・状態で分かれ、日々更新されるためです。本ページでは、価格の行の分かれ方と、各社の公式の条件を整理しています。Appleの最大下取り額は、Appleの公式ページの掲載値です。"
+    q: "iPhone XSは今いくらで売れますか？",
+    a: "2026年12月15日の表示では、SIMロック解除済みの中古が、ゲオで64GB 7,200〜9,000円、256GB 9,600〜12,000円、512GB 10,400〜13,000円です。にこスマ買取の良品は64GB 8,000円、256GB 11,000円、512GB 12,000円でした。実際の金額は査定で決まります。",
+  },
+  {
+    q: "画面が割れたiPhone XSも売れますか？",
+    a: "にこスマ買取は、本体が割れているBグレードを64GB 2,400円、256GB 3,300円、512GB 3,600円と表示しています（2026年12月15日確認）。ネットワーク利用制限が「×」の端末は、どのグレードにも当たりません。",
   },
   {
     "q": "iPhone XSとXRでは、どちらの下取り額が高いですか？",
@@ -235,11 +320,13 @@ export default function IphoneXsPage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">IPHONE XS</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          iPhone XSの買取｜X・XS Max・XRとの見分け方と、SIMロックで分かれる金額の行
+          iPhone XSの買取価格｜容量とSIMロックで分かれる3社の金額と、X・XS Max・XRとの見分け方
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          iPhone XSは2018年発売の5.8インチモデルで、容量は64GB・256GB・512GBです。本ページでは、Appleの識別ページ・ビンテージ製品の一覧・下取り額の一覧と、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容、ゲオの価格一覧64件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          iPhone XSは2018年発売の5.8インチモデルで、容量は64GB・256GB・512GBです。本ページでは、Appleの識別ページ・ビンテージ製品の一覧・下取り額の一覧と、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容、ゲオの価格一覧64件を当サイトで集計した結果を整理しています。買取価格は、2026年12月15日に各社のページで確認した表示を次の表に転記しています。
         </p>
+
+        <PriceTable {...price} />
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
           <h2 className="font-display text-lg text-steel-900">ゲオの64件では、解除済みの64GBだけ中古の上限が未使用と同じ金額でした</h2>

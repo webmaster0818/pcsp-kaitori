@@ -52,6 +52,18 @@ export interface Company {
     sources: { label: string; url: string }[];
     checked: string;
   } | null;
+  /** 口コミサイトの評価の内訳と傾向（掲載サイト・件数・確認日が必須。個別の口コミの創作・転載はしない） */
+  reviews?: {
+    title: string;
+    intro: string;
+    headers: string[];
+    rows: string[][];
+    good: string[];
+    bad: string[];
+    note: string;
+    source: { label: string; url: string };
+    checked: string;
+  } | null;
   /** 公式が告知しているサービス停止などの状況（ページ冒頭・比較表・カードに表示。公式の原文どおり・確認日付き） */
   notice?: {
     checked: string;

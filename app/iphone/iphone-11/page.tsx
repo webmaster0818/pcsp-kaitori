@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
+import PriceTable from "@/components/PriceTable";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "iPhone 11の買取｜価格一覧198件でSIMロックが未使用品の金額にも影響した容量と、下取り額【2026年12月3日確認】";
+const TITLE = "iPhone 11の買取価格｜64GB・128GB・256GBの3社の金額と、SIMロック解除で変わる差額【2026年12月15日確認】";
 const DESC =
-  "iPhone 11は、ゲオの価格一覧198件で容量3種類とSIMロック解除の有無により金額が分かれ、64GBだけは未使用の金額も変わっていました。Appleの下取り額、ビンテージ製品の扱い、ネットオフ・にこスマ買取の条件を整理しています（2026年12月3日確認）。";
+  "iPhone 11の買取価格を容量別に、ゲオ・ネットオフ・にこスマ買取の公式ページで確認しました。中古はゲオの64GBが8,000〜13,000円、128GBが11,200〜17,000円、256GBが12,000〜18,000円です。SIMロック解除の有無による差と下取り額も掲載（2026年12月15日確認）。";
 const PATH = "/iphone/iphone-11/";
 const CHECKED = "2026年12月3日";
 
@@ -22,7 +23,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-03",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-15",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -159,10 +160,93 @@ const cards3: { t: string; d: string; href?: string }[] = [
   }
 ];
 
+const price = {
+  "heading": "iPhone 11の中古は、ゲオで64GBが最大13,000円、256GBが最大18,000円です",
+  "lead": "容量とSIMロック解除の有無ごとに、3社の公式ページの表示を並べました。ゲオの中古は、解除済みのほうが3,000円高く表示されています（SIMフリーの行も解除済みと同じ金額）。金額は各社が公開している表示を転記したもので、当サイトの査定額ではありません。日々変わるため、申し込む前に各社のページをご確認ください。",
+  "tables": [
+    {
+      "head": [
+        "容量・SIMロック",
+        "ゲオ 未使用",
+        "ゲオ 中古",
+        "ネットオフ 未開封品",
+        "にこスマ買取 A（良品）"
+      ],
+      "rows": [
+        [
+          "64GB（解除済み・SIMフリー）",
+          "17,000円",
+          "10,400〜13,000円",
+          "16,800円",
+          "11,000円"
+        ],
+        [
+          "64GB（未解除）",
+          "15,000円",
+          "8,000〜10,000円",
+          "16,800円",
+          "11,000円"
+        ],
+        [
+          "128GB（解除済み・SIMフリー）",
+          "22,000円",
+          "13,600〜17,000円",
+          "19,950円",
+          "13,000円"
+        ],
+        [
+          "128GB（未解除）",
+          "22,000円",
+          "11,200〜14,000円",
+          "19,950円",
+          "13,000円"
+        ],
+        [
+          "256GB（解除済み・SIMフリー）",
+          "24,000円",
+          "14,400〜18,000円",
+          "23,100円",
+          "15,000円"
+        ],
+        [
+          "256GB（未解除）",
+          "24,000円",
+          "12,000〜15,000円",
+          "23,100円",
+          "15,000円"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "ネットオフの金額は、キャンペーン適用後の未開封品の表示です。ページには「SIMロック解除で最大3,000円UP」の記載があります。",
+    "にこスマ買取は、本体が割れているBグレードが64GB 2,000円・128GB 2,500円・256GB 3,000円、機能不良があるCグレードが500円・750円・1,500円です。キャリアによる金額の変更はないとしています。"
+  ],
+  "sources": [
+    {
+      "label": "ゲオ「iPhone11の買取価格一覧」（全198件）",
+      "url": "https://buymobile.geo-online.co.jp/mitsumori/?model_name=iPhone11"
+    },
+    {
+      "label": "ネットオフ「iPhone 11 買取」",
+      "url": "https://www.netoff.co.jp/mobilebuy/smartphone/iphone/iphone11/iphone11.html"
+    },
+    {
+      "label": "にこスマ買取「iPhone 11の買取価格一覧」",
+      "url": "https://www.nicosuma.com/sell/smartphone/iphone/iphone-11"
+    }
+  ],
+  "checked": "2026年12月15日"
+};
+
 const faqs = [
   {
-    "q": "当サイトにiPhone 11の買取価格は掲載されていますか？",
-    "a": "買取店の価格は掲載しておりません。容量・SIMロック・状態で分かれ、日々更新されるためです。本ページでは、価格の行の分かれ方と、各社の公式の条件を整理しています。Appleの最大下取り額は、Appleの公式ページの掲載値です。"
+    q: "iPhone 11は今いくらで売れますか？",
+    a: "2026年12月15日の表示では、SIMロック解除済みの中古が、ゲオで64GB 10,400〜13,000円、128GB 13,600〜17,000円、256GB 14,400〜18,000円です。にこスマ買取の良品は64GB 11,000円、128GB 13,000円、256GB 15,000円でした。実際の金額は査定で決まります。",
+  },
+  {
+    q: "画面が割れたiPhone 11も売れますか？",
+    a: "にこスマ買取は、本体が割れているBグレードを64GB 2,000円、128GB 2,500円、256GB 3,000円と表示しています（2026年12月15日確認）。ネットワーク利用制限が「×」の端末は、どのグレードにも当たりません。",
   },
   {
     "q": "SIMロックを解除してから売るほうがよいですか？",
@@ -236,11 +320,13 @@ export default function Iphone11Page() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">IPHONE 11</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          iPhone 11の買取｜容量とSIMロックで分かれる金額の行と、11 Proとの扱いの違い
+          iPhone 11の買取価格｜容量とSIMロックで分かれる3社の金額と、11 Proとの扱いの違い
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          iPhone 11は2019年発売の6.1インチモデルで、64GB・128GB・256GBの3容量があります。本ページでは、Appleの識別ページ・下取り額の一覧・ビンテージ製品の一覧と、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容、ゲオの価格一覧198件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          iPhone 11は2019年発売の6.1インチモデルで、64GB・128GB・256GBの3容量があります。本ページでは、Appleの識別ページ・下取り額の一覧・ビンテージ製品の一覧と、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容、ゲオの価格一覧198件を当サイトで集計した結果を整理しています。買取価格は、2026年12月15日に各社のページで確認した表示を次の表に転記しています。
         </p>
+
+        <PriceTable {...price} />
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
           <h2 className="font-display text-lg text-steel-900">ゲオの198件では、64GBだけSIMロック解除の有無が未使用の金額にも影響していました</h2>

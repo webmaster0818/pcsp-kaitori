@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
+import PriceTable from "@/components/PriceTable";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "AQUOS sense6の買取｜sense6sとの見分け方と、64GB・128GBの価格一覧36件【2026年12月4日確認】";
+const TITLE = "AQUOS sense6・sense6sの買取価格｜型番・容量別の3社の金額と見分け方【2026年12月15日確認】";
 const DESC =
-  "AQUOS sense6は、ゲオの価格一覧36件のうち25件で、残りの11件はsense6sです。sense6とsense6sの金額の上下は、ゲオの販路とネットオフ・にこスマ買取で入れ替わっていました。型番の違い、SH-54Bのサポート終了、売る前の手順を整理しています（2026年12月4日確認）。";
+  "AQUOS sense6とsense6sの買取価格を型番・容量別に、ゲオ・ネットオフ・にこスマ買取の公式ページで確認しました。ゲオの中古はsense6の64GBが9,600〜12,000円、sense6sが販路により9,600〜14,000円です。型番の見分け方も整理しています（2026年12月15日確認）。";
 const PATH = "/android/aquos-sense6/";
-const CHECKED = "2026年12月4日";
+const CHECKED = "2026年12月15日";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -22,7 +23,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-04",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-15",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -98,13 +99,13 @@ const rows0: string[][] = [
     "sense6s au（SHG07）",
     "64GB",
     "3件",
-    "sense6の64GBより低い"
+    "sense6の64GBと同じ"
   ],
   [
     "sense6s Y!mobile（SH-M19s）",
     "64GB",
     "3件",
-    "sense6の64GBより低い"
+    "sense6の64GBと同じ"
   ],
   [
     "sense6s 楽天モバイル（SH-RM19s）",
@@ -122,7 +123,7 @@ const rows0: string[][] = [
 const rows1: string[][] = [
   [
     "ゲオ（au・Y!mobile）",
-    "低い"
+    "同じ"
   ],
   [
     "ゲオ（楽天モバイル・JCOM版）",
@@ -208,18 +209,140 @@ const cards4: { t: string; d: string; href?: string }[] = [
   }
 ];
 
+const price = {
+  "heading": "中古はゲオでsense6の64GBが9,600〜12,000円、sense6sが9,600〜14,000円です",
+  "lead": "型番と容量ごとに、3社の公式ページの表示を並べました。sense6sは、ネットオフとにこスマ買取ではsense6の64GBより高い金額です。ゲオではau版・ワイモバイル版がsense6の64GBと同じ、楽天モバイル版とJCOM版が2,000円高い上限でした。金額は各社が公開している表示を転記したもので、当サイトの査定額ではありません。日々変わるため、申し込む前に各社のページをご確認ください。",
+  "tables": [
+    {
+      "head": [
+        "機種・型番",
+        "容量",
+        "ゲオ 未使用",
+        "ゲオ 中古",
+        "ネットオフ 未開封品",
+        "にこスマ買取 A（良品）"
+      ],
+      "rows": [
+        [
+          "sense6s SHG07（au）",
+          "64GB",
+          "13,200円",
+          "9,600〜12,000円",
+          "10,500円",
+          "7,000円"
+        ],
+        [
+          "sense6s SH-M19s（ワイモバイル）",
+          "64GB",
+          "13,200円",
+          "9,600〜12,000円",
+          "—",
+          "7,000円"
+        ],
+        [
+          "sense6s SH-RM19s（楽天モバイル）",
+          "64GB",
+          "15,400円",
+          "11,200〜14,000円",
+          "10,500円",
+          "7,000円"
+        ],
+        [
+          "sense6s SHG07（JCOM版）",
+          "64GB",
+          "15,400円",
+          "11,200〜14,000円",
+          "—",
+          "7,000円"
+        ],
+        [
+          "sense6 SH-54B（ドコモ）",
+          "64GB",
+          "13,200円",
+          "9,600〜12,000円",
+          "8,400円",
+          "4,500円"
+        ],
+        [
+          "sense6 SHG05（au）",
+          "64GB",
+          "13,200円",
+          "9,600〜12,000円",
+          "8,400円",
+          "4,500円"
+        ],
+        [
+          "sense6 SH-RM19（楽天モバイル）",
+          "64GB",
+          "13,200円",
+          "9,600〜12,000円",
+          "8,400円",
+          "4,500円"
+        ],
+        [
+          "sense6 SH-M19（SIMフリー）",
+          "64GB",
+          "13,200円",
+          "9,600〜12,000円",
+          "8,400円",
+          "4,500円"
+        ],
+        [
+          "sense6 SH-M19（SIMフリー）",
+          "128GB",
+          "18,700円",
+          "13,600〜17,000円",
+          "9,450円",
+          "5,000円"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "「—」は、ネットオフのページに該当する販路の選択肢がないものです。ネットオフの金額は、キャンペーン適用後の表示です。",
+    "にこスマ買取は、本体が割れているBグレードがsense6sで2,000円、sense6で700円（128GBは800円）、機能不良があるCグレードが700円・450円（128GBは500円）です。"
+  ],
+  "sources": [
+    {
+      "label": "ゲオ「AQUOS sense6」の買取価格の検索結果（全36件）",
+      "url": "https://buymobile.geo-online.co.jp/mitsumori/?search1=AQUOS+sense6"
+    },
+    {
+      "label": "ネットオフ「AQUOS sense6 買取」",
+      "url": "https://www.netoff.co.jp/mobilebuy/smartphone/aquos/aquossense6/aquossense6.html"
+    },
+    {
+      "label": "ネットオフ「AQUOS sense6s 買取」",
+      "url": "https://www.netoff.co.jp/mobilebuy/smartphone/aquos/aquossense6/aquossense6s.html"
+    },
+    {
+      "label": "にこスマ買取「AQUOS sense6の買取価格一覧」",
+      "url": "https://www.nicosuma.com/sell/smartphone/aquos/aquos-sense6"
+    },
+    {
+      "label": "にこスマ買取「AQUOS sense6sの買取価格一覧」",
+      "url": "https://www.nicosuma.com/sell/smartphone/aquos/aquos-sense6s"
+    }
+  ],
+  "checked": "2026年12月15日"
+};
+
 const faqs = [
   {
-    "q": "当サイトにAQUOS sense6の買取価格は掲載されていますか？",
-    "a": "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、価格の行の分かれ方と、各社の公式の条件を整理しています。"
+    q: "AQUOS sense6sは今いくらで売れますか？",
+    a: "2026年12月15日の表示では、sense6s（64GB）の中古は、ゲオでau版・ワイモバイル版が9,600〜12,000円、楽天モバイル版・JCOM版が11,200〜14,000円、にこスマ買取の良品が7,000円です。ネットオフの未開封品は10,500円でした。実際の金額は査定で決まります。",
+  },
+  {
+    q: "AQUOS sense6は今いくらで売れますか？",
+    a: "2026年12月15日の表示では、sense6の中古は、ゲオで64GBが9,600〜12,000円、128GB（SIMフリー版のSH-M19）が13,600〜17,000円、にこスマ買取の良品で64GBが4,500円、128GBが5,000円です。",
   },
   {
     "q": "AQUOS sense6とsense6sはどこで見分けられますか？",
-    "a": "型番で見分けます。ゲオの36件では、sense6はSH-M19・SH-54B・SHG05・SH-RM19、sense6sはSH-M19s・SHG07・SH-RM19sでした（2026年12月4日確認）。"
+    "a": "型番で見分けます。ゲオの36件では、sense6はSH-M19・SH-54B・SHG05・SH-RM19、sense6sはSH-M19s・SHG07・SH-RM19sでした（2026年12月15日確認）。"
   },
   {
     "q": "ドコモ版SH-54Bの修理はまだ受け付けていますか？",
-    "a": "NTTドコモは、SH-54Bの故障修理受付（オンライン修理を含む）とソフトウェアアップデートの配信等を終了したと案内しています（2026年12月4日確認）。"
+    "a": "NTTドコモは、SH-54Bの故障修理受付（オンライン修理を含む）とソフトウェアアップデートの配信等を終了したと案内しています（2026年12月15日確認）。"
   },
   {
     "q": "128GBのAQUOS sense6は、どの型番ですか？",
@@ -285,16 +408,18 @@ export default function AquosSense6Page() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">AQUOS SENSE6</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          AQUOS sense6の買取｜sense6sとの型番の違いと、容量で分かれる価格の行
+          AQUOS sense6・sense6sの買取価格｜型番と容量で分かれる3社の金額と、2機種の見分け方
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          AQUOS sense6は、名称の似たAQUOS sense6sがあり、型番と容量で価格の行が分かれる機種です。本ページでは、NTTドコモの公式ページ、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果36件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          AQUOS sense6は、名称の似たAQUOS sense6sがあり、型番と容量で価格の行が分かれる機種です。本ページでは、NTTドコモの公式ページ、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果36件を当サイトで集計した結果を整理しています。買取価格は、型番・容量別に次の表に転記しています。
         </p>
+
+        <PriceTable {...price} />
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
           <h2 className="font-display text-lg text-steel-900">ゲオの36件は、sense6が25件、sense6sが11件でした</h2>
           <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
-            ゲオで「AQUOS sense6」を検索した結果（36件）を当サイトで集計したものです。sense6の64GBは19件すべてが同じ金額で、128GBはその1.5倍でした。
+            ゲオで「AQUOS sense6」を検索した結果（36件）を当サイトで集計したものです。sense6の64GBは19件すべてが同じ金額で、128GBは中古の上限で5,000円高い金額でした。
           </p>
           <div className="mt-4 overflow-x-auto border border-chalk-line">
             <table className="spec-table">
@@ -319,7 +444,7 @@ export default function AquosSense6Page() {
         </section>
 
         <section className="mt-14">
-          <h2 className="section-title mb-2">sense6とsense6sの金額の上下は、会社によって入れ替わります</h2>
+          <h2 className="section-title mb-2">sense6sの金額は、ゲオのau・Y!mobile版ではsense6と同じ、ほかではsense6より高くなっています</h2>
           <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
             64GB同士を会社ごとに並べたものです。申し込む機種を取り違えないよう、型番の末尾の「s」と、auの場合はSHG05（sense6）・SHG07（sense6s）の違いを確認します。
           </p>

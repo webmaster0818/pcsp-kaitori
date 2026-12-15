@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
+import PriceTable from "@/components/PriceTable";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "Lenovo（レノボ）の買取｜PCの受付状況と、タブレットの価格一覧124件の内訳【2026年12月4日確認】";
+const TITLE = "Lenovo Tab・Lenovo PCの買取｜タブレットの型番別の買取価格とパソコンの受付状況【2026年12月15日確認】";
 const DESC =
-  "Lenovo（レノボ）のパソコン・タブレットの買取について、パソコン工房・PC WRAPの受付状況と、ゲオのLenovo価格一覧124件（すべてタブレット）のシリーズ別・販路別の内訳を整理しました。売らない場合のレノボ・ジャパンの家庭系PC回収リサイクルも確認しています（2026年12月4日確認）。";
+  "Lenovo Tabの買取価格を、ゲオの公式ページの124件から型番別に整理しました。中古はTab P12 Proが16,000〜20,000円、Tab P11が9,600〜12,000円、Tab M8の64GBが5,600〜7,000円です（2026年12月15日確認）。レノボのパソコンの受付状況と処分方法も掲載。";
 const PATH = "/pc/lenovo/";
 const CHECKED = "2026年12月4日";
 
@@ -22,7 +23,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-04",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-15",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -88,10 +89,122 @@ const cards3: { t: string; d: string; href?: string }[] = [
   },
 ];
 
+const price = {
+  "heading": "Lenovo Tabの中古は、ゲオでTab P12 Proが最大20,000円、Tab P11が最大12,000円です",
+  "lead": "ゲオで「Lenovo」を検索した124件のうち、主な機種の金額を型番ごとに並べました。124件はすべてタブレットで、パソコンの行はありません。金額は各社が公開している表示を転記したもので、当サイトの査定額ではありません。日々変わるため、申し込む前に各社のページをご確認ください。",
+  "tables": [
+    {
+      "head": [
+        "機種（型番）",
+        "容量",
+        "ゲオ 未使用",
+        "ゲオ 中古"
+      ],
+      "rows": [
+        [
+          "Lenovo Tab P12 Pro（ZA9D0030JP・ZA9D0067JP）",
+          "256GB",
+          "22,000円",
+          "16,000〜20,000円"
+        ],
+        [
+          "Lenovo Tab P12（ZACH0002JP）",
+          "128GB",
+          "17,600円",
+          "12,800〜16,000円"
+        ],
+        [
+          "Lenovo TAB8（ソフトバンク）",
+          "128GB",
+          "17,600円",
+          "12,800〜16,000円"
+        ],
+        [
+          "Lenovo TAB7 A301LV（ソフトバンク）",
+          "64GB",
+          "13,200円",
+          "9,600〜12,000円"
+        ],
+        [
+          "Lenovo Tab P11 Pro（ZAB50131JPほか）",
+          "128GB",
+          "13,200円",
+          "9,600〜12,000円"
+        ],
+        [
+          "Lenovo Tab P11（ZA7R0178JP）",
+          "64GB",
+          "13,200円",
+          "9,600〜12,000円"
+        ],
+        [
+          "Lenovo Tab M11（ZADA0284JP）",
+          "128GB",
+          "12,100円",
+          "8,800〜11,000円"
+        ],
+        [
+          "Lenovo Tab P11 5G LET01（au）",
+          "64GB",
+          "11,000円",
+          "8,000〜10,000円"
+        ],
+        [
+          "Lenovo Tab M10 HD（ZA6W0116JP）",
+          "64GB",
+          "9,900円",
+          "7,200〜9,000円"
+        ],
+        [
+          "Lenovo Tab M8（ZA5F0024JPほか）",
+          "64GB",
+          "7,700円",
+          "5,600〜7,000円"
+        ],
+        [
+          "Lenovo Tab M8 4th Gen（ZABW0031JP）",
+          "32GB",
+          "6,600円",
+          "4,800〜6,000円"
+        ],
+        [
+          "Lenovo Tab M9（ZAC30178JP）",
+          "32GB",
+          "6,600円",
+          "4,800〜6,000円"
+        ],
+        [
+          "Lenovo Tab M8（ZA5G0174JPほか）",
+          "16GB",
+          "3,300円",
+          "2,400〜3,000円"
+        ],
+        [
+          "Lenovo TAB4 701LV（ソフトバンク）",
+          "16GB",
+          "2,200円",
+          "1,600〜2,000円"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "同じ「Tab M8」でも、64GBは最大7,000円、16GBのWi-Fiモデルは最大3,000円です。本体や箱の「ZA」で始まる型番で行を選びます。",
+    "古いソフトバンク版では、TAB3 601LVが400〜500円、TAB2 501LVが400〜500円でした。"
+  ],
+  "sources": [
+    {
+      "label": "ゲオ「Lenovo」の買取価格の検索結果（全124件）",
+      "url": "https://buymobile.geo-online.co.jp/mitsumori/?search1=Lenovo"
+    }
+  ],
+  "checked": "2026年12月15日"
+};
+
 const faqs = [
   {
-    q: "当サイトにLenovoの買取価格は掲載されていますか？",
-    a: "買取店の価格は掲載しておりません。状態で分かれ、日々更新されるためです。本ページでは、各社の受付状況と、ゲオの一覧の構成を整理しています。",
+    q: "Lenovo Tabは今いくらで売れますか？",
+    a: "2026年12月15日のゲオの表示では、中古はTab P12 Proが16,000〜20,000円、Tab P12が12,800〜16,000円、Tab P11が9,600〜12,000円、Tab M10 HD（64GB）が7,200〜9,000円、Tab M8 4th Gen（32GB）が4,800〜6,000円です。実際の金額は査定で決まります。",
   },
   {
     q: "ゲオでLenovoのノートパソコンは売れますか？",
@@ -148,11 +261,13 @@ export default function LenovoPage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">Lenovo</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          Lenovo（レノボ）の買取｜PCの受付状況と、タブレットの価格一覧の内訳
+          Lenovo（レノボ）の買取｜Lenovo Tabの型番別の買取価格と、パソコンの受付状況
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Lenovoのパソコンとタブレットは、扱う買取店が分かれます。本ページでは、パソコン工房、PC WRAP、ゲオ、レノボ・ジャパンの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果124件を当サイトで集計した結果を整理しています。買取店の金額は当サイトでは掲載しておりません。
+          Lenovoのパソコンとタブレットは、扱う買取店が分かれます。本ページでは、パソコン工房、PC WRAP、ゲオ、レノボ・ジャパンの公式ページを{CHECKED}に開いて確認した内容と、ゲオの検索結果124件を当サイトで集計した結果を整理しています。買取価格は、2026年12月15日に各社のページで確認した表示を次の表に転記しています。
         </p>
+
+        <PriceTable {...price} />
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
           <h2 className="font-display text-lg text-steel-900">LenovoのPCは、PCを扱う会社の対象メーカーに入っています</h2>
