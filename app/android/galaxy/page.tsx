@@ -109,6 +109,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-s25/", label: "Galaxy S25の買取", desc: "4つの型番で3段階に分かれる価格の行" },
   { href: "/android/galaxy-s10/", label: "Galaxy S10の買取", desc: "SC-03L・SCV41・SM-G973CとS10+の見分け方" },
   { href: "/android/galaxy-s24/", label: "Galaxy S24の買取", desc: "SC-51E・SCG25・SM-S921Qで分かれる価格の行" },
   { href: "/android/galaxy-s23-ultra/", label: "Galaxy S23 Ultraの買取", desc: "容量で分かれる価格の行とS23・S23 FEとの型番の違い" },

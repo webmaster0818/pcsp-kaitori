@@ -256,6 +256,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/iphone/iphone-7-plus/", label: "iPhone 7 Plusの買取", desc: "SIMロック解除の差が大きい256GBの扱い" },
   {
     "href": "/iphone/",
     "label": "iPhoneの買取",

@@ -183,6 +183,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/oppo-a5-2020/", label: "OPPO A5 2020の買取", desc: "UQモバイル版だけ低い価格の行と窓口の選び方" },
   { "href": "/android/oppo/", "label": "OPPOの買取", "desc": "価格一覧165件のシリーズ別内訳とワイモバイル版の違い" },
   {
     "href": "/android/aquos-wish2/",

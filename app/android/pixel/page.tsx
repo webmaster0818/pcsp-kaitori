@@ -226,6 +226,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-10/", label: "Pixel 10の買取", desc: "楽天モバイル版・SIMフリー版とキャリア版の差" },
   {
     "href": "/android/",
     "label": "Androidスマホの買取",

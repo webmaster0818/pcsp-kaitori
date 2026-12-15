@@ -255,6 +255,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/xperia-10-vi/", label: "Xperia 10 VIの買取", desc: "同じXQ-ES44でも分かれる価格の行" },
   {
     "href": "/android/xperia-1-v/",
     "label": "Xperia 1 Vの買取",

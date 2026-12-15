@@ -186,6 +186,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/xperia-10-vi/", label: "Xperia 10 VIの買取", desc: "同じXQ-ES44でも分かれる価格の行" },
   { "href": "/android/xperia/", "label": "Xperiaの買取", "desc": "シリーズ別の価格一覧397件とドコモ版の修理受付" },
   {
     "href": "/android/xperia-5-iv/",
