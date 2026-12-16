@@ -243,6 +243,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-7-pro/", label: "Pixel 7 Proの買取", desc: "14件の価格の行と2027年10月までのアップデート" },
   {
     "href": "/android/pixel/",
     "label": "Google Pixelの買取価格の調べ方",

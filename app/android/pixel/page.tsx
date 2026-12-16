@@ -226,6 +226,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-7-pro/", label: "Pixel 7 Proの買取", desc: "14件の価格の行と2027年10月までのアップデート" },
   { href: "/android/pixel-10/", label: "Pixel 10の買取", desc: "楽天モバイル版・SIMフリー版とキャリア版の差" },
   {
     "href": "/android/",

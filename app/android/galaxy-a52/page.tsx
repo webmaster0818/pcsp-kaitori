@@ -219,6 +219,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-a51/", label: "Galaxy A51 5Gの買取", desc: "SC-54A・SCG07の価格の行と修理受付の終了" },
   {
     "href": "/android/galaxy/",
     "label": "Galaxyの買取価格の調べ方",

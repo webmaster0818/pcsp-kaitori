@@ -185,6 +185,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/xperia-1-vi/", label: "Xperia 1 VIの買取", desc: "メモリと容量で3段に分かれるXQ-EC44の価格の行" },
   {
     "href": "/android/xperia/",
     "label": "Xperiaの買取",
