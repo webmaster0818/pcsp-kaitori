@@ -226,6 +226,8 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-10-pro-xl/", label: "Pixel 10 Pro XLの買取", desc: "18件の価格の行と外寸が同じ9 Pro XLとの見分け方" },
+  { href: "/android/pixel-9-pro-xl/", label: "Pixel 9 Pro XLの買取", desc: "25件が容量で3段に分かれる価格の行と9 Proとの差" },
   { href: "/android/pixel-10-pro/", label: "Pixel 10 Proの買取", desc: "21件が容量で2段に分かれる価格の行とXLとの違い" },
   { href: "/android/pixel-9-pro-fold/", label: "Pixel 9 Pro Foldの買取", desc: "容量で2段の価格の行とドコモの修理受付の期限" },
   { href: "/android/pixel-7-pro/", label: "Pixel 7 Proの買取", desc: "14件の価格の行と2027年10月までのアップデート" },

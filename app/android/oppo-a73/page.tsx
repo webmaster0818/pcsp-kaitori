@@ -316,6 +316,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/oppo-a3-5g/", label: "OPPO A3 5Gの買取", desc: "A402OP・CPH2639の6件が同額の価格の行と付属品" },
   {
     "href": "/android/oppo/",
     "label": "OPPOの買取",

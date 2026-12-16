@@ -265,6 +265,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/oppo-reno3-a/", label: "OPPO Reno3 Aの買取", desc: "ワイモバイル版だけ低い2段の価格の行と最後のアップデート" },
   {
     "href": "/android/oppo/",
     "label": "OPPOの買取",

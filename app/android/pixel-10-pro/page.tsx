@@ -281,6 +281,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-10-pro-xl/", label: "Pixel 10 Pro XLの買取", desc: "18件の価格の行と外寸が同じ9 Pro XLとの見分け方" },
   {
     "href": "/android/pixel-10/",
     "label": "Pixel 10の買取",

@@ -261,6 +261,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-s20/", label: "Galaxy S20の買取", desc: "SC-51A・SCG01の6件が同額の価格の行と修理受付の終了" },
   {
     "href": "/android/galaxy/",
     "label": "Galaxyの買取価格の調べ方",

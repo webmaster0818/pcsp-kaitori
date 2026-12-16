@@ -240,6 +240,8 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/oppo-reno3-a/", label: "OPPO Reno3 Aの買取", desc: "ワイモバイル版だけ低い2段の価格の行と最後のアップデート" },
+  { href: "/android/oppo-a3-5g/", label: "OPPO A3 5Gの買取", desc: "A402OP・CPH2639の6件が同額の価格の行と付属品" },
   { href: "/android/oppo-a73/", label: "OPPO A73の買取", desc: "CPH2099の6件が同額の価格の行と送料の条件" },
   { href: "/android/oppo-reno5-a/", label: "OPPO Reno5 Aの買取", desc: "A101OP・A103OP・CPH2199で分かれる価格の行" },
   { href: "/android/oppo-a5-2020/", label: "OPPO A5 2020の買取", desc: "UQモバイル版だけ低い価格の行と窓口の選び方" },
