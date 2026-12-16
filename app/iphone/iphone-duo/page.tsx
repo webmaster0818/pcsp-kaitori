@@ -6,7 +6,7 @@ import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
 const TITLE = "iPhone Duoの買取｜日本のモデル番号A3719と、価格一覧40件で分かれる条件【2026年12月3日確認】";
 const DESC =
-  "iPhone Duoは、ゲオの価格一覧40件で金額が分かれる条件が容量だけでした。日本のモデル番号A3719、SIMトレイのない仕様、ネットオフの状態区分、Apple Trade Inの一覧での扱いを整理しています（2026年12月3日確認）。";
+  "iPhone Duoは、ゲオの価格一覧40件で金額が分かれる条件が容量だけでした。日本のモデル番号A3719、SIMトレイのない仕様、ネットオフの状態区分、Apple Trade Inでの扱いを整理しています（2026年12月3日確認）。";
 const PATH = "/iphone/iphone-duo/";
 const CHECKED = "2026年12月3日";
 
@@ -54,8 +54,8 @@ const SRC = {
     "url": "https://support.apple.com/ja-jp/109511"
   },
   "ti": {
-    "label": "Apple「iPhoneの下取り額」",
-    "url": "https://www.apple.com/jp/shop/browse/overlay/tradein_landing/iphone_values"
+    "label": "Apple「Apple Trade In」（2026年12月16日確認）",
+    "url": "https://www.apple.com/jp/shop/trade-in"
   },
   "nico": {
     "label": "にこスマ買取「iPhoneの買取価格一覧」",
@@ -131,7 +131,7 @@ const cards2: { t: string; d: string; href?: string }[] = [
   },
   {
     "t": "Apple Trade In",
-    "d": "「iPhoneの下取り額」の一覧は、iPhone 17 Pro MaxからiPhone 8 Plusまでの行で構成され、iPhone Duoの行はありませんでした。"
+    "d": "公式ページに機種別の最大額が示されているのはiPhone 17 Pro Max・17 Pro・iPhone Air・17の4機種で、iPhone Duoの額は載っていませんでした。"
   },
   {
     "t": "にこスマ買取",
@@ -178,7 +178,7 @@ const faqs = [
   },
   {
     "q": "iPhone DuoはApple Trade Inで下取りできますか？",
-    "a": "2026年12月3日に確認したAppleの「iPhoneの下取り額」の一覧には、iPhone Duoの行がありませんでした。対象になるかは、Appleの見積もり画面でご確認ください。"
+    "a": "2026年12月16日に確認したApple Trade Inのページには、iPhone Duoの下取り額は載っていませんでした。対象になるかは、Appleの見積もり画面でご確認ください。"
   }
 ];
 

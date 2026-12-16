@@ -7,7 +7,7 @@ import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
 const TITLE = "iPhone XSの買取価格｜64GB・256GB・512GBの3社の金額と、ビンテージ製品・下取り額の扱い【2026年12月15日確認】";
 const DESC =
-  "iPhone XSの買取価格を容量別に、ゲオ・ネットオフ・にこスマ買取の公式ページで確認しました。中古はゲオの64GBが5,600〜9,000円、256GBが7,200〜12,000円、512GBが8,000〜13,000円です。SIMロック解除の差と下取り額も整理しています（2026年12月15日確認）。";
+  "iPhone XSの買取価格を容量別に、ゲオ・ネットオフ・にこスマ買取の公式ページで確認しました。中古はゲオの64GBが5,600〜9,000円、256GBが7,200〜12,000円、512GBが8,000〜13,000円です。SIMロック解除の差と下取り額の調べ方も整理しています（2026年12月15日確認）。";
 const PATH = "/iphone/iphone-xs/";
 const CHECKED = "2026年12月3日";
 
@@ -51,8 +51,8 @@ const SRC = {
     "url": "https://support.apple.com/ja-jp/108044"
   },
   "ti": {
-    "label": "Apple「iPhoneの下取り額」",
-    "url": "https://www.apple.com/jp/shop/browse/overlay/tradein_landing/iphone_values"
+    "label": "Apple「Apple Trade In」（2026年12月16日確認）",
+    "url": "https://www.apple.com/jp/shop/trade-in"
   },
   "vin": {
     "label": "Apple サポート「保証期限の切れたApple製品の修理サービスを受ける」",
@@ -117,7 +117,7 @@ const rows1: string[][] = [
   ],
   [
     "Appleの下取り額",
-    "最大13,000円（XS Maxは最大15,000円、XRは最大16,000円）"
+    "Apple Trade Inのページに機種別の最大額が示されているのはiPhone 17 Pro Max・17 Pro・iPhone Air・17の4機種です。iPhone XSの額は、シリアル番号で見積もります（2026年12月16日確認）"
   ],
   [
     "修理の区分",
@@ -254,8 +254,8 @@ const faqs = [
     a: "にこスマ買取は、本体が割れているBグレードを64GB 2,400円、256GB 3,300円、512GB 3,600円と表示しています（2026年12月15日確認）。ネットワーク利用制限が「×」の端末は、どのグレードにも当たりません。",
   },
   {
-    "q": "iPhone XSとXRでは、どちらの下取り額が高いですか？",
-    "a": "Appleの「iPhoneの下取り額」の一覧では、XSが最大13,000円、XRが最大16,000円でした（2026年12月3日確認）。下取り額は状態などで変わり、一覧の金額は最大額です。"
+    "q": "iPhone XSのApple Trade Inの下取り額はいくらですか？",
+    "a": "Apple Trade Inのページには、iPhone XSの下取り額は載っていません（2026年12月16日確認）。公式ページでシリアル番号を入力して見積もります。見積もり額は概算で、実際の下取り額は見積もり額を下回る場合があります。"
   },
   {
     "q": "ビンテージ製品になると売れませんか？",
@@ -324,7 +324,7 @@ export default function IphoneXsPage() {
           iPhone XSの買取価格｜容量とSIMロックで分かれる3社の金額と、X・XS Max・XRとの見分け方
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          iPhone XSは2018年発売の5.8インチモデルで、容量は64GB・256GB・512GBです。本ページでは、Appleの識別ページ・ビンテージ製品の一覧・下取り額の一覧と、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容、ゲオの価格一覧64件を当サイトで集計した結果を整理しています。買取価格は、2026年12月15日に各社のページで確認した表示を次の表に転記しています。
+          iPhone XSは2018年発売の5.8インチモデルで、容量は64GB・256GB・512GBです。本ページでは、Appleの識別ページ・ビンテージ製品の一覧と、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容、ゲオの価格一覧64件を当サイトで集計した結果を整理しています。買取価格は、2026年12月15日に各社のページで確認した表示を次の表に転記しています。
         </p>
 
         <PriceTable {...price} />

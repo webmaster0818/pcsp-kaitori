@@ -58,8 +58,8 @@ const SRC = {
     "url": "https://support.apple.com/ja-jp/109511"
   },
   "ti": {
-    "label": "Apple「iPhoneの下取り額」",
-    "url": "https://www.apple.com/jp/shop/browse/overlay/tradein_landing/iphone_values"
+    "label": "Apple「Apple Trade In」（2026年12月16日確認）",
+    "url": "https://www.apple.com/jp/shop/trade-in"
   },
   "nico": {
     "label": "にこスマ買取「iPhoneの買取価格一覧」",
@@ -134,7 +134,7 @@ const cards2: { t: string; d: string; href?: string }[] = [
   },
   {
     "t": "Apple Trade In",
-    "d": "「iPhoneの下取り額」の一覧で最も新しい行はiPhone 17シリーズとiPhone Airで、18 Pro・18 Pro Maxの行はありませんでした。"
+    "d": "公式ページに機種別の最大額が示されているのはiPhone 17 Pro Max・17 Pro・iPhone Air・17の4機種で、18 Pro・18 Pro Maxの額は載っていませんでした。"
   },
   {
     "t": "にこスマ買取",
@@ -181,7 +181,7 @@ const faqs = [
   },
   {
     "q": "18 ProはApple Trade Inで下取りできますか？",
-    "a": "2026年12月3日に確認した「iPhoneの下取り額」の一覧には、18 Pro・18 Pro Maxの行がありませんでした。対象かどうかはAppleの見積もり画面でご確認ください。"
+    "a": "2026年12月16日に確認したApple Trade Inのページには、18 Pro・18 Pro Maxの下取り額は載っていませんでした。対象かどうかはAppleの見積もり画面でご確認ください。"
   }
 ];
 

@@ -30,7 +30,7 @@ const articleLd = {
 
 const SRC_ID = "https://support.apple.com/ja-jp/108044";
 const SRC_BEFORE = "https://support.apple.com/ja-jp/109511";
-const SRC_TI = "https://www.apple.com/jp/shop/browse/overlay/tradein_landing/iphone_values";
+const SRC_TI = "https://www.apple.com/jp/shop/trade-in";
 const SRC_GEO = "https://buymobile.geo-online.co.jp/iPhone/";
 const SRC_GEO_17 = "https://buymobile.geo-online.co.jp/mitsumori/?model_name=iPhone17";
 const SRC_NETOFF_17 = "https://www.netoff.co.jp/mobilebuy/smartphone/iphone/iphone17/iphone17.html";
@@ -65,8 +65,8 @@ const companies = [
   {
     name: "Apple Trade In",
     slug: "apple-trade-in",
-    d: "「iPhoneの下取り額」の一覧では、iPhone 17 Pro Maxは最大183,000円、iPhone 17 Proは最大150,000円、iPhone 17は最大106,000円と記載されています。同じ一覧にiPhone 17eの行はありませんでした。見積もり額は概算で、実際の下取り額は見積もり額を下回る場合があると注記されています。",
-    src: [{ label: "Apple「iPhoneの下取り額」", url: SRC_TI }],
+    d: "公式ページでは、iPhone 17 Pro Maxは最大183,000円、iPhone 17 Proは最大150,000円、iPhone 17は最大106,000円と記載されています。同じページにiPhone 17eの額は載っていません。見積もり額は概算で、実際の下取り額は見積もり額を下回る場合があると注記されています。",
+    src: [{ label: "Apple「Apple Trade In」（2026年12月16日確認）", url: SRC_TI }],
   },
 ];
 
@@ -92,7 +92,7 @@ const steps = [
 const faqs = [
   {
     q: "当サイトにiPhone 17の機種ごとの買取価格は掲載されていますか？",
-    a: "本ページには各社の買取価格を掲載しておりません。日々更新され、状態でも変わるためです。iPhone 17シリーズの一部の機種・容量の買取価格は、「古本市場の買取価格表」と「大黒屋の買取価格表」に掲載しています。本ページでは、価格を分ける条件（ゲオの一覧では容量）と、各社の価格の示し方を整理しています。Apple Trade Inの最大下取り額は、Appleの公式ページの掲載値（2026年12月2日確認）です。",
+    a: "本ページには各社の買取価格を掲載しておりません。日々更新され、状態でも変わるためです。iPhone 17シリーズの一部の機種・容量の買取価格は、「古本市場の買取価格表」と「大黒屋の買取価格表」に掲載しています。本ページでは、価格を分ける条件（ゲオの一覧では容量）と、各社の価格の示し方を整理しています。Apple Trade Inの最大下取り額は、Appleの公式ページの掲載値（2026年12月16日確認）です。",
   },
   {
     q: "キャリアで買ったiPhone 17は、SIMフリーより安くなりますか？",
@@ -104,7 +104,7 @@ const faqs = [
   },
   {
     q: "iPhone 17eもApple Trade Inで下取りできますか？",
-    a: "2026年12月2日に確認したAppleの「iPhoneの下取り額」の一覧には、iPhone 17eの行はありませんでした。対象かどうかは、Apple Trade Inでデバイスを選び、シリアル番号で見積もりを取ってご確認ください。",
+    a: "2026年12月16日に確認したApple Trade Inのページには、iPhone 17eの下取り額は載っていませんでした。対象かどうかは、Apple Trade Inでデバイスを選び、シリアル番号で見積もりを取ってご確認ください。",
   },
 ];
 

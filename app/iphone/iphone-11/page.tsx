@@ -7,7 +7,7 @@ import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
 const TITLE = "iPhone 11の買取価格｜64GB・128GB・256GBの3社の金額と、SIMロック解除で変わる差額【2026年12月15日確認】";
 const DESC =
-  "iPhone 11の買取価格を容量別に、ゲオ・ネットオフ・にこスマ買取の公式ページで確認しました。中古はゲオの64GBが8,000〜13,000円、128GBが11,200〜17,000円、256GBが12,000〜18,000円です。SIMロック解除の有無による差と下取り額も掲載（2026年12月15日確認）。";
+  "iPhone 11の買取価格を容量別に、ゲオ・ネットオフ・にこスマ買取の公式ページで確認しました。中古はゲオの64GBが8,000〜13,000円、128GBが11,200〜17,000円、256GBが12,000〜18,000円です。SIMロック解除による差と下取り額の調べ方も掲載（2026年12月15日確認）。";
 const PATH = "/iphone/iphone-11/";
 const CHECKED = "2026年12月3日";
 
@@ -51,8 +51,8 @@ const SRC = {
     "url": "https://support.apple.com/ja-jp/108044"
   },
   "ti": {
-    "label": "Apple「iPhoneの下取り額」",
-    "url": "https://www.apple.com/jp/shop/browse/overlay/tradein_landing/iphone_values"
+    "label": "Apple「Apple Trade In」（2026年12月16日確認）",
+    "url": "https://www.apple.com/jp/shop/trade-in"
   },
   "vin": {
     "label": "Apple サポート「保証期限の切れたApple製品の修理サービスを受ける」",
@@ -117,7 +117,7 @@ const rows1: string[][] = [
   ],
   [
     "Appleの下取り額",
-    "最大21,000円（iPhone 11 Proは最大25,000円、11 Pro Maxは最大28,000円）"
+    "Apple Trade Inのページに機種別の最大額が示されているのはiPhone 17 Pro Max・17 Pro・iPhone Air・17の4機種です。iPhone 11の額は、シリアル番号で見積もります（2026年12月16日確認）"
   ],
   [
     "修理の区分",
@@ -144,7 +144,7 @@ const cards2: { t: string; d: string; href?: string }[] = [
 const cards3: { t: string; d: string; href?: string }[] = [
   {
     "t": "11・11 Pro・11 Pro Maxのどれかを確かめる",
-    "d": "「設定」→「一般」→「情報」の機種名で確認します。3機種は各社の一覧で別の項目で、Appleの下取り額も分かれています。iPhone 11は背面のカメラが超広角と広角の2つです。"
+    "d": "「設定」→「一般」→「情報」の機種名で確認します。3機種は各社の一覧で別の項目です。iPhone 11は背面のカメラが超広角と広角の2つです。"
   },
   {
     "t": "SIMロックの表示を見る",
@@ -323,7 +323,7 @@ export default function Iphone11Page() {
           iPhone 11の買取価格｜容量とSIMロックで分かれる3社の金額と、11 Proとの扱いの違い
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          iPhone 11は2019年発売の6.1インチモデルで、64GB・128GB・256GBの3容量があります。本ページでは、Appleの識別ページ・下取り額の一覧・ビンテージ製品の一覧と、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容、ゲオの価格一覧198件を当サイトで集計した結果を整理しています。買取価格は、2026年12月15日に各社のページで確認した表示を次の表に転記しています。
+          iPhone 11は2019年発売の6.1インチモデルで、64GB・128GB・256GBの3容量があります。本ページでは、Appleの識別ページ・ビンテージ製品の一覧と、ゲオ・ネットオフ・にこスマ買取の公式ページを{CHECKED}に開いて確認した内容、ゲオの価格一覧198件を当サイトで集計した結果を整理しています。買取価格は、2026年12月15日に各社のページで確認した表示を次の表に転記しています。
         </p>
 
         <PriceTable {...price} />

@@ -6,7 +6,7 @@ import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
 const TITLE = "Mac Studioの買取｜年式・チップごとの部品番号と、価格表6件の掲載範囲【2026年12月6日確認】";
 const DESC =
-  "Mac Studioの年式・チップ・機種ID・部品番号（Apple公式）と、Mac買取ネットの価格表6件を照合しました。価格表は2022年・2023年・2025年モデルの各2件で、2026年のM5モデルの行はありません。Apple Trade Inの最大下取り額も整理しています（2026年12月6日確認）。";
+  "Mac Studioの年式・チップ・機種ID・部品番号（Apple公式）と、Mac買取ネットの価格表6件を照合しました。価格表は2022年・2023年・2025年モデルの各2件で、2026年のM5モデルの行はありません。Apple Trade Inの見積もり方も整理しています（2026年12月6日確認）。";
 const PATH = "/mac/mac-studio/";
 const CHECKED = "2026年12月6日";
 
@@ -38,8 +38,8 @@ const SRC: Record<string, { label: string; url: string }> = {
     "url": "https://www.mac-kaitori.net/buy/mac-studio-price"
   },
   "ti": {
-    "label": "Apple「Macの下取り額」",
-    "url": "https://www.apple.com/jp/shop/browse/overlay/tradein_landing/mac_values"
+    "label": "Apple「Apple Trade In」（2026年12月16日確認）",
+    "url": "https://www.apple.com/jp/shop/trade-in"
   }
 };
 
@@ -185,7 +185,7 @@ const sections: Sec[] = [
       },
       {
         "t": "Apple Trade In",
-        "d": "Appleの「Macの下取り額」では、Mac Studioは最大211,000円と記載されています。見積もり額は概算で、新しいデバイスの購入が条件と記載されています。Mac買取ネットの価格表の6件のうち3件は、この金額を上回る買取上限金額でした（いずれも上限の金額で、状態や構成により異なります）。",
+        "d": "下取りで新しいMacが11,000円〜221,000円割引になると記載されています（2026年12月16日確認）。シリーズ別の最大額が示されているのはMacBook Pro・MacBook Air・iMac・Mac miniの4つで、Mac Studioの額は載っていません。公式ページでシリアル番号を入力して見積もります。見積もり額は概算で、新しいデバイスの購入が条件です。",
         "href": "/kaitori/apple-trade-in/"
       }
     ],
@@ -230,7 +230,7 @@ const faqs = [
   },
   {
     "q": "Apple Trade InでのMac Studioの下取り額はいくらですか？",
-    "a": "Appleの「Macの下取り額」では、Mac Studioは最大211,000円と記載されています。見積もり額は概算で、実際の下取り額は見積もり額を下回る場合があるとされています（2026年12月6日確認）。"
+    "a": "Apple Trade Inのページには、Mac Studioの下取り額は載っていません（2026年12月16日確認）。公式ページでシリアル番号を入力して見積もります。見積もり額は概算で、実際の下取り額は見積もり額を下回る場合があるとされています。"
   },
   {
     "q": "MaxチップとUltraチップはどう見分けますか？",

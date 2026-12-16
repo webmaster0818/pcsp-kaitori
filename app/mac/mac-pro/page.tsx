@@ -6,7 +6,7 @@ import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
 const TITLE = "Mac Proの買取｜年式ごとの部品番号・最終対応macOSと、価格表5件の掲載範囲【2026年12月6日確認】";
 const DESC =
-  "Mac Proの年式・機種ID・部品番号・最終対応macOS（Apple公式）と、Mac買取ネットの価格表5件を照合しました。価格表はMid 2012とLate 2013のみです。ビンテージの扱い、パソコン工房のmacOSの条件、Apple Trade Inの最大下取り額も整理しています（2026年12月6日確認）。";
+  "Mac Proの年式・機種ID・部品番号・最終対応macOS（Apple公式）と、Mac買取ネットの価格表5件を照合しました。価格表はMid 2012とLate 2013のみです。ビンテージの扱い、パソコン工房のmacOSの条件、Apple Trade Inの見積もり方も整理しています（2026年12月6日確認）。";
 const PATH = "/mac/mac-pro/";
 const CHECKED = "2026年12月6日";
 
@@ -46,8 +46,8 @@ const SRC: Record<string, { label: string; url: string }> = {
     "url": "https://www.pc-koubou.jp/kaitori/re/"
   },
   "ti": {
-    "label": "Apple「Macの下取り額」",
-    "url": "https://www.apple.com/jp/shop/browse/overlay/tradein_landing/mac_values"
+    "label": "Apple「Apple Trade In」（2026年12月16日確認）",
+    "url": "https://www.apple.com/jp/shop/trade-in"
   }
 };
 
@@ -194,7 +194,7 @@ const sections: Sec[] = [
       },
       {
         "t": "Apple Trade In",
-        "d": "Appleの「Macの下取り額」の一覧では、Mac Proは最大221,000円と記載されています。見積もり額は概算で、下取り額は新しいデバイスの購入が条件です。一部のデバイスは下取りの対象外とされ、モデル別の内訳は一覧に示されていません。",
+        "d": "Apple Trade Inのページでは、下取りで新しいMacが11,000円〜221,000円割引になると記載されています（2026年12月16日確認）。シリーズ別の最大額が示されているのはMacBook Pro・MacBook Air・iMac・Mac miniの4つで、Mac Proの額は載っていません。見積もり額は概算で、下取り額は新しいデバイスの購入が条件です。Mac Proの額は、公式ページでシリアル番号を入力して見積もります。",
         "href": "/kaitori/apple-trade-in/"
       }
     ],
@@ -236,7 +236,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "当サイトにMac Proの買取価格は掲載されていますか？",
-    "a": "買取店の価格は掲載しておりません。構成と状態で分かれ、日々更新されるためです。Apple Trade Inの最大下取り額は、Appleの公式ページの掲載値です（2026年12月6日確認）。"
+    "a": "買取店の価格は掲載しておりません。構成と状態で分かれ、日々更新されるためです。Apple Trade Inのページにも、Mac Proの下取り額は載っていません（2026年12月16日確認）。"
   },
   {
     "q": "Mac Pro (2019) や (2023) は価格表に載っていますか？",

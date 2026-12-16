@@ -6,7 +6,7 @@ import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
 const TITLE = "iPhone Xの買取｜SIMロック解除で中古の価格帯が変わる2017年モデルを売る前の確認事項【2026年12月2日確認】";
 const DESC =
-  "2017年発売のiPhone Xは、ゲオの価格一覧28件のうち同じ容量・キャリアの12組すべてで、SIMロック解除済みの行のほうが中古の価格帯が高く表示されていました。ネットオフの最低保証とSIMロック解除の増額、Apple Trade Inの最大下取り額も整理しました（2026年12月2日確認）。";
+  "2017年発売のiPhone Xは、ゲオの価格一覧28件のうち同じ容量・キャリアの12組すべてで、SIMロック解除済みの行のほうが中古の価格帯が高く表示されていました。ネットオフの最低保証とSIMロック解除の増額、Apple Trade Inの見積もり方も整理しました（2026年12月2日確認）。";
 const PATH = "/iphone/iphone-x/";
 const CHECKED = "2026年12月2日";
 
@@ -30,7 +30,7 @@ const articleLd = {
 
 const SRC_ID = "https://support.apple.com/ja-jp/108044";
 const SRC_BEFORE = "https://support.apple.com/ja-jp/109511";
-const SRC_TI = "https://www.apple.com/jp/shop/browse/overlay/tradein_landing/iphone_values";
+const SRC_TI = "https://www.apple.com/jp/shop/trade-in";
 const SRC_GEO_X = "https://buymobile.geo-online.co.jp/mitsumori/?model_name=iPhoneX";
 const SRC_GEO_UNLOCK = "https://buymobile.geo-online.co.jp/guide/unlock/";
 const SRC_NETOFF_X = "https://www.netoff.co.jp/mobilebuy/smartphone/iphone/iphonex/iphonex.html";
@@ -74,8 +74,8 @@ const companies = [
   {
     name: "Apple Trade In",
     slug: "apple-trade-in",
-    d: "「iPhoneの下取り額」の一覧では、iPhone Xは最大9,000円と記載されています（同じ一覧のiPhone XSは最大13,000円、iPhone XRは最大16,000円）。下取り額は新しいデバイスの購入が条件で、見積もり額は概算です。",
-    src: [{ label: "Apple「iPhoneの下取り額」", url: SRC_TI }],
+    d: "公式ページに機種別の最大額が示されているのはiPhone 17 Pro Max・17 Pro・iPhone Air・17の4機種で、iPhone Xの額は載っていません。お手元の端末の額は、公式ページでシリアル番号を入力して見積もります。下取り額は新しいデバイスの購入が条件で、見積もり額は概算です。",
+    src: [{ label: "Apple「Apple Trade In」（2026年12月16日確認）", url: SRC_TI }],
   },
 ];
 
@@ -101,7 +101,7 @@ const steps = [
 const faqs = [
   {
     q: "当サイトにiPhone Xの買取価格は掲載されていますか？",
-    a: "各社の買取価格は掲載しておりません。日々更新され、状態やSIMロックの有無でも変わるためです。Apple Trade Inの最大下取り額（最大9,000円）は、Appleの公式ページの掲載値（2026年12月2日確認）です。",
+    a: "各社の買取価格は掲載しておりません。日々更新され、状態やSIMロックの有無でも変わるためです。Apple Trade Inのページにも、iPhone Xの下取り額は載っていません（2026年12月16日確認）。",
   },
   {
     q: "SIMロックを解除しないと売れませんか？",

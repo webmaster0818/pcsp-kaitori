@@ -280,7 +280,7 @@ const related = [
   {
     "href": "/iphone/iphone-xs/",
     "label": "iPhone XSの買取",
-    "desc": "XS・XS Max・XRの見分け方とAppleの下取り額"
+    "desc": "XS・XS Max・XRの見分け方と3社の金額"
   },
   {
     "href": "/iphone/iphone-x/",

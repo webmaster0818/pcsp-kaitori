@@ -4,9 +4,9 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "iPhone 8の買取｜価格一覧77件の容量・SIMロック別の内訳と、Apple下取り一覧にない点【2026年12月3日確認】";
+const TITLE = "iPhone 8の買取｜価格一覧77件の容量・SIMロック別の内訳と、修理・下取りの扱い【2026年12月3日確認】";
 const DESC =
-  "iPhone 8は、ゲオの価格一覧77件で容量3種類とSIMロック解除の有無により中古の金額が分かれていました。Appleの下取り額の一覧は8 Plusのみで、iPhone 8の行はありません。ビンテージ製品の扱い、ネットオフの条件も整理しています（2026年12月3日確認）。";
+  "iPhone 8は、ゲオの価格一覧77件で容量3種類とSIMロック解除の有無により中古の金額が分かれていました。ビンテージ製品の扱い、ネットオフの条件、Apple Trade Inの確認方法も整理しています（2026年12月3日確認）。";
 const PATH = "/iphone/iphone-8/";
 const CHECKED = "2026年12月3日";
 
@@ -46,8 +46,8 @@ const SRC = {
     "url": "https://support.apple.com/ja-jp/108044"
   },
   "ti": {
-    "label": "Apple「iPhoneの下取り額」",
-    "url": "https://www.apple.com/jp/shop/browse/overlay/tradein_landing/iphone_values"
+    "label": "Apple「Apple Trade In」（2026年12月16日確認）",
+    "url": "https://www.apple.com/jp/shop/trade-in"
   },
   "vin": {
     "label": "Apple サポート「保証期限の切れたApple製品の修理サービスを受ける」",
@@ -107,8 +107,8 @@ const rows1: string[][] = [
     "右側面にnano-SIMのSIMトレイ（IMEIはSIMトレイに刻印）"
   ],
   [
-    "下取り額の一覧",
-    "iPhone 8の行なし。iPhone 8 Plusは最大7,000円、iPhone Xは最大9,000円"
+    "Apple Trade In",
+    "公式ページに機種別の最大額が示されているのはiPhone 17 Pro Max・17 Pro・iPhone Air・17の4機種で、iPhone 8の額は載っていません（2026年12月16日確認）"
   ],
   [
     "修理の区分",
@@ -164,7 +164,7 @@ const faqs = [
   },
   {
     "q": "iPhone 8はApple Trade Inで下取りに出せますか？",
-    "a": "Appleの「iPhoneの下取り額」の一覧には、iPhone 8 Plusの行はありますが、iPhone 8の行はありませんでした（2026年12月3日確認）。リサイクルを含む扱いは、Apple Trade Inのページでご確認ください。"
+    "a": "Apple Trade Inのページには、iPhone 8の下取り額は載っていません（2026年12月16日確認）。対象かどうかと金額は、公式ページでシリアル番号を入力して確認します。下取り額がつかないApple製デバイスは、無料でリサイクルに出せると案内されています。"
   },
   {
     "q": "赤いiPhone 8は金額が変わりますか？",
@@ -238,7 +238,7 @@ export default function Iphone8Page() {
           iPhone 8の買取｜容量とSIMロックで分かれる金額の行と、下取り・修理の扱い
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          iPhone 8は2017年発売の4.7インチモデルで、64GB・128GB・256GBがあります。本ページでは、Appleの識別ページ・下取り額の一覧・ビンテージ製品の一覧と、ゲオ・ネットオフの公式ページを{CHECKED}に開いて確認した内容、ゲオの価格一覧77件を当サイトで集計した結果を整理しています。iPhone 8の買取店の金額は当サイトでは掲載しておりません。
+          iPhone 8は2017年発売の4.7インチモデルで、64GB・128GB・256GBがあります。本ページでは、Appleの識別ページ・ビンテージ製品の一覧と、ゲオ・ネットオフの公式ページを{CHECKED}に開いて確認した内容、ゲオの価格一覧77件を当サイトで集計した結果を整理しています。iPhone 8の買取店の金額は当サイトでは掲載しておりません。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
@@ -266,7 +266,7 @@ export default function Iphone8Page() {
         <section className="mt-14">
           <h2 className="section-title mb-2">Appleの公式ページで確認できるiPhone 8の扱い</h2>
           <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
-            Appleの下取り額の一覧の末尾の行はiPhone 8 Plus（最大7,000円）で、iPhone 8の行はありません。修理については、ビンテージ製品とオブソリート製品の両方に記載があります。
+            iPhone 8は、修理の区分ではビンテージ製品とオブソリート製品の両方に記載があります。Apple Trade Inのページには、iPhone 8の下取り額は載っていません。
           </p>
           <div className="mt-4 overflow-x-auto border border-chalk-line">
             <table className="spec-table">

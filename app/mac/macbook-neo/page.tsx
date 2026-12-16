@@ -46,8 +46,8 @@ const SRC = {
     "url": "https://support.apple.com/ja-jp/102888"
   },
   "ti": {
-    "label": "Apple「Macの下取り額」",
-    "url": "https://www.apple.com/jp/shop/browse/overlay/tradein_landing/mac_values"
+    "label": "Apple「Apple Trade In」（2026年12月16日確認）",
+    "url": "https://www.apple.com/jp/shop/trade-in"
   },
   "geo": {
     "label": "ゲオ「MacBook Neo」の買取価格の検索結果",
@@ -131,8 +131,8 @@ const rows3: string[][] = [
     "専用の価格表あり（8件）"
   ],
   [
-    "Apple Trade In（Macの下取り額の一覧）",
-    "MacBook Neoの行なし。MacBook Pro・MacBook Air・iMac・iMac Pro・Mac mini・Mac Studio・Mac Proの7種類を掲載"
+    "Apple Trade In",
+    "MacBook Neoの額の掲載なし。シリーズ別の最大額はMacBook Pro・MacBook Air・iMac・Mac miniの4つを掲載（2026年12月16日確認）"
   ],
   [
     "ゲオ スマホ・タブレット買取",
@@ -175,7 +175,7 @@ const faqs = [
   },
   {
     "q": "Apple Trade Inで下取りに出せますか？",
-    "a": "2026年12月4日時点の「Macの下取り額」の一覧には、MacBook Neoの行がありませんでした。対象かどうかは、Appleの見積もりでご確認ください。"
+    "a": "2026年12月16日時点のApple Trade Inのページには、MacBook Neoの下取り額は載っていませんでした。対象かどうかは、Appleの見積もりでご確認ください。"
   }
 ];
 
@@ -301,7 +301,7 @@ export default function MacbookNeoPage() {
         <section className="mt-14">
           <h2 className="section-title mb-2">ほかの会社の掲載状況</h2>
           <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
-            2026年12月4日に各社の公式ページを開いて確認した結果です。掲載がないことは、買取や下取りの対象外を意味するとは限りません。
+            2026年12月4日（Apple Trade Inは2026年12月16日）に各社の公式ページを開いて確認した結果です。掲載がないことは、買取や下取りの対象外を意味するとは限りません。
           </p>
           <div className="mt-4 overflow-x-auto border border-chalk-line">
             <table className="spec-table">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ServiceNotice from "@/components/ServiceNotice";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import HolidayNotice from "@/components/HolidayNotice";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import {
   categoriesOf,
@@ -136,6 +137,7 @@ export default async function KaitoriPage({
           {h1}
         </h1>
         <ServiceNotice company={c} variant="full" />
+        <HolidayNotice company={c} />
         {c.lead && (
           <section className="mt-6 max-w-3xl border-2 border-vermilion bg-chalk-warm p-5 md:p-6">
             <h2 className="font-display text-base text-steel-900 md:text-lg">{c.lead.heading}</h2>

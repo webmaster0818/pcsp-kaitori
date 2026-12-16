@@ -42,8 +42,8 @@ const SRC = {
     "url": "https://www.mac-kaitori.net/rank"
   },
   "ti": {
-    "label": "Apple「Macの下取り額」",
-    "url": "https://www.apple.com/jp/shop/browse/overlay/tradein_landing/mac_values"
+    "label": "Apple「Apple Trade In」（2026年12月16日確認）",
+    "url": "https://www.apple.com/jp/shop/trade-in"
   },
   "vin": {
     "label": "Apple サポート「保証期限の切れたApple製品の修理サービスを受ける」",
@@ -151,17 +151,13 @@ const rows3: string[][] = [
   [
     "iMac",
     "最大65,000円"
-  ],
-  [
-    "Mac Studio",
-    "最大211,000円"
   ]
 ];
 
 const faqs = [
   {
     "q": "当サイトにMac miniの買取価格は掲載されていますか？",
-    "a": "買取店の価格は掲載しておりません。構成と状態で分かれ、日々更新されるためです。Apple Trade Inの最大下取り額は、Appleの公式ページの掲載値です（2026年12月3日確認）。"
+    "a": "買取店の価格は掲載しておりません。構成と状態で分かれ、日々更新されるためです。Apple Trade Inの最大下取り額は、Appleの公式ページの掲載値です（2026年12月16日確認）。"
   },
   {
     "q": "M6やM5 ProのMac miniは買取に出せますか？",
@@ -298,7 +294,7 @@ export default function MacMiniPage() {
         <section className="mt-14">
           <h2 className="section-title mb-2">Apple Trade Inの最大下取り額は、Mac miniで83,000円と記載されています</h2>
           <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
-            Appleの「Macの下取り額」の一覧では、Mac miniは最大83,000円、iMacは最大65,000円、Mac Studioは最大211,000円と記載されています。見積もり額は概算で、下取り額は新しいデバイスの購入が条件です。モデル別の内訳は一覧に示されていません。
+            Apple Trade Inのページでは、Mac miniは最大83,000円、iMacは最大65,000円と記載されています。見積もり額は概算で、下取り額は新しいデバイスの購入が条件です。年式・構成ごとの内訳は示されていません。
           </p>
           <div className="mt-4 overflow-x-auto border border-chalk-line">
             <table className="spec-table">

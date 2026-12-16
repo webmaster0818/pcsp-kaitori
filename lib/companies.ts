@@ -41,6 +41,14 @@ export interface Company {
   houjin?: string | null; // 法人対応
   features: string[];
   confirmed_date: string;
+  /** 公式が告知している年末年始の休業・振込の締切（業者ページの冒頭だけに表示。公式の原文にもとづき確認日付き） */
+  holiday?: {
+    checked: string;
+    heading: string;
+    rows: string[][];
+    note?: string;
+    sources: { label: string; url: string }[];
+  } | null;
   note?: string | null;
   /** 検索語に合わせた個別 title/description/h1（未指定なら共通テンプレート） */
   seo?: { title: string; description: string; h1?: string; modified?: string } | null;
