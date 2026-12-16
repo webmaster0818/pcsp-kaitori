@@ -217,6 +217,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/aquos-zero2/", label: "AQUOS zero2の買取", desc: "SH-01M・SHV47・906SHの価格の行と修理受付の終了" },
   {
     "href": "/android/aquos/",
     "label": "AQUOSの買取",

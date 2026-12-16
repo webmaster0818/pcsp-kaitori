@@ -226,6 +226,8 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-10-pro/", label: "Pixel 10 Proの買取", desc: "21件が容量で2段に分かれる価格の行とXLとの違い" },
+  { href: "/android/pixel-9-pro-fold/", label: "Pixel 9 Pro Foldの買取", desc: "容量で2段の価格の行とドコモの修理受付の期限" },
   { href: "/android/pixel-7-pro/", label: "Pixel 7 Proの買取", desc: "14件の価格の行と2027年10月までのアップデート" },
   { href: "/android/pixel-10/", label: "Pixel 10の買取", desc: "楽天モバイル版・SIMフリー版とキャリア版の差" },
   {

@@ -90,6 +90,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-9-pro-fold/", label: "Pixel 9 Pro Foldの買取", desc: "容量で2段の価格の行とドコモの修理受付の期限" },
   { href: "/android/pixel-9/", label: "Pixel 9の買取", desc: "9・9a・9 Pro・XL・Foldの見分け方と価格一覧の内訳" },
   { href: "/android/pixel-7a/", label: "Google Pixel 7aの買取", desc: "キャリア版とSIMフリー版で分かれる価格の行" },
   { href: "/android/galaxy/", label: "Galaxyの買取価格の調べ方", desc: "Z Fold・Z Flipを含むシリーズ別の件数" },

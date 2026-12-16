@@ -229,6 +229,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/oppo-a73/", label: "OPPO A73の買取", desc: "CPH2099の6件が同額の価格の行と送料の条件" },
   {
     "href": "/android/oppo/",
     "label": "OPPOの買取",

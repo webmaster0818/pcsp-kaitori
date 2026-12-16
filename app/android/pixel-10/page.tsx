@@ -302,6 +302,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-10-pro/", label: "Pixel 10 Proの買取", desc: "21件が容量で2段に分かれる価格の行とXLとの違い" },
   {
     "href": "/android/pixel/",
     "label": "Google Pixelの買取",
