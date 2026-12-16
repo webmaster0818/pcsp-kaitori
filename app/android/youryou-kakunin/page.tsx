@@ -4,11 +4,12 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "Androidの容量を確認する方法｜Galaxy・AQUOS・Xperiaの設定画面とROM・RAMの違い【2026年12月3日確認】";
+const TITLE = "スマホの容量の確認方法とROM・RAMの違い｜Galaxy・AQUOS・XperiaなどAndroidの設定画面【2026年12月確認】";
 const DESC =
-  "Androidスマホの容量は「設定」→「ストレージ」で確認します。Galaxyの「デバイスケア」、ドコモ・auの案内、ROMとRAMの違い、売却前に取り出すmicroSDカードの扱いを、Google・サムスン・シャープなどの公式ページをもとに整理しました（2026年12月3日確認）。";
+  "スマホの容量（ROM）は写真やアプリを保存する場所、RAMはアプリを動かす作業場所です。Androidは「設定」→「ストレージ」、Galaxyは「バッテリーとデバイスケア」で確認します。Google・サムスン・シャープなどの公式ページをもとに整理しました（2026年12月16日確認）。";
 const PATH = "/android/youryou-kakunin/";
 const CHECKED = "2026年12月3日";
+const RECHECKED = "2026年12月16日";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -22,7 +23,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-03",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-16",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -36,6 +37,10 @@ const SRC = {
   "sam": {
     "label": "Samsung Japan「携帯の容量を確認するには？」",
     "url": "https://www.samsung.com/jp/explore/special/smartphone-tips-04-storage/"
+  },
+  "ram": {
+    "label": "Samsung Japan「スマホのメモリ（RAM）とは何？ROMとの違い」",
+    "url": "https://www.samsung.com/jp/explore/special/smartphone-tips-69-ram/"
   },
   "au": {
     "label": "au オンラインマニュアル「ストレージの使用量を確認する」（Galaxy S24 SCG25）",
@@ -88,11 +93,11 @@ const rows0: string[][] = [
 const rows1: string[][] = [
   [
     "ROM（ストレージ）",
-    "写真・動画・アプリを保存する容量。シャープの例では128GB・256GB・512GB"
+    "写真・動画・アプリを保存する容量。電源を切ってもデータは残ります。シャープの例では128GB・256GB・512GB"
   ],
   [
     "RAM（メモリ）",
-    "アプリを動かすためのメモリ。シャープの例では4GB・6GB・8GB・12GB"
+    "アプリを動かすためのメモリ。中のデータは一時的なもので、電源を切ると消えます。あとから増設はできません。シャープの例では4GB・6GB・8GB・12GB"
   ],
   [
     "microSDカード",
@@ -133,6 +138,18 @@ const cards3: { t: string; d: string; href?: string }[] = [
 ];
 
 const faqs = [
+  {
+    "q": "スマホのROMとは何ですか？",
+    "a": "写真・動画・アプリなどを保存する場所で、「ストレージ」や「本体の保存容量」とも呼ばれます。「128GB」「256GB」のように、スマホの容量として示される数字がROMです。"
+  },
+  {
+    "q": "スマホのRAMとは何ですか？どこで確認できますか？",
+    "a": "アプリを動かすときに使う、一時的な作業場所です。「設定」の中にあるメモリの項目を開くと使用量がわかるとサムスンが案内しています（2026年12月16日確認）。項目の場所は機種によって異なります。"
+  },
+  {
+    "q": "Galaxy（サムスン）の容量はどこで確認できますか？",
+    "a": "「設定」を開いて「バッテリーとデバイスケア」をタップすると、ストレージの使用状況が表示されます。端末によっては「設定」→「ストレージ」の場合もあるとサムスンが案内しています（2026年12月16日確認）。"
+  },
   {
     "q": "Androidの空き容量はどこで確認できますか？",
     "a": "「設定」→「ストレージ」が基本です。Galaxyは「設定」の「バッテリーとデバイスケア」または「デバイスケア」の中にあります（Google・サムスン・auの公式ページ、2026年12月3日確認）。"
@@ -204,10 +221,10 @@ export default function AndroidYouryouPage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">ANDROID STORAGE</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          Androidの容量を確認する方法｜メーカーごとの設定画面と、ROM・RAM・microSDの違い
+          スマホの容量の確認方法とROM・RAMの違い｜Androidのメーカー別の設定画面
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          Androidスマホは、メーカーやOSのバージョンによって容量を確認する画面の名称が異なります。また、仕様に並ぶROMとRAMは役割が違い、買取の申し込みで選ぶ「容量」はROM（本体の保存容量）に当たります。本ページでは、Google・サムスン・シャープ・ドコモ・auの公式ページを{CHECKED}に開いて確認した内容を整理しています。
+          Androidスマホは、メーカーやOSのバージョンによって容量を確認する画面の名称が異なります。また、仕様に並ぶROMとRAMは役割が違い、買取の申し込みで選ぶ「容量」はROM（本体の保存容量）に当たります。本ページでは、Google・サムスン・シャープ・ドコモ・auの公式ページで確認した内容を整理しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
@@ -233,9 +250,9 @@ export default function AndroidYouryouPage() {
         </section>
 
         <section className="mt-14">
-          <h2 className="section-title mb-2">ROMとRAMの違い</h2>
+          <h2 className="section-title mb-2">スマホのROMとは・RAMとは：保存する場所と、作業する場所の違い</h2>
           <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
-            シャープの案内では、仕様にあるROMは「ストレージ」「内部ストレージ」「本体の保存容量」とも呼ばれ、RAMとは役割が違うと説明されています。Googleも、ストレージはデータが保存される場所、メモリはアプリやシステムが実行される場所と区別しています。
+            シャープの案内では、仕様にあるROMは「ストレージ」「内部ストレージ」「本体の保存容量」とも呼ばれ、RAMとは役割が違うと説明されています。Googleも、ストレージはデータが保存される場所、メモリはアプリやシステムが実行される場所と区別しています。サムスンは、RAMを作業する机の広さ、ROMを道具をしまう引き出しに例えています。
           </p>
           <div className="mt-4 overflow-x-auto border border-chalk-line">
             <table className="spec-table">
@@ -250,7 +267,7 @@ export default function AndroidYouryouPage() {
             </table>
           </div>
           <p className="mt-3 text-xs leading-loose text-steel-500">
-            出典：<a href={SRC.shp.url} className="underline" rel="nofollow noopener" target="_blank">{SRC.shp.label}</a>／<a href={SRC.g.url} className="underline" rel="nofollow noopener" target="_blank">{SRC.g.label}</a>（{CHECKED}確認）
+            出典：<a href={SRC.shp.url} className="underline" rel="nofollow noopener" target="_blank">{SRC.shp.label}</a>（{CHECKED}確認）／<a href={SRC.g.url} className="underline" rel="nofollow noopener" target="_blank">{SRC.g.label}</a>／<a href={SRC.ram.url} className="underline" rel="nofollow noopener" target="_blank">{SRC.ram.label}</a>（{RECHECKED}確認）
           </p>
         </section>
 
