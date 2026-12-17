@@ -190,6 +190,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/galaxy-z-fold7/",
+    "label": "Galaxy Z Fold7の買取",
+    "desc": "ドコモ版SC-56Fの容量3種類とFold6との違い"
+  },
+  {
     "href": "/android/galaxy-s24/",
     "label": "Galaxy S24の買取",
     "desc": "SC-51E・SCG25・SM-S921Qで分かれる価格の行"

@@ -214,6 +214,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/galaxy-a25/",
+    "label": "Galaxy A25 5Gの買取",
+    "desc": "ドコモ版SC-53Fの仕様とAndroid 17への更新"
+  },
+  {
     "href": "/android/galaxy-a54/",
     "label": "Galaxy A54 5Gの買取",
     "desc": "ドコモ版SC-53D・au版SCG21の価格の行とAndroid 17対応"
