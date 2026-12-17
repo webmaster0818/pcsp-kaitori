@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import SoftbankStopNote from "@/components/SoftbankStopNote";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
@@ -280,7 +281,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "ドコモ版のPixel 9 Pro Foldは安くなりますか？",
-    "a": "パソコン工房の価格表では、容量が同じなら、au・SoftBank・国内版SIMフリーと同じ金額でした（2026年12月17日確認）。"
+    "a": "パソコン工房の価格表では、容量が同じなら、au・SoftBank・国内版SIMフリーと同じ金額でした（2026年12月17日確認）。このうちSoftBank版は、買取の受付が一時停止中です。"
   },
   {
     "q": "送料はかかりますか？",
@@ -426,6 +427,8 @@ export default function Page() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           {"Pixel 9 Pro Foldの買取価格は、パソコン工房の価格表では256GBと512GBの2段です。販売元と色による差はなく、512GBは256GBの約1.09倍でした。ドコモは修理受付を2028年12月末で終了する予定と案内しています。本ページは、パソコン工房・Google・NTTドコモの公式ページを2026年12月17日に開いて確認したもので、買取店の金額は掲載しておりません。"}
         </p>
+
+        <SoftbankStopNote />
 
         {sections.map((s, i) =>
           i === 0 ? (

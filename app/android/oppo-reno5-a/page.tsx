@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import SoftbankStopNote from "@/components/SoftbankStopNote";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
@@ -252,7 +253,7 @@ const faqs = [
   },
   {
     "q": "eSIM対応版のほうが高く売れますか？",
-    "a": "価格表では、eSIM対応のA103OPとA101OPは同じ金額でした（2026年12月16日確認）。"
+    "a": "価格表では、eSIM対応のA103OPとA101OPは同じ金額でした（2026年12月16日確認）。どちらもワイモバイル版で、パソコン工房では買取の受付が一時停止中です。"
   },
   {
     "q": "外箱がないと減額されますか？",
@@ -395,6 +396,8 @@ export default function Page() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           {"OPPO Reno5 Aは、型番によって買取価格の行が2つに分かれます。パソコン工房の価格表では、ワイモバイル版のA101OP・A103OPが低い行、楽天モバイル版と国内版のCPH2199が高い行でした。eSIMに対応しているかどうかでは差がありません。本ページは、パソコン工房とワイモバイルの公式ページを2026年12月16日に開いて確認したもので、買取店の金額は掲載しておりません。"}
         </p>
+
+        <SoftbankStopNote />
 
         {sections.map((s, i) =>
           i === 0 ? (

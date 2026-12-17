@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import SoftbankStopNote from "@/components/SoftbankStopNote";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
@@ -434,6 +435,8 @@ export default function Page() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           {"OPPO Reno3 Aは、どこで購入した端末かによって買取価格が変わります。パソコン工房の価格表では、UQモバイル版・楽天モバイル版・国内版SIMフリーの上限価格が、ワイモバイル版の1.5倍でした。楽天モバイルでは修理受付の終了に関する一覧に掲載されており、故障する前の売却が条件になります。本ページは、パソコン工房と楽天モバイルの公式ページを2026年12月17日に開いて確認したもので、買取店の金額は掲載しておりません。"}
         </p>
+
+        <SoftbankStopNote />
 
         {sections.map((s, i) =>
           i === 0 ? (

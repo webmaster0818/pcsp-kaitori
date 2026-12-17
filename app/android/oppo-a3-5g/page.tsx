@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import SoftbankStopNote from "@/components/SoftbankStopNote";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
@@ -250,7 +251,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "ワイモバイル版のA402OPは安くなりますか？",
-    "a": "パソコン工房の価格表では、CPH2639の4件と同じ金額でした（2026年12月17日確認）。ほかの買取店では差がある場合もあるため、型番を伝えて確認します。"
+    "a": "パソコン工房の価格表では、CPH2639の4件と同じ金額でした（2026年12月17日確認）。ただし、ワイモバイル版は買取の受付が一時停止中のため、再開まで申し込めません。ほかの買取店では差がある場合もあるため、型番を伝えて確認します。"
   },
   {
     "q": "OPPO A3 5GとA5 5Gは、どこで見分けますか？",
@@ -396,6 +397,8 @@ export default function Page() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           {"OPPO A3 5Gは、ワイモバイル版のA402OPを売っても、楽天版・国内版のCPH2639を売っても、パソコン工房の価格表では同じ金額です。上限価格は送料が無料になる基準をわずかに下回るため、宅配で売る場合は送料の扱いを先に確認します。本ページは、パソコン工房と楽天モバイルの公式ページを2026年12月17日に開いて確認したもので、買取店の金額は掲載しておりません。"}
         </p>
+
+        <SoftbankStopNote />
 
         {sections.map((s, i) =>
           i === 0 ? (

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import SoftbankStopNote from "@/components/SoftbankStopNote";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
@@ -241,7 +242,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "Pixel 7 Proはキャリア版のほうが安くなりますか？",
-    "a": "パソコン工房の価格表では、au版・ソフトバンク版・国内版SIMフリーが同じ金額でした（2026年12月16日確認）。容量が同じであれば、販売元による差はありません。"
+    "a": "パソコン工房の価格表では、au版・ソフトバンク版・国内版SIMフリーが同じ金額でした（2026年12月16日確認）。容量が同じであれば、販売元による差はありません。ただし、ソフトバンク版は買取の受付が一時停止中のため、再開まで申し込めません。"
   },
   {
     "q": "512GBのPixel 7 Proは売れますか？",
@@ -387,6 +388,8 @@ export default function Page() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           {"Pixel 7 Proの買取価格は、パソコン工房の価格表では容量だけで分かれ、au版・ソフトバンク版・SIMフリー版の間に差はありません。256GBは128GBより1段高い行です。Googleのアップデートの提供期間は、販売開始の2022年10月から5年間で、2027年10月が目安になります。本ページは、パソコン工房とGoogleの公式ページを2026年12月16日に開いて確認したもので、買取店の金額は掲載しておりません。"}
         </p>
+
+        <SoftbankStopNote />
 
         {sections.map((s, i) =>
           i === 0 ? (

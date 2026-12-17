@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import SoftbankStopNote from "@/components/SoftbankStopNote";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
@@ -262,7 +263,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "AQUOS zero2はまだ買い取ってもらえますか？",
-    "a": "パソコン工房の価格表に、SH-01M・SHV47・906SHの行があります（2026年12月17日確認）。正常に動作することなどの条件があります。"
+    "a": "パソコン工房の価格表に、SH-01M・SHV47・906SHの行があります（2026年12月17日確認）。ただし、ソフトバンク版の906SHは買取の受付が一時停止中のため、再開まで申し込めません。正常に動作することなどの条件があります。"
   },
   {
     "q": "SIMロックを解除したほうがよいですか？",
@@ -408,6 +409,8 @@ export default function Page() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           {"AQUOS zero2は、ドコモ版が2020年1月30日に発売された約141gのスマートフォンで、現在も買取の価格表に掲載があります。パソコン工房では、ドコモ・au・ソフトバンク版の5件が同じ金額でした。ドコモ版は修理とアップデートが終了しているため、動作するうちに査定を受けることが大切です。本ページは、パソコン工房とNTTドコモの公式ページを2026年12月17日に開いて確認したもので、買取店の金額は掲載しておりません。"}
         </p>
+
+        <SoftbankStopNote />
 
         {sections.map((s, i) =>
           i === 0 ? (

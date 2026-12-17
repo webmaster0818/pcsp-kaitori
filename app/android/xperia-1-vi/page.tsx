@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import SoftbankStopNote from "@/components/SoftbankStopNote";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
@@ -386,6 +387,8 @@ export default function Page() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           {"Xperia 1 VIを売るときは、容量だけでなくメモリの確認が必要です。パソコン工房の価格表では、12GB／256GB、12GB／512GB、16GB／512GBの順に高くなります。ドコモ・au・ソフトバンク版は12GB／256GBのみで、SIMフリー版の同じ構成と同額でした。本ページは、パソコン工房とNTTドコモの公式ページを2026年12月16日に開いて確認したもので、買取店の金額は掲載しておりません。"}
         </p>
+
+        <SoftbankStopNote />
 
         {sections.map((s, i) =>
           i === 0 ? (

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import SoftbankStopNote from "@/components/SoftbankStopNote";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
@@ -328,7 +329,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "ソフトバンク版のA401SHは安くなりますか？",
-    "a": "パソコン工房の価格表では、SH-51E・SH-M28と同じ金額でした（2026年12月17日確認）。"
+    "a": "パソコン工房の価格表では、SH-51E・SH-M28と同じ金額でした（2026年12月17日確認）。ただし、ソフトバンク版は買取の受付が一時停止中のため、再開まで申し込めません。"
   },
   {
     "q": "AQUOS R9をAndroid 16に更新してから売るべきですか？",
@@ -474,6 +475,8 @@ export default function Page() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           {"AQUOS R9は、ドコモ版・ソフトバンク版・SIMフリー版のどれを売っても、パソコン工房の価格表では同じ金額です。注意が必要なのは名称の近いAQUOS R9 proで、上限価格は約1.9倍でした。ドコモ版は2030年8月末まで修理を受け付ける予定です。本ページは、パソコン工房とNTTドコモの公式ページを2026年12月17日に開いて確認したもので、買取店の金額は掲載しておりません。"}
         </p>
+
+        <SoftbankStopNote />
 
         {sections.map((s, i) =>
           i === 0 ? (
