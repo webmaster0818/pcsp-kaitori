@@ -4,9 +4,9 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "スマホの寿命は何年か｜平均使用年数4.6年（内閣府 消費動向調査）とバッテリー・OSサポート期間の公式記載";
+const TITLE = "スマホ・タブレットの寿命と耐用年数は何年？平均使用年数4.6年と減価償却の年数【2026年12月】";
 const DESC =
-  "スマホ（携帯電話）の買い替えまでの平均使用年数は4.6年です（内閣府「消費動向調査」令和8年3月実施）。2005年の2.4年からの推移、買い替え理由、iPhoneのバッテリーの設計上の目安、Pixelのアップデート提供期間を公式の記載で整理しています（2026年12月1日確認）。";
+  "スマホ（携帯電話）の買い替えまでの平均使用年数は4.6年です（内閣府「消費動向調査」令和8年3月実施）。2005年の2.4年からの推移、iPhoneのバッテリーの設計上の目安に加え、会社で使うスマホ・タブレットの減価償却で使う法定耐用年数を、国税庁の耐用年数表で整理しています。";
 const PATH = "/guide/sumaho-jumyou/";
 const CHECKED = "2026年12月1日";
 
@@ -22,7 +22,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-01",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-17",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -79,6 +79,17 @@ const limits = [
   },
 ];
 
+const SRC_NTA = "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2100.htm";
+const SRC_NTA_PDF = "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/pdf/2100_01.pdf";
+
+/** 国税庁「主な減価償却資産の耐用年数表」の器具・備品（事務機器、通信機器）から、端末に関わる区分を抜き出したもの */
+const taxLife = [
+  { kubun: "電子計算機：パーソナルコンピュータ（サーバー用を除く）", years: "4年", example: "ノートパソコン、パソコンとして使うタブレット" },
+  { kubun: "電子計算機：その他のもの", years: "5年", example: "サーバー用のパソコンなど" },
+  { kubun: "電話設備その他の通信機器：デジタル構内交換設備、デジタルボタン電話設備", years: "6年", example: "会社の固定電話の主装置など" },
+  { kubun: "電話設備その他の通信機器：その他のもの", years: "10年", example: "通話を主な用途とする携帯電話など" },
+];
+
 const sellChecks = [
   {
     t: "動くうちに手放すかを先に決める",
@@ -107,6 +118,14 @@ const sellChecks = [
 ];
 
 const faqs = [
+  {
+    q: "タブレットの耐用年数は何年ですか？",
+    a: "国税庁の耐用年数表に「タブレット」という区分はありません。パソコンと同じ用途で使う端末は「パーソナルコンピュータ（サーバー用を除く）」の4年に当たると考えられます。どの区分になるかは使い方で変わるため、申告の前に税務署または税理士に確認してください。個人が家庭で使う端末には、この年数は関係しません。",
+  },
+  {
+    q: "会社で使うスマホの耐用年数は何年ですか？",
+    a: "国税庁の耐用年数表に「スマートフォン」という区分はありません。業務アプリやメールなどパソコンと同じ用途が中心なら4年、通話が中心なら「電話設備その他の通信機器」のその他のもので10年が候補です。取得価額が10万円未満のものは、使い始めた年に全額を必要経費にします（国税庁タックスアンサー No.2100）。",
+  },
   {
     q: "スマホは平均で何年使われていますか？",
     a: "内閣府「消費動向調査」（令和8年3月実施）では、2025年4月〜2026年3月に携帯電話（スマートフォンを含む）を買い替えた二人以上の世帯について、買い替え前の端末の平均使用年数は4.6年でした。この値は買い替えをした世帯だけを分母として算出したもので、まだ使い続けている端末は含まれていません。",
@@ -143,7 +162,7 @@ export default function SumahoJumyouGuidePage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">LIFESPAN</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          スマホの寿命は何年か｜平均使用年数4.6年と、バッテリー・OSサポート期間の公式記載
+          スマホ・タブレットの寿命と耐用年数は何年か｜平均使用年数4.6年と減価償却の年数
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           スマホの「寿命」には、実際に何年で買い替えられているかという統計上の目安と、バッテリーの劣化、ソフトウェアの更新期間、修理の受付期間という端末側の区切りがあります。本ページでは、内閣府の消費動向調査から当サイトが携帯電話の値を抜き出して推移を整理し、端末側の区切りはAppleとGoogleの公式の記載だけで説明しています（確認日：{CHECKED}）。
@@ -155,6 +174,7 @@ export default function SumahoJumyouGuidePage() {
             {[
               "内閣府「消費動向調査」（令和8年3月実施）で、2025年4月〜2026年3月に携帯電話を買い替えた二人以上の世帯の平均使用年数は4.6年でした。調査対象の11品目のなかで最も短い値です。",
               "2005年3月調査の2.4年と比べると約2倍に伸びています。買い替え理由は「故障」32.4%、「上位品目への移行」25.6%で、新しい機種への乗り換えを理由とする割合は2005年の49.7%から下がっています。",
+              "会社で使うタブレットの法定耐用年数は、パソコンと同じ用途なら「パーソナルコンピュータ」の4年が目安です。国税庁の表に「タブレット」という区分はありません。",
               "端末側の区切りとしては、iPhoneのバッテリーは500回（iPhone 14以前）または1,000回（iPhone 15以降）のフル充電で容量80%が設計上の目安、Pixelのアップデート提供期間は5年（Pixel 6・7）または7年（Pixel 8以降）と公表されています。",
             ].map((c) => (
               <li key={c} className="flex gap-2 text-sm leading-loose text-steel-800">
@@ -194,6 +214,36 @@ export default function SumahoJumyouGuidePage() {
           </div>
           <p className="mt-3 text-xs leading-loose text-steel-500">
             出典：<a href={SRC_CAO} className="underline" rel="nofollow noopener" target="_blank">内閣府 経済社会総合研究所「消費動向調査 令和8年3月実施調査結果」</a>（第5表・主要耐久消費財の買替え状況の推移）。{CHECKED}確認。「平均使用年数」は買い替えをした世帯のみを分母として算出された値で、2026年3月調査の買い替え理由は、ほかに「住居の変更」0.2%、「その他」41.8%です。
+          </p>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-2">仕事で使うタブレット・スマホの法定耐用年数</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            「耐用年数」は、業務用の資産の購入費を何年に分けて経費にするかを決める税務上の年数で、端末が壊れるまでの年数とは別のものです。国税庁の表に「タブレット」「スマートフォン」という区分はないため、使い方に合う区分を選びます。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr>
+                  <th>国税庁の表の区分（器具・備品）</th>
+                  <th>耐用年数</th>
+                  <th>当てはまる端末の例（当サイトの整理）</th>
+                </tr>
+              </thead>
+              <tbody>
+                {taxLife.map((r) => (
+                  <tr key={r.kubun}>
+                    <td>{r.kubun}</td>
+                    <td>{r.years}</td>
+                    <td>{r.example}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs leading-loose text-steel-500">
+            出典：国税庁<a href={SRC_NTA} className="underline" rel="nofollow noopener" target="_blank">「No.2100 減価償却のあらまし」</a>（令和8年4月1日現在法令等）、<a href={SRC_NTA_PDF} className="underline" rel="nofollow noopener" target="_blank">「主な減価償却資産の耐用年数表」</a>（2026年12月17日確認）。端末の例は国税庁の表には書かれていません。区分の判断は税務署または税理士に確認してください。
           </p>
         </section>
 

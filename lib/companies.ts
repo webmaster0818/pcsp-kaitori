@@ -105,6 +105,8 @@ export interface Company {
     checked: string;
     rows: { item: string; cost: string; detail: string; source: string }[];
   } | null;
+  /** 品目ごとの買取可否（公式の記載・確認日つき。冒頭の答えの直下に出す） */
+  item_table?: { title: string; head: string[]; rows: string[][]; note: string } | null;
   /** 業者別の追加FAQ（スマホ・PCを売る人向けの論点） */
   extra_faq?: { q: string; a: string }[] | null;
 }

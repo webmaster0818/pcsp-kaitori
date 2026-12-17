@@ -2,11 +2,29 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
-import { SITE_NAME, SITE_URL, OPERATOR, PUBLISHED_DATE } from "@/lib/site";
+import { getCompany } from "@/lib/companies";
+import { SITE_NAME, SITE_URL, OPERATOR, PUBLISHED_DATE, jaDate } from "@/lib/site";
 
-const TITLE = "法人のPC・スマホの一括処分・買取｜データ消去証明と台数対応の確認事項";
+const PPC_ROWS: string[][] = [
+  ["復元不可能な手段で行わなければならない", "専用のデータ削除ソフトウェアを使うか、記録部分を物理的に壊す"],
+  ["削除または廃棄した記録を保存することが重要", "端末の番号・消去した日・方法・担当者を台帳に残す"],
+  ["作業を委託する場合は、証明書などで確認することが重要", "買取店や処分業者にデータ消去証明書を出してもらう"],
+  ["責任ある立場の者が確認する（手法の例示）", "担当者だけで終えず、管理者が記録と台数を照合する"],
+];
+
+/** 法人買取の条件（data/companies.json の houjin の要約）。確認日は companies.json から取る */
+const HOUJIN_ROWS: string[][] = [
+  ["furuichi", "証明書を無料で発行", "査定料・振込手数料は無料", "共通の宅配フォームでは、適格請求書発行事業者は宅配買取の対象外"],
+  ["janpara", "希望すれば証明書を無料で発行（PDFをメールで送付）", "店頭持込・配送・集荷から選ぶ。集荷の費用は売る側が負担", "見積もりの返信は依頼から24時間以内（土日祝・年末年始を除く）。集荷は希望日の4日前までに連絡"],
+  ["keitai-ichiba", "携帯電話専用のデータ消去ソフトで消去。証明書は記載を確認できず", "佐川急便が集荷", "担当者の名刺と本人確認書類のコピーを同梱"],
+  ["bookoff-mobile", "データ消去の案内あり。証明書は記載を確認できず", "法人専用窓口で相談。店頭では受け付けない", "料金・台数の条件は記載なし"],
+  ["daikoku-mobile", "記載を確認できず", "宅配買取。法人口座への支払いが可能", "所定の書類が必要。事前に問い合わせる"],
+  ["dospara-kaitori", "記載を確認できず", "大口買取として対応", "商業・法人登記簿謄本または印鑑証明書、担当者の社員証または免許証のコピー、買取依頼書"],
+];
+
+const TITLE = "法人携帯・パソコンの処分と買取｜初期化・データ消去証明書の無料発行・必要書類を比較【2026年12月】";
 const DESC =
-  "法人が業務用のPC・スマホ・タブレットをまとめて処分・買取に出す際の、個人の売却と異なる点をご説明します。資産管理と会計担当への確認、データ消去方式と消去証明書、MDMや組織アカウントの解除、リース・レンタル品の扱い、法人買取の流れ、古物営業法上の本人確認、チェックリストを掲載しています。";
+  "法人携帯・業務用パソコンの処分で必要なデータ消去の決まりを、個人情報保護委員会のガイドラインにもとづいて説明します。法人に対応する買取店6社の、データ消去証明書の発行、集荷費用、必要書類の比較と、MDMの解除やリース品の扱いも整理しました。";
 const PATH = "/situation/houjin/";
 
 export const metadata: Metadata = {
@@ -21,7 +39,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PUBLISHED_DATE,
-  dateModified: PUBLISHED_DATE,
+  dateModified: "2026-12-17",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -177,6 +195,14 @@ export default function HoujinSituationPage() {
 
   const faqs = [
     {
+      q: "法人携帯は初期化するだけで処分してもよいですか？",
+      a: "顧客の連絡先など個人データが入っている端末は、初期化したという担当者の記憶だけでは足りません。個人情報保護委員会のガイドラインは、復元不可能な手段で消すこと、削除や廃棄の記録を保存すること、委託する場合は証明書などで確認することを挙げています。専用ソフトでの消去か物理的な破壊を選び、証明書か作業記録を残してください（2026年12月17日確認）。",
+    },
+    {
+      q: "データ消去証明書を無料で発行する買取店はありますか？",
+      a: "掲載サービスでは、古本市場の法人買取とじゃんぱらの法人向け大量買取が、証明書を無料で発行すると公式サイトに記載しています（それぞれ2026年12月5日・10月22日確認）。対象の機種や台数は見積もりのときに確認してください。",
+    },
+    {
       q: "法人のPCやスマホは個人と同じ買取サービスに出せますか？",
       a: "業者によって異なります。個人向けの宅配買取をそのまま法人にも開放している業者もあれば、法人専用の窓口や出張回収を設けている業者、法人取引は受け付けない業者もあります。台数・消去証明書の要否・出張の有無で条件が変わるため、公式サイトの法人対応の記載を確認したうえで問い合わせてください。当サイトの比較表では、各社の公式サイトで確認できた「法人対応」を掲載しています。",
     },
@@ -219,10 +245,10 @@ export default function HoujinSituationPage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">FOR BUSINESS</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          法人のPC・スマホの一括処分・買取｜データ消去証明と台数対応の確認事項
+          法人携帯・パソコンの処分と買取｜データ消去の決まりと、法人に対応する買取店の比較
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          機器の入れ替えで不要になった業務用のノートPC、社用スマホ、タブレットをまとめて手放す際は、個人の売却とは異なる確認事項があります。具体的には、資産台帳と会計処理、情報漏えい対策としてのデータ消去と証明書、MDMや組織アカウントの解除、リース品の扱い、古物営業法上の本人確認です。本ページでは、法人の端末処分・買取で一般に必要となる確認事項と流れをご説明します。個別の会計・法務の判断は、担当部署や専門家へのご確認を前提としてください。
+          個人データが入った法人携帯やパソコンを処分するときは、復元できない方法でデータを消し、消した記録を残します。個人情報保護委員会のガイドラインに定められた決まりです。ほかに、個人の売却と異なる確認事項として、資産台帳と会計処理、情報漏えい対策としてのデータ消去と証明書、MDMや組織アカウントの解除、リース品の扱い、古物営業法上の本人確認です。本ページでは、法人の端末処分・買取で一般に必要となる確認事項と流れをご説明します。個別の会計・法務の判断は、担当部署や専門家へのご確認を前提としてください。
         </p>
 
         {/* 冒頭の要点 */}
@@ -236,6 +262,73 @@ export default function HoujinSituationPage() {
               </li>
             ))}
           </ul>
+        </section>
+
+        {/* 処分の決まり */}
+        <section className="mt-14">
+          <h2 className="section-title mb-2">法人携帯・パソコンを処分するときのデータ消去の決まり</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン（通則編）」の「個人データの削除及び機器、電子媒体等の廃棄」に書かれている内容を、法人携帯の処分に当てはめて整理しました。顧客の連絡先やメールが入った端末は、この対象になります。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr>
+                  <th scope="col">ガイドラインの記載</th>
+                  <th scope="col">端末の処分ですること</th>
+                </tr>
+              </thead>
+              <tbody>
+                {PPC_ROWS.map((r) => (
+                  <tr key={r[0]}>
+                    <td>{r[0]}</td>
+                    <td>{r[1]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs leading-loose text-steel-500">
+            出典：<a href="https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/" className="underline" rel="nofollow noopener" target="_blank">個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン（通則編）」</a>（令和8年6月一部改正・2026年12月17日確認）。右の列は当サイトの整理です。
+          </p>
+        </section>
+
+        {/* 法人対応の買取店 */}
+        <section className="mt-14">
+          <h2 className="section-title mb-2">法人の買取に対応する店の条件</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            掲載サービスのうち、法人の買取窓口や条件を公式サイトに載せている主な6社です。料金や最低台数を公開していない店もあるため、台数・機種・データ消去証明書の要否を伝えて見積もりを取ります。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr>
+                  {["買取店", "データ消去・証明書", "受け渡し・費用", "必要なもの・注意", "確認日"].map((h) => (
+                    <th key={h} scope="col">{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {HOUJIN_ROWS.map(([slug, ...cells]) => {
+                  const c = getCompany(slug);
+                  return (
+                    <tr key={slug}>
+                      <th scope="row" className="w-32 md:w-40">
+                        <Link href={`/kaitori/${slug}/`} className="underline underline-offset-4 hover:text-vermilion">{c.name}</Link>
+                      </th>
+                      {cells.map((v, i) => (
+                        <td key={i}>{v}</td>
+                      ))}
+                      <td>{jaDate(c.confirmed_date)}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs leading-loose text-steel-500">
+            出典：各社公式サイト（確認日は表に記載）。「記載を確認できず」は、無料や不要という意味ではありません。リコマースは法人名義では利用できません。
+          </p>
         </section>
 
         {/* 個別テーマの解説ページ */}

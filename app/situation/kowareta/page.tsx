@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
-import { SITE_NAME, SITE_URL, OPERATOR, PUBLISHED_DATE } from "@/lib/site";
+import { getCompany } from "@/lib/companies";
+import { SITE_NAME, SITE_URL, OPERATOR, PUBLISHED_DATE, jaDate } from "@/lib/site";
 
-const TITLE = "壊れた・起動しないスマホやPCを売れるかについて｜画面割れ・水没・バッテリー劣化の場合の売り方";
+const TITLE = "画面割れスマホ・壊れたパソコンは売れる？買取店9社の可否を故障の種類別に比較【2026年12月】";
 const DESC =
-  "画面割れ・バッテリー劣化・水没・起動しない・ボタン不良・背面割れなど、壊れたスマホやPCが買取でどのように扱われるかを、一般知識としてご説明します。売る前に行うデータ消去と「探す」の解除、起動しない端末の遠隔削除、買取不可の場合の処分先、故障品を受け付ける業者を選ぶ際の確認事項も掲載しています。";
+  "画面割れのスマホや起動しないパソコンを買い取る店と、断る店を、公式サイトの記載で比較しました。携帯市場とゲオは電源が入らないスマホも対象で、エコリングは電源が入ることが条件です。データ消去と「探す」の解除、売れない場合の処分方法も説明します。";
 const PATH = "/situation/kowareta/";
 
 export const metadata: Metadata = {
@@ -21,11 +22,60 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PUBLISHED_DATE,
-  dateModified: PUBLISHED_DATE,
+  dateModified: "2026-12-17",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
 };
+
+/** 故障の種類ごとの可否（data/companies.json の broken の要約）。確認日は companies.json から取る */
+const PHONE_ROWS: [string, ...string[]][] = [
+  ["keitai-ichiba", "買取可", "買取可（壊れたものもすべて対象）", "買取可"],
+  ["geo-kaitori", "買取可（iPhone）", "ジャンク品として買取可", "記載を確認できず"],
+  ["daikoku-mobile", "iPhoneは基本的に買取可。故障したAndroidは不可", "通電しないものは不可", "基本的に不可"],
+  ["eco-ring", "買取可", "不可（電源が入ることが条件）", "基本的に不可"],
+  ["furuichi", "店頭は減額、または値段がつかない場合あり。宅配は大きな破損が不可", "宅配は不可", "宅配は不可"],
+  ["hardoff", "大きなキズ・破損は不可", "不可", "宅配は水没シールににじみがあるものが不可"],
+  ["dospara-kaitori", "不可", "不可", "記載を確認できず"],
+];
+const PC_ROWS: [string, ...string[]][] = [
+  ["pasokai", "買取可（電源が入らない、フリーズするなども対象）", "画面が表示しないものも買取可"],
+  ["pcwrap", "買取可（故障したパソコンも対象）", "記載を確認できず"],
+  ["hardoff", "宅配は動作不良品が不可", "店頭は液晶画面の割れが不可"],
+  ["dospara-kaitori", "不可（電源が入らない・映像が出ないなど）", "ノートパソコンの画面の破損は不可"],
+];
+
+function BrokenTable({ head, rows }: { head: string[]; rows: [string, ...string[]][] }) {
+  return (
+    <div className="overflow-x-auto border border-chalk-line">
+      <table className="spec-table">
+        <thead>
+          <tr>
+            {head.map((h) => (
+              <th key={h} scope="col">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(([slug, ...cells]) => {
+            const c = getCompany(slug);
+            return (
+              <tr key={slug}>
+                <th scope="row" className="w-32 md:w-44">
+                  <Link href={`/kaitori/${slug}/`} className="underline underline-offset-4 hover:text-vermilion">{c.name}</Link>
+                </th>
+                {cells.map((v, i) => (
+                  <td key={i}>{v}</td>
+                ))}
+                <td>{jaDate(c.confirmed_date)}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  );
+}
 
 export default function KowaretaSituationPage() {
   const conclusions = [
@@ -164,7 +214,7 @@ export default function KowaretaSituationPage() {
   const faqs = [
     {
       q: "画面が割れているスマホでも買い取ってもらえますか？",
-      a: "表示とタッチ操作が正常であれば、外装の傷として扱われ買取対象になるのが一般的です。表示不良やタッチ不良を伴う場合は修理前提の扱いになり、受け付け可否や条件が業者ごとに分かれます。故障品の受け付けを明記している業者に、症状を正確に申告して査定を依頼してください。",
+      a: "買い取る店があります。携帯市場は壊れたものもすべて、エコリングは画面割れのスマホを買い取ると公式サイトに記載し、ゲオは画面に傷や欠けのあるiPhoneを買取対象としています。ドスパラは画面割れのスマホを買取対象外としています。表示不良やタッチ不良を伴う場合は修理前提の扱いになり、受け付け可否や条件が業者ごとに分かれます。故障品の受け付けを明記している業者に、症状を正確に申告して査定を依頼してください。",
     },
     {
       q: "電源が入らないPCやスマホは売れますか？",
@@ -201,10 +251,10 @@ export default function KowaretaSituationPage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">BROKEN DEVICES</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          壊れた・起動しないスマホやPCを売れるかについて｜画面割れ・水没・バッテリー劣化の場合の売り方
+          画面割れスマホ・壊れたパソコンは売れる？故障の種類別に見る買取店の可否
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          画面割れ、バッテリーの劣化、水没、電源が入らないなど、端末の故障にはさまざまな状態があり、買取での扱いもそれぞれ異なります。本ページでは、故障の種類ごとの査定での一般的な扱い、売る前に行うべきデータ消去と「探す」の解除、起動しない端末のデータリスクの考え方、買取不可の場合の処分先、故障品を受け付ける業者を選ぶ際の確認事項を、一般知識としてご説明します。
+          画面割れのスマホも、電源が入らないスマホやパソコンも、買い取る店があります。ただし、断る店も多く、画面割れ・起動しない・水濡れのどれに当たるかで売れる店が変わります。本ページでは、故障の種類ごとの査定での一般的な扱い、売る前に行うべきデータ消去と「探す」の解除、起動しない端末のデータリスクの考え方、買取不可の場合の処分先、故障品を受け付ける業者を選ぶ際の確認事項を、一般知識としてご説明します。
         </p>
 
         {/* 冒頭の要点 */}
@@ -218,6 +268,20 @@ export default function KowaretaSituationPage() {
               </li>
             ))}
           </ul>
+        </section>
+
+        {/* 買取店の可否 */}
+        <section className="mt-14">
+          <h2 className="section-title mb-2">画面割れ・起動しないスマホを買い取る店、断る店</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            掲載サービスのうち、故障の種類ごとの扱いを公式サイトに記載している7社を比較しました。アクティベーションロックの解除と初期化は、売る前に済ませてください。
+          </p>
+          <BrokenTable head={["買取店", "画面割れ", "電源が入らない", "水濡れ・水没", "確認日"]} rows={PHONE_ROWS} />
+          <h2 className="section-title mb-5 mt-12">壊れたパソコンを買い取る店、断る店</h2>
+          <BrokenTable head={["買取店", "起動しない", "画面の割れ・破損", "確認日"]} rows={PC_ROWS} />
+          <p className="mt-3 text-xs leading-loose text-steel-500">
+            出典：各社公式サイト（確認日は表に記載）。「記載を確認できず」は、公式サイトで可否を確認できなかった項目です。売れる場合でも、故障の程度によって金額がつかないことがあります。
+          </p>
         </section>
 
         {/* 故障の種類 */}

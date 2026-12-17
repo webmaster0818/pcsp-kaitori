@@ -166,6 +166,30 @@ export default async function KaitoriPage({
             </p>
           </section>
         )}
+        {c.item_table && (
+          <section className="mt-8 max-w-4xl">
+            <h2 className="section-title mb-4">{c.item_table.title}</h2>
+            <div className="overflow-x-auto border border-chalk-line">
+              <table className="spec-table">
+                <thead>
+                  <tr>
+                    {c.item_table.head.map((h) => (
+                      <th key={h} scope="col">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {c.item_table.rows.map((r) => (
+                    <tr key={r[0]}>
+                      {r.map((v, i) => (i === 0 ? <th key={i} scope="row" className="w-32 md:w-44">{v}</th> : <td key={i}>{v}</td>))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs leading-relaxed text-steel-500">{c.item_table.note}</p>
+          </section>
+        )}
         {c.reviews && (
           <section className="mt-10 max-w-4xl">
             <h2 className="section-title mb-4">{c.reviews.title}</h2>
