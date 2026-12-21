@@ -206,6 +206,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/aquos-sense2/",
+    "label": "AQUOS sense2の買取",
+    "desc": "ドコモ版SH-01Lの仕様と4色・Android 10対応"
+  },
+  {
     "href": "/android/aquos-sense5g/",
     "label": "AQUOS sense5Gの買取",
     "desc": "ドコモ版SH-53Aの修理受付の終了とAndroid 13への更新"
