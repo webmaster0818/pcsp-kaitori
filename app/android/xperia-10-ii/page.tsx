@@ -202,6 +202,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/xperia-10-iii/",
+    "label": "Xperia 10 IIIの買取",
+    "desc": "ドコモ版SO-52Bの5G対応の仕様と修理受付の終了"
+  },
+  {
     "href": "/android/xperia/",
     "label": "Xperiaの買取",
     "desc": "シリーズ別の件数と型番で行を選ぶ方法"

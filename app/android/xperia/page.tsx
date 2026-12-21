@@ -259,6 +259,10 @@ const related = [
   { href: "/android/xperia-1/", label: "Xperia 1（初代）の買取", desc: "ドコモ版SO-03Lの仕様と修理受付の終了" },
   { href: "/android/xperia-10-ii/", label: "Xperia 10 IIの買取", desc: "ドコモ版SO-41Aの仕様と修理受付の終了" },
   { href: "/android/xperia-xz2/", label: "Xperia XZ2の買取", desc: "ドコモ版SO-03Kの4色の仕様と同梱品" },
+  { href: "/android/xperia-10-iii/", label: "Xperia 10 IIIの買取", desc: "ドコモ版SO-52Bの5G対応の仕様と修理受付の終了" },
+  { href: "/android/xperia-xz2-premium/", label: "Xperia XZ2 Premiumの買取", desc: "ドコモ版SO-04Kの4Kディスプレイと2色" },
+  { href: "/android/xperia-xz2-compact/", label: "Xperia XZ2 Compactの買取", desc: "ドコモ版SO-05Kの約5.0インチの仕様と4色" },
+  { href: "/android/xperia-xz1-compact/", label: "Xperia XZ1 Compactの買取", desc: "ドコモ版SO-02Kの約4.6インチの仕様" },
   { href: "/android/xperia-10-v/", label: "Xperia 10 Vの買取", desc: "4つの型番20件が同額の価格の行と前後の世代との差" },
   { href: "/android/xperia-10-vi/", label: "Xperia 10 VIの買取", desc: "同じXQ-ES44でも分かれる価格の行" },
   {

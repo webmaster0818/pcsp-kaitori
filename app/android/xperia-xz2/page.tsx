@@ -206,6 +206,11 @@ const faqs = [
 
 const related = [
   {
+    "href": "/android/xperia-xz2-premium/",
+    "label": "Xperia XZ2 Premiumの買取",
+    "desc": "ドコモ版SO-04Kの4Kディスプレイと2色"
+  },
+  {
     "href": "/android/xperia/",
     "label": "Xperiaの買取",
     "desc": "シリーズ別の件数と型番で行を選ぶ方法"
