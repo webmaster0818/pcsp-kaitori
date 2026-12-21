@@ -286,6 +286,8 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/aquos-sense5g/", label: "AQUOS sense5Gの買取", desc: "ドコモ版SH-53Aの修理受付の終了とAndroid 13への更新" },
+  { href: "/android/aquos-sense3/", label: "AQUOS sense3の買取", desc: "ドコモ版SH-02Mの仕様とAndroid 11への対応" },
   {
     "href": "/android/aquos/",
     "label": "AQUOSの買取",
