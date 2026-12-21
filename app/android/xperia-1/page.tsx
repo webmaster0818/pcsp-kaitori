@@ -216,6 +216,11 @@ const related = [
     "desc": "シリーズ別の件数と型番で行を選ぶ方法"
   },
   {
+    "href": "/android/xperia-xz2/",
+    "label": "Xperia XZ2の買取",
+    "desc": "ドコモ版SO-03Kの4色の仕様と同梱品"
+  },
+  {
     "href": "/android/xperia-1-v/",
     "label": "Xperia 1 Vの買取",
     "desc": "キャリア版256GBとSIMフリー版512GBの価格の行"

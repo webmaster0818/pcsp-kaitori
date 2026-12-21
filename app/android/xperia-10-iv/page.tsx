@@ -186,6 +186,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/xperia-10-ii/", label: "Xperia 10 IIの買取", desc: "ドコモ版SO-41Aの仕様と修理受付の終了" },
   { href: "/android/xperia-10-v/", label: "Xperia 10 Vの買取", desc: "4つの型番20件が同額の価格の行と前後の世代との差" },
   { href: "/android/xperia-10-vi/", label: "Xperia 10 VIの買取", desc: "同じXQ-ES44でも分かれる価格の行" },
   { "href": "/android/xperia/", "label": "Xperiaの買取", "desc": "シリーズ別の価格一覧397件とドコモ版の修理受付" },

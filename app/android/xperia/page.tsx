@@ -257,6 +257,8 @@ const faqs = [
 const related = [
   { href: "/android/xperia-1-vi/", label: "Xperia 1 VIの買取", desc: "メモリと容量で3段に分かれるXQ-EC44の価格の行" },
   { href: "/android/xperia-1/", label: "Xperia 1（初代）の買取", desc: "ドコモ版SO-03Lの仕様と修理受付の終了" },
+  { href: "/android/xperia-10-ii/", label: "Xperia 10 IIの買取", desc: "ドコモ版SO-41Aの仕様と修理受付の終了" },
+  { href: "/android/xperia-xz2/", label: "Xperia XZ2の買取", desc: "ドコモ版SO-03Kの4色の仕様と同梱品" },
   { href: "/android/xperia-10-v/", label: "Xperia 10 Vの買取", desc: "4つの型番20件が同額の価格の行と前後の世代との差" },
   { href: "/android/xperia-10-vi/", label: "Xperia 10 VIの買取", desc: "同じXQ-ES44でも分かれる価格の行" },
   {
