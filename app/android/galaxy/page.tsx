@@ -109,6 +109,9 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-z-flip5/", label: "Galaxy Z Flip5の買取", desc: "ドコモ版SC-54Dの修理受付の期限とFlip4との違い" },
+  { href: "/android/galaxy-note20-ultra/", label: "Galaxy Note20 Ultraの買取", desc: "ドコモ版SC-53Aの仕様と修理受付の終了" },
+  { href: "/android/galaxy-a21/", label: "Galaxy A21の買取", desc: "ドコモ版SC-42Aの仕様とA20との違い" },
   { href: "/android/galaxy-s26/", label: "Galaxy S26の買取", desc: "ドコモ版SC-51Gの色・容量とS25との違い" },
   { href: "/android/galaxy-z-flip6/", label: "Galaxy Z Flip6の買取", desc: "ドコモ版SC-54Eの修理受付の期限とFlip5との違い" },
   { href: "/android/galaxy-s25-ultra/", label: "Galaxy S25 Ultraの買取", desc: "ドコモ版SC-52Fの容量3種類とS24 Ultraとの違い" },

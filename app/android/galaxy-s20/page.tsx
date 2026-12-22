@@ -304,6 +304,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-note20-ultra/", label: "Galaxy Note20 Ultraの買取", desc: "ドコモ版SC-53Aの仕様と修理受付の終了" },
   {
     "href": "/android/galaxy/",
     "label": "Galaxyの買取価格の調べ方",

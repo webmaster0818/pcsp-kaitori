@@ -207,6 +207,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/aquos-r2/", label: "AQUOS R2の買取", desc: "ドコモ版SH-03Kの3色とR3との見分け方" },
   {
     "href": "/android/aquos/",
     "label": "AQUOSの買取",

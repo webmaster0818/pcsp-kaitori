@@ -218,6 +218,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-a21/", label: "Galaxy A21の買取", desc: "ドコモ版SC-42Aの仕様とA20との違い" },
   {
     "href": "/android/galaxy/",
     "label": "Galaxyの買取価格の調べ方",
