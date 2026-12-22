@@ -265,6 +265,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-s26/", label: "Galaxy S26の買取", desc: "ドコモ版SC-51Gの色・容量とS25との違い" },
   { href: "/android/galaxy-s25-ultra/", label: "Galaxy S25 Ultraの買取", desc: "ドコモ版SC-52Fの容量3種類とS24 Ultraとの違い" },
   {
     "href": "/android/galaxy/",

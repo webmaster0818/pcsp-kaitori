@@ -298,6 +298,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-10-pro-fold/", label: "Pixel 10 Pro Foldの買取", desc: "256GB・512GBの確認と9 Pro Foldとの違い" },
   {
     "href": "/android/pixel-fold/",
     "label": "Google Pixel Foldの買取",

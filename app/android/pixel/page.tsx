@@ -226,6 +226,8 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-10a/", label: "Pixel 10aの買取", desc: "色ごとの容量とPixel 9aとの違い" },
+  { href: "/android/pixel-10-pro-fold/", label: "Pixel 10 Pro Foldの買取", desc: "256GB・512GBの確認と9 Pro Foldとの違い" },
   { href: "/android/pixel-9a/", label: "Pixel 9aの買取", desc: "128GB・256GBの確認とPixel 10aとの見分け方" },
   { href: "/android/pixel-10-pro-xl/", label: "Pixel 10 Pro XLの買取", desc: "18件の価格の行と外寸が同じ9 Pro XLとの見分け方" },
   { href: "/android/pixel-9-pro-xl/", label: "Pixel 9 Pro XLの買取", desc: "25件が容量で3段に分かれる価格の行と9 Proとの差" },

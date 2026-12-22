@@ -250,6 +250,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-10a/", label: "Pixel 10aの買取", desc: "色ごとの容量とPixel 9aとの違い" },
   {
     "href": "/android/pixel-9/",
     "label": "Pixel 9の買取",

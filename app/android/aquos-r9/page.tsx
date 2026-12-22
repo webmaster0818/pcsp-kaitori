@@ -346,6 +346,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/aquos-r10/", label: "AQUOS R10の買取", desc: "ドコモ版SH-51Fと外寸が同じR9との見分け方" },
   {
     "href": "/android/aquos/",
     "label": "AQUOSの買取",

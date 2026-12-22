@@ -189,6 +189,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-z-flip6/", label: "Galaxy Z Flip6の買取", desc: "ドコモ版SC-54Eの修理受付の期限とFlip5との違い" },
   {
     "href": "/android/galaxy-z-fold7/",
     "label": "Galaxy Z Fold7の買取",
