@@ -198,6 +198,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-s24-ultra/", label: "Galaxy S24 Ultraの買取", desc: "ドコモ版SC-52EのOS更新と修理受付の終了予定" },
   { href: "/android/galaxy-s25/", label: "Galaxy S25の買取", desc: "4つの型番で3段階に分かれる価格の行" },
   { "href": "/android/galaxy-z-fold6/", "label": "Galaxy Z Fold6の買取", "desc": "容量・型番の価格の行と「画面割れ」の行" },
   {

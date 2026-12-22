@@ -265,6 +265,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-s25-ultra/", label: "Galaxy S25 Ultraの買取", desc: "ドコモ版SC-52Fの容量3種類とS24 Ultraとの違い" },
   {
     "href": "/android/galaxy/",
     "label": "Galaxyの買取価格の調べ方",

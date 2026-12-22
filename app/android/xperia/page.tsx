@@ -255,6 +255,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/xperia-1-vii/", label: "Xperia 1 VIIの買取", desc: "ドコモ版SO-51Fの無償交換の対象確認と仕様" },
   { href: "/android/xperia-1-vi/", label: "Xperia 1 VIの買取", desc: "メモリと容量で3段に分かれるXQ-EC44の価格の行" },
   { href: "/android/xperia-1/", label: "Xperia 1（初代）の買取", desc: "ドコモ版SO-03Lの仕様と修理受付の終了" },
   { href: "/android/xperia-10-ii/", label: "Xperia 10 IIの買取", desc: "ドコモ版SO-41Aの仕様と修理受付の終了" },

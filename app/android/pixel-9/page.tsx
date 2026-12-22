@@ -181,6 +181,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-9a/", label: "Pixel 9aの買取", desc: "128GB・256GBの確認とPixel 10aとの見分け方" },
   { href: "/android/pixel-9-pro-xl/", label: "Pixel 9 Pro XLの買取", desc: "25件が容量で3段に分かれる価格の行と9 Proとの差" },
   { href: "/android/pixel-9-pro-fold/", label: "Pixel 9 Pro Foldの買取", desc: "容量で2段の価格の行とドコモの修理受付の期限" },
   { href: "/android/pixel-10/", label: "Pixel 10の買取", desc: "楽天モバイル版・SIMフリー版とキャリア版の差" },

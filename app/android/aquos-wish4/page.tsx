@@ -292,6 +292,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/aquos-wish5/", label: "AQUOS wish5の買取", desc: "ドコモ版SH-52Fの仕様とwish4との違い" },
   {
     "href": "/android/aquos/",
     "label": "AQUOSの買取価格の調べ方",

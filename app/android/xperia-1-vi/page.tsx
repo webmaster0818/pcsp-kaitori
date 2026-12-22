@@ -258,6 +258,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/xperia-1-vii/", label: "Xperia 1 VIIの買取", desc: "ドコモ版SO-51Fの無償交換の対象確認と仕様" },
   {
     "href": "/android/xperia/",
     "label": "Xperiaの買取",
