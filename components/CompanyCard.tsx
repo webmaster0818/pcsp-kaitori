@@ -63,7 +63,7 @@ export default function CompanyCard({ company }: { company: Company }) {
           target="_blank"
           className="btn-primary flex-1 text-sm"
         >
-          公式サイトへ
+          公式サイトへ{cta.sponsored && "（PR）"}
         </a><AffPixel src={cta.pixel} />
         <Link
           href={`/kaitori/${company.slug}/`}

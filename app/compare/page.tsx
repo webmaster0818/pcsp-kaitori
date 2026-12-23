@@ -76,7 +76,7 @@ export default function ComparePage() {
                         target="_blank"
                         className="mt-2 block text-[11px] text-steel-500 hover:text-vermilion"
                       >
-                        公式サイト ↗
+                        公式サイト{cta.sponsored && "（PR）"} ↗
                       </a><AffPixel src={cta.pixel} />
                       <ServiceNotice company={c} />
                     </td>
@@ -140,7 +140,7 @@ export default function ComparePage() {
                         target="_blank"
                         className="mt-2 block text-[11px] text-steel-500 hover:text-vermilion"
                       >
-                        公式サイト ↗
+                        公式サイト{cta.sponsored && "（PR）"} ↗
                       </a><AffPixel src={cta.pixel} />
                       <ServiceNotice company={c} />
                     </td>
