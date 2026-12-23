@@ -32,10 +32,13 @@ export interface HubProps {
   answer?: {
     heading: string;
     text: string;
-    columns: [string, string, string];
-    rows: { cells: [string, string]; links: { href: string; label: string }[] }[];
+    /** 見出しの数は cells の数＋1（最後の列はリンク） */
+    columns: string[];
+    rows: { cells: string[]; links: { href: string; label: string }[] }[];
     note: ReactNode;
   };
+  /** 掲載社の確認日の範囲（任意。未指定はサイト共通の表示） */
+  checkedLabel?: string;
   /** 世代別・機種別ページへの導線（任意） */
   models?: {
     title: string;
@@ -56,6 +59,7 @@ export default function CategoryHub({
   guides = [],
   models,
   answer,
+  checkedLabel = CHECKED_RANGE_LABEL,
 }: HubProps) {
   const hubCompanies = cat.companySlugs.map((s) => getCompany(s));
   const otherCats = categories.filter((c) => c.slug !== cat.slug);
@@ -94,7 +98,9 @@ export default function CategoryHub({
                   {answer.rows.map((r) => (
                     <tr key={r.cells[0]}>
                       <th scope="row" className="w-40 md:w-48">{r.cells[0]}</th>
-                      <td>{r.cells[1]}</td>
+                      {r.cells.slice(1).map((c, i) => (
+                        <td key={i}>{c}</td>
+                      ))}
                       <td>
                         {r.links.map((l, i) => (
                           <span key={l.href}>
@@ -159,7 +165,7 @@ export default function CategoryHub({
         <section className="mt-14">
           <h2 className="section-title mb-2">本カテゴリの掲載買取サービス</h2>
           <p className="mb-6 text-sm leading-loose text-steel-600">
-            各社の条件は公式サイトを一次確認したものです（確認日: {CHECKED_RANGE_LABEL}。各社の確認日は業者ページに記載）。「公式では確認できず」と表示している項目は、公式サイト上で該当する記載を確認できなかったものです。買取価格は日々変動するため、ご利用前に、各社公式サイトにて最新情報をご確認ください。
+            各社の条件は公式サイトを一次確認したものです（確認日: {checkedLabel}。各社の確認日は業者ページに記載）。「公式では確認できず」と表示している項目は、公式サイト上で該当する記載を確認できなかったものです。買取価格は日々変動するため、ご利用前に、各社公式サイトにて最新情報をご確認ください。
           </p>
           {hubCompanies.length > 0 ? (
             <div className="grid gap-5 lg:grid-cols-2">

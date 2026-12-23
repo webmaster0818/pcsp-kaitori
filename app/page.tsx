@@ -132,66 +132,12 @@ export default function HomePage() {
         <p className="kicker mb-3">CHROMEBOOK</p>
         <h2 className="section-title mb-4">Chromebook（クロームブック）を買い取る業者</h2>
         <p className="max-w-3xl text-sm leading-loose text-steel-600">
-          Chromebook は、ラクウル（ソフマップ）・イオシス・ハードオフ宅配買取の3社が、公式サイトで買取対象として案内しています。一方、ドスパラは買取対象外です。PC を買い取る業者でも Chromebook は受け付けないことがあるため、公式サイトに記載があった業者を表にまとめました（2026年12月12日確認）。
+          Chromebook は、ラクウル（ソフマップ）・イオシス・ハードオフ宅配買取の3社が、公式サイトで買取対象として案内しています。ドスパラは買取対象外です（2026年12月12日確認）。
         </p>
-        <div className="mt-6 max-w-3xl overflow-x-auto">
-          <table className="w-full border-collapse text-sm">
-            <thead>
-              <tr className="border-b border-steel-300 text-left">
-                <th className="py-2 pr-4 font-display">業者</th>
-                <th className="py-2 pr-4 font-display">Chromebook</th>
-                <th className="py-2 font-display">公式の記載（出典）</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr className="border-b border-chalk-line align-top">
-                <td className="py-3 pr-4"><Link href="/kaitori/rakuuru-sofmap/" className="text-vermilion underline">ラクウル（ソフマップ）</Link></td>
-                <td className="py-3 pr-4">買取対象</td>
-                <td className="py-3 text-steel-600">
-                  買取カテゴリに Chromebook と Chromebox を掲載。買取検索では ASUS・Acer・Lenovo などの Chromebook 28件が表示され、金額は公開されていない（
-                  <a href="https://raku-uru.sofmap.com/contents/index.aspx?cid=W_GUIDE_POINTS" rel="nofollow noopener" target="_blank" className="underline">ラクウル 買取に出す前に</a>）
-                </td>
-              </tr>
-              <tr className="border-b border-chalk-line align-top">
-                <td className="py-3 pr-4"><Link href="/kaitori/iosys-kaitori/" className="text-vermilion underline">イオシス買取</Link></td>
-                <td className="py-3 pr-4">買取対象</td>
-                <td className="py-3 text-steel-600">
-                  ノートPCの買取一覧に「Chromebookも高価買取中です！」と記載（
-                  <a href="https://k-tai-iosys.com/pricelist/notepc/" rel="nofollow noopener" target="_blank" className="underline">イオシス ノートPC買取一覧</a>）
-                </td>
-              </tr>
-              <tr className="border-b border-chalk-line align-top">
-                <td className="py-3 pr-4"><Link href="/kaitori/hardoff/" className="text-vermilion underline">ハードオフ宅配買取</Link></td>
-                <td className="py-3 pr-4">買取対象</td>
-                <td className="py-3 text-steel-600">
-                  宅配買取ページの「タブレット・スマホ」欄の「以下のカテゴリーも買取できます」に Chromebook を掲載（
-                  <a href="https://takuhai-kaitori.hardoff.co.jp/" rel="nofollow noopener" target="_blank" className="underline">ハードオフ宅配買取 公式</a>）
-                </td>
-              </tr>
-              <tr className="border-b border-chalk-line align-top">
-                <td className="py-3 pr-4"><Link href="/kaitori/dospara-kaitori/" className="text-vermilion underline">ドスパラ中古買取</Link></td>
-                <td className="py-3 pr-4">買取対象外</td>
-                <td className="py-3 text-steel-600">
-                  「スマートフォン・タブレット・スマートウォッチ 買取対象外商品」に Chromebook（クロームブック）を掲載（
-                  <a href="https://www.dospara.co.jp/support/spr_kaitori-guarantee.html" rel="nofollow noopener" target="_blank" className="underline">ドスパラ 買取保証・対象外商品</a>）
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p className="mt-4 max-w-3xl text-xs leading-relaxed text-steel-500">
-          上記以外の掲載サービスは、Chromebook の可否を公式サイトの記載で確認できていません。申し込む前に各社の買取対象をご確認ください。
-        </p>
-        <h3 className="mt-10 font-display text-lg text-steel-900">Chromebook を売る前の初期化（Powerwash）</h3>
-        <ol className="mt-4 max-w-3xl list-decimal space-y-2 pl-5 text-sm leading-loose text-steel-700">
-          <li>ダウンロードフォルダ内を含む本体のファイルは消去されるため、Google ドライブか外付けドライブに保存します。</li>
-          <li>Chromebook からログアウトし、Ctrl＋Alt＋Shift＋R キーを長押しして「再起動」を選びます。</li>
-          <li>表示されたボックスで「Powerwash」「続行」の順に選びます。</li>
-          <li>初期化のあと最初にログインしたアカウントが所有者になるため、ご自身の Google アカウントではログインせずに引き渡します。</li>
-        </ol>
-        <p className="mt-3 max-w-3xl text-xs leading-relaxed text-steel-500">
-          職場や学校で使っている Chromebook は利用者側で初期化できず、管理者への連絡が必要です。出典：
-          <a href="https://support.google.com/chromebook/answer/183084?hl=ja" rel="nofollow noopener" target="_blank" className="underline">Chromebook ヘルプ「Chromebook を初期状態にリセットする」</a>（2026年12月12日確認）
+        <p className="mt-4 text-sm">
+          <Link href="/pc/chromebook/" className="text-vermilion underline underline-offset-4 hover:text-vermilion-deep">
+            Chromebook の買取｜各社の条件・売る前の初期化・自動更新の期限の調べ方
+          </Link>
         </p>
 
         <h3 className="mt-10 font-display text-lg text-steel-900">パソコン（PC）の買取・下取りを調べる</h3>

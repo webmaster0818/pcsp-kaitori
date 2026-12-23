@@ -1,22 +1,57 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import CategoryHub from "@/components/CategoryHub";
-import { getCategory } from "@/lib/companies";
+import { getCategory, getCompany } from "@/lib/companies";
+import { jaDate } from "@/lib/site";
+
+/** 本ページの掲載社の確認日の範囲（companies.json の confirmed_date） */
+const dates = getCategory("pc").companySlugs.map((s) => getCompany(s).confirmed_date).sort();
+const CHECKED_RANGE = `${jaDate(dates[0])}〜${jaDate(dates[dates.length - 1]).replace(dates[0].slice(0, 4) === dates[dates.length - 1].slice(0, 4) ? /^\d+年/ : /^$/, "")}`;
 
 export const metadata: Metadata = {
-  title: "Windows PC・ノートPCの買取｜データ消去の責任と売却前の判断ポイント",
+  title: "パソコンを売るには？店頭・宅配・出張・下取りの比較｜Windows PC・ノートPCの買取条件",
   description:
-    "Windows PC・ノートPC・デスクトップ・自作PCの売却前に確認したい判断ポイント（データ消去・BitLocker・Microsoftアカウント・構成の把握）と、対応する買取サービスの送料・返送料・入金・データ消去の扱いを、公式サイトでの一次確認にもとづき整理しています（確認日：2026年9月5日）。",
+    `パソコンの売り方を、店頭買取・宅配買取・出張買取・下取りの4つに分けて、送料・支払いの時期・向いている場合を比較しました。ノートPC・デスクトップ・自作PCを売る前のデータ消去と、掲載社の公式サイトの条件も整理しています（確認日：${CHECKED_RANGE}）。`,
   alternates: { canonical: "/pc/" },
 };
 
 export default function PcPage() {
   const cat = getCategory("pc");
+  const dospara = getCompany("dospara-kaitori").notice;
   return (
     <CategoryHub
       cat={cat}
       kicker="WINDOWS PC"
-      h1="Windows PC・ノートPCの買取｜データ消去の責任と売却前の判断ポイント"
-      intro="PCは、スマホ以上に個人情報や業務上のデータが集中している端末です。売却前のデータ消去は初期化だけで完了とせず、消去の方式まで確認する必要があります。また、Windows PCはメーカー・構成の幅が広く、買取条件の確認事項も多くなります。本ページでは、Windows PC・ノートPC・デスクトップ・自作PCの売却前に確認したい一般的な判断ポイントと、掲載サービスの公式サイトで確認した条件をご説明します。"
+      checkedLabel={CHECKED_RANGE}
+      answer={{
+        heading: "パソコンの売り方は4つ。急ぐなら店頭、近くに店がなければ宅配が向いています",
+        text: "送料や出張費用を誰が負担するか、いつ支払われるかは、売り方と業者で異なります。PCには個人情報や業務上のデータが残っているため、どの方法でも、渡す前にデータを保存し、消去の方式まで確認したうえで初期化を済ませます。",
+        columns: ["売り方", "向いている場合", "送料・費用", "支払い", "掲載社"],
+        rows: [
+          {
+            cells: ["店頭買取", "その日に現金を受け取りたい。持ち運べる大きさである", "送料はかからない", "ハードオフは予約不要で即日現金化、ツクモは現金で精算（混雑などで当日に支払えない場合がある）"],
+            links: [{ href: "/kaitori/hardoff/", label: "ハードオフ" }, { href: "/kaitori/tsukumo-kaitori/", label: "ツクモ" }, { href: "/guide/pc-mochikomi/", label: "持ち込み買取の比較" }],
+          },
+          {
+            cells: ["宅配買取", "近くに店がない。自宅から送りたい", "高く売れるドットコムは送料も返送料も無料。PC WRAPは査定額3,001円以上なら送料無料。ツクモと買取けんさく君は送料が利用者負担", "PC WRAPは商品到着後の翌営業日、ハードオフは契約成立後2〜4営業日"],
+            links: [{ href: "/kaitori/takakuureru/", label: "高く売れるドットコム" }, { href: "/kaitori/pcwrap/", label: "PC WRAP" }, { href: "/kaitori/hardoff/", label: "ハードオフ" }, { href: "/guide/takuhai-nagare/", label: "宅配買取の流れ" }],
+          },
+          {
+            cells: ["出張買取", "重くて運べない。台数が多い", "高く売れるドットコムは出張料が無料。パソコン買取.comは買取額から出張費用を差し引く", "高く売れるドットコムとエコリングはその場で支払い（エコリングは10万円を超えると振込になる場合がある）"],
+            links: [{ href: "/kaitori/takakuureru/", label: "高く売れるドットコム" }, { href: "/kaitori/eco-ring/", label: "エコリング" }, { href: "/kaitori/pasokai/", label: "パソコン買取.com" }],
+          },
+          {
+            cells: ["下取り", "新しいパソコンに買い替える", "マウスコンピューターは送料が同社の負担（箱は自分で用意）", "現金ではなく、購入代金からの値引き。マウスコンピューターは他社製のパソコンも対象"],
+            links: [{ href: "/pc/mouse-computer/", label: "マウスコンピューターの下取り" }],
+          },
+        ],
+        note: <>
+          ※ 各社の公式サイトの記載の要約です（確認日と出典は各社のページに記載）。
+          {dospara?.intakeStop && <>ドスパラは買取の新規受付を停止しているため、表に含めていません（{jaDate(dospara.checked)}公式確認。<Link href="/kaitori/dospara-kaitori/" className="text-vermilion underline underline-offset-4">ドスパラ中古買取</Link>）。</>}
+        </>,
+      }}
+      h1="パソコンの売り方｜店頭・宅配・出張・下取りの比較と、Windows PC・ノートPCの買取条件"
+      intro="パソコンは、店頭買取・宅配買取・出張買取で売るか、買い替えのときに下取りに出します。その日に現金を受け取りたい場合は店頭、自宅から送りたい場合は宅配、重いデスクトップや台数が多い場合は出張、新しいパソコンを買う場合は下取りが候補です。本ページでは、4つの売り方の比較と、Windows PC・ノートPC・デスクトップ・自作PCを売る前の確認点、掲載サービスの条件をご説明します。"
       points={[
         {
           t: "型番・CPU・メモリ・ストレージ・OSの把握",
@@ -51,6 +86,10 @@ export default function PcPage() {
       ]}
       faqs={[
         {
+          q: "パソコンの買取と下取りは何が違いますか？",
+          a: "買取は、パソコンを売って現金や振込で代金を受け取る方法で、買い替えは必要ありません。下取りは、新しいパソコンを買うときに古いパソコンを渡し、購入代金から値引きを受ける方法です。",
+        },
+        {
           q: "Windows PCは初期化すればデータは消えますか？",
           a: "「このPCを初期状態に戻す」で「ドライブのクリーニング」を選択すると、通常の削除より復元が困難になるとされています。ただし方式や暗号化の有無によって確実性は異なるため、機密性の高いデータがある場合は、ストレージの物理破壊や専用消去ソフトの利用も含めて検討してください。手順はデータ消去ガイドに整理しています。",
         },
@@ -71,6 +110,7 @@ export default function PcPage() {
         { href: "/pc/surface/", label: "Surfaceの買取", desc: "Windows 11対象モデルと更新の終了日、価格表のシリーズ別内訳" },
         { href: "/pc/surface-pro-9/", label: "Surface Pro 9の買取", desc: "価格表10件の構成と2028年10月までのドライバー更新" },
         { href: "/pc/surface-pro-x/", label: "Surface Pro Xの買取", desc: "価格表9件のSQ1・SQ2の構成と終了したドライバー更新" },
+        { href: "/pc/chromebook/", label: "Chromebook（クロームブック）の買取", desc: "買取対象の3社の条件と、初期化・自動更新の期限の調べ方" },
         { href: "/pc/nec/", label: "NECパソコンの買取", desc: "買取店の対象の記載とゲオの「LAVIE」63件の内訳、NECの回収窓口" },
         { href: "/pc/surface-pro-7/", label: "Surface Pro 7の買取", desc: "価格表9件の構成とPro 7+との更新期間の違い" },
         { href: "/pc/surface-pro-6/", label: "Surface Pro 6の買取", desc: "価格表16件の構成とサービス終了後のWindows 11対応" },
