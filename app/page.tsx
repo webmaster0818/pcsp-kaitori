@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
-import { categories, companies, kaitoriCompanies, platformCompanies } from "@/lib/companies";
-import { CHECKED_RANGE_LABEL, SITE_NAME, SITE_TAGLINE, SITE_URL, OPERATOR } from "@/lib/site";
+import { categories, checkedRange, companies, kaitoriCompanies, platformCompanies } from "@/lib/companies";
+import { SITE_NAME, SITE_TAGLINE, SITE_URL, OPERATOR } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: `${SITE_NAME}｜${SITE_TAGLINE}`,
@@ -111,7 +111,7 @@ export default function HomePage() {
             <span className="text-vermilion">中立</span>のPC・スマホ買取比較
           </h1>
           <p className="mt-8 max-w-xl text-sm leading-loose text-steel-200 md:text-base">
-            スマホやPCの売却にあたっては、データの取り扱いと発送後の条件を事前に確認することが重要です。掲載サービスの送料・返送料・入金・データ消去の扱いは、すべて各社公式サイトで一次確認し、確認日（{CHECKED_RANGE_LABEL}）を各社ごとに明記しています。確認できなかった項目は「公式では確認できず」と記載します。
+            スマホやPCの売却にあたっては、データの取り扱いと発送後の条件を事前に確認することが重要です。掲載サービスの送料・返送料・入金・データ消去の扱いは、すべて各社公式サイトで一次確認し、確認日（{checkedRange()}）を各社ごとに明記しています。確認できなかった項目は「公式では確認できず」と記載します。
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <Link href="/guide/data-shokyo/" className="btn-primary">
@@ -238,7 +238,7 @@ export default function HomePage() {
                 掲載サービスの統一基準による比較
               </h2>
               <p className="mt-4 max-w-2xl text-sm leading-loose text-steel-200">
-                買取サービス{kaitoriCompanies.length}社と一括査定・価格比較型{platformCompanies.length}サービスについて、送料・梱包キット・返送料・査定日数・入金タイミング・キャンセル規定・データ消去の扱い・故障品の受付・運営会社と古物商許可番号を統一フォーマットで比較しています（{CHECKED_RANGE_LABEL}公式確認）。
+                買取サービス{kaitoriCompanies.length}社と一括査定・価格比較型{platformCompanies.length}サービスについて、送料・梱包キット・返送料・査定日数・入金タイミング・キャンセル規定・データ消去の扱い・故障品の受付・運営会社と古物商許可番号を統一フォーマットで比較しています（{checkedRange()}公式確認）。
               </p>
             </div>
             <Link href="/compare/" className="btn-primary mt-8 shrink-0 md:mt-0">
@@ -268,7 +268,7 @@ export default function HomePage() {
           {[
             {
               t: "公式情報にもとづく正確な情報提供に努めます",
-              d: `掲載する条件はすべて各社公式サイトで確認し、確認日を明記します。現在の掲載社は${CHECKED_RANGE_LABEL}に確認しています。`,
+              d: `掲載する条件はすべて各社公式サイトで確認し、確認日を明記します。現在の掲載社は${checkedRange()}に確認しています。`,
             },
             {
               t: "未確認の情報は掲載しません",

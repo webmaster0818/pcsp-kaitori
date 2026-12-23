@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CategoryHub from "@/components/CategoryHub";
-import { getCategory } from "@/lib/companies";
+import { getCategory, getCompany } from "@/lib/companies";
+import { jaDate } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "MacBook買取はどこがいい？Apple下取り・Mac専門の宅配・店頭・出張の選び方と各社の条件",
@@ -12,6 +13,10 @@ export const metadata: Metadata = {
 
 export default function MacPage() {
   const cat = getCategory("mac");
+  /** 買取の新規受付の停止（companies.json の notice.intakeStop）。再開したら intakeStop を消すと、ドスパラの案内が元の文に戻る */
+  const notice = getCompany("dospara-kaitori").notice;
+  const stop = notice?.intakeStop ? `ドスパラは買取の新規受付を停止しています（${jaDate(notice.checked)}公式確認・再開時期の記載なし）。` : null;
+  const dosparaLink = stop ? [] : [{ href: "/kaitori/dospara-kaitori/", label: "ドスパラ" }];
   return (
     <CategoryHub
       cat={cat}
@@ -22,8 +27,8 @@ export default function MacPage() {
         columns: ["目的", "売り先と公式の記載", "詳しい条件"],
         rows: [
           { cells: ["新しいApple製品を買う", "Apple Trade In（下取り）。新しいApple製品の購入代金から下取り額分を割り引くか、Apple Gift Cardで受け取ります。Macは佐川急便に集荷を依頼して送り、送料は無料です。動作しない機能がある場合は申し込めません。"], links: [{ href: "/kaitori/apple-trade-in/", label: "Apple Trade In" }] },
-          { cells: ["自宅から送る（故障品を含む）", "Mac買取ネットは宅配買取専門で、送料は無料（佐川急便が自宅へ集荷）、持ち込みには対応していません。電源が入らない・画面割れ・水没・HDD異常の故障品（ジャンク品）も買取対象と記載しています（対象外となる商品もあり）。ドスパラの楽々宅配買取も、箱サイズ160cm以下なら送料無料です。"], links: [{ href: "/kaitori/mac-kaitori-net/", label: "Mac買取ネット" }, { href: "/kaitori/dospara-kaitori/", label: "ドスパラ" }] },
-          { cells: ["店頭で売る", "イオシス・モバイル一番・ドスパラ・ツクモ・ハードオフ・セカンドストリートが店頭買取に対応しています。ドスパラは、正常に起動しないパソコン（電源が入らない・映像が出ない等）を買取対象外としています。"], links: [{ href: "/kaitori/iosys-kaitori/", label: "イオシス" }, { href: "/kaitori/dospara-kaitori/", label: "ドスパラ" }, { href: "/kaitori/tsukumo-kaitori/", label: "ツクモ" }, { href: "/kaitori/hardoff/", label: "ハードオフ" }] },
+          { cells: ["自宅から送る（故障品を含む）", "Mac買取ネットは宅配買取専門で、送料は無料（佐川急便が自宅へ集荷）、持ち込みには対応していません。電源が入らない・画面割れ・水没・HDD異常の故障品（ジャンク品）も買取対象と記載しています（対象外となる商品もあり）。" + (stop ? "" : "ドスパラの楽々宅配買取も、箱サイズ160cm以下なら送料無料です。")], links: [{ href: "/kaitori/mac-kaitori-net/", label: "Mac買取ネット" }, ...dosparaLink] },
+          { cells: ["店頭で売る", stop ? `イオシス・モバイル一番・ツクモ・ハードオフ・セカンドストリートが店頭買取に対応しています。${stop}` : "イオシス・モバイル一番・ドスパラ・ツクモ・ハードオフ・セカンドストリートが店頭買取に対応しています。ドスパラは、正常に起動しないパソコン（電源が入らない・映像が出ない等）を買取対象外としています。"], links: [{ href: "/kaitori/iosys-kaitori/", label: "イオシス" }, ...dosparaLink, { href: "/kaitori/tsukumo-kaitori/", label: "ツクモ" }, { href: "/kaitori/hardoff/", label: "ハードオフ" }] },
           { cells: ["自宅に来てもらう（出張）", "ハードオフ（パソコンは出張買取に対応）、エコリング（スマホ・PCは店頭・出張の品目に掲載）、セカンドストリート（パソコンを含む家電は店頭・宅配・出張）が出張買取を掲載しています。"], links: [{ href: "/kaitori/hardoff/", label: "ハードオフ" }, { href: "/kaitori/eco-ring/", label: "エコリング" }, { href: "/kaitori/2nd-street/", label: "セカンドストリート" }] },
           { cells: ["送料の負担に注意する社", "ツクモ（配送買取は発払い）、買取けんさく君、買取ルデヤ（元払い）は、送料が利用者負担です。買取ルデヤは新品・未開封の商品を基本の買取対象とし、Mac bookは「アップル保証開始済は買取不可」と記載しています。"], links: [{ href: "/kaitori/tsukumo-kaitori/", label: "ツクモ" }, { href: "/kaitori/kaitori-kensakukun/", label: "買取けんさく君" }, { href: "/kaitori/kaitori-rudeya/", label: "買取ルデヤ" }] },
         ],
@@ -80,7 +85,7 @@ export default function MacPage() {
       faqs={[
         {
           q: "MacBookはどこで売るのがいいですか？",
-          a: "目的で分かれます。新しいApple製品を買うならApple Trade In（下取り）、自宅から送りたい場合や故障品はMac専門の宅配買取（Mac買取ネットは送料無料・故障品も対象と記載）、すぐに売りたいなら店頭買取（イオシス・ドスパラ・ツクモ・ハードオフなど）、自宅に来てもらうなら出張買取（ハードオフ・エコリング・セカンドストリート）が候補です。各社の条件は、このページ冒頭の表と各社ページでご確認ください。",
+          a: `目的で分かれます。新しいApple製品を買うならApple Trade In（下取り）、自宅から送りたい場合や故障品はMac専門の宅配買取（Mac買取ネットは送料無料・故障品も対象と記載）、すぐに売りたいなら店頭買取（イオシス・${stop ? "" : "ドスパラ・"}ツクモ・ハードオフなど）、自宅に来てもらうなら出張買取（ハードオフ・エコリング・セカンドストリート）が候補です。各社の条件は、このページ冒頭の表と各社ページでご確認ください。`,
         },
         {
           q: "Macにもアクティベーションロックはありますか？",

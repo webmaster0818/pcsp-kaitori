@@ -3,9 +3,6 @@ export const SITE_NAME = "PC・スマホ買取ナビ";
 export const SITE_TAGLINE = "公式情報にもとづく中立のPC・スマホ買取比較";
 export const CHECKED_DATE = "2026-09-05";
 export const CHECKED_LABEL = "2026年9月5日";
-/** 掲載社全体の確認期間（各社の確認日は data/companies.json の confirmed_date） */
-export const CHECKED_RANGE_LABEL = "2026年9月5日〜9月22日";
-
 /** "2026-09-22" → "2026年9月" */
 export function jaMonth(iso: string): string {
   const [y, m] = iso.split("-").map(Number);

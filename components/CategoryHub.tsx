@@ -6,10 +6,10 @@ import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import {
   Category,
   categories,
+  checkedRange,
   getCompany,
   platformCompanies,
 } from "@/lib/companies";
-import { CHECKED_RANGE_LABEL } from "@/lib/site";
 
 export interface HubSectionItem {
   t: string;
@@ -37,7 +37,7 @@ export interface HubProps {
     rows: { cells: string[]; links: { href: string; label: string }[] }[];
     note: ReactNode;
   };
-  /** 掲載社の確認日の範囲（任意。未指定はサイト共通の表示） */
+  /** 掲載社の確認日の範囲（任意。未指定は掲載社の confirmed_date から出す） */
   checkedLabel?: string;
   /** 世代別・機種別ページへの導線（任意） */
   models?: {
@@ -59,7 +59,7 @@ export default function CategoryHub({
   guides = [],
   models,
   answer,
-  checkedLabel = CHECKED_RANGE_LABEL,
+  checkedLabel = checkedRange(cat.companySlugs),
 }: HubProps) {
   const hubCompanies = cat.companySlugs.map((s) => getCompany(s));
   const otherCats = categories.filter((c) => c.slug !== cat.slug);

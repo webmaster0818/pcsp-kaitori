@@ -1,4 +1,5 @@
 import raw from "@/data/companies.json";
+import { jaDate } from "@/lib/site";
 
 export interface Operator {
   name: string;
@@ -116,6 +117,15 @@ export interface Company {
 export const companies = raw as unknown as Company[];
 export const kaitoriCompanies = companies.filter((c) => c.kind === "kaitori");
 export const platformCompanies = companies.filter((c) => c.kind === "platform");
+
+/** 掲載社の確認日の範囲（confirmed_date の最古〜最新）。同じ年なら後ろの年を省く。slugs 省略時は全社 */
+export function checkedRange(slugs?: string[]): string {
+  const dates = (slugs ? companies.filter((c) => slugs.includes(c.slug)) : companies).map((c) => c.confirmed_date).sort();
+  const a = dates[0];
+  const b = dates[dates.length - 1];
+  if (a === b) return jaDate(a);
+  return `${jaDate(a)}〜${a.slice(0, 4) === b.slice(0, 4) ? jaDate(b).replace(/^\d+年/, "") : jaDate(b)}`;
+}
 
 export const NA = "公式では確認できず";
 

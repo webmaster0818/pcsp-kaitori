@@ -10,8 +10,8 @@ import {
   kitSummary,
   platformCompanies,
   serviceTypeOf,
+  checkedRange,
 } from "@/lib/companies";
-import { CHECKED_RANGE_LABEL } from "@/lib/site";
 import AffPixel from "@/components/AffPixel";
 
 export const metadata: Metadata = {
@@ -37,7 +37,7 @@ export default function ComparePage() {
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           掲載サービスの条件を、各社公式サイトの一次確認にもとづき、統一基準で掲載しています。
-          <strong className="text-steel-800">確認日: {CHECKED_RANGE_LABEL}（各社の確認日は業者ページに記載）</strong>
+          <strong className="text-steel-800">確認日: {checkedRange()}（各社の確認日は業者ページに記載）</strong>
           。公式サイトで確認できなかった項目は「公式では確認できず」と表示しています。買取価格は日々変動するため本ページには掲載しておらず、条件の比較に限定しています。ご利用前に、各社公式サイトにて最新の条件・詳細な規定をご確認ください。
         </p>
 

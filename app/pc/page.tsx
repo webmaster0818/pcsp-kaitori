@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CategoryHub from "@/components/CategoryHub";
-import { getCategory, getCompany } from "@/lib/companies";
+import { checkedRange, getCategory, getCompany } from "@/lib/companies";
 import { jaDate } from "@/lib/site";
 
 /** 本ページの掲載社の確認日の範囲（companies.json の confirmed_date） */
-const dates = getCategory("pc").companySlugs.map((s) => getCompany(s).confirmed_date).sort();
-const CHECKED_RANGE = `${jaDate(dates[0])}〜${jaDate(dates[dates.length - 1]).replace(dates[0].slice(0, 4) === dates[dates.length - 1].slice(0, 4) ? /^\d+年/ : /^$/, "")}`;
+const CHECKED_RANGE = checkedRange(getCategory("pc").companySlugs);
 
 export const metadata: Metadata = {
   title: "パソコンを売るには？店頭・宅配・出張・下取りの比較｜Windows PC・ノートPCの買取条件",
