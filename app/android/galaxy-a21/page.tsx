@@ -262,6 +262,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-a20/", label: "Galaxy A20の買取", desc: "ドコモ版SC-02Mの32GBとA41との違い" },
   {
     "href": "/android/galaxy-a23/",
     "label": "Galaxy A23 5Gの買取",

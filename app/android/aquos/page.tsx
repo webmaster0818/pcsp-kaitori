@@ -102,6 +102,8 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/aquos-r7/", label: "AQUOS R7の買取", desc: "ドコモ版SH-52Cの修理受付の期限とR6・R8との違い" },
+  { href: "/android/aquos-r3/", label: "AQUOS R3の買取", desc: "ドコモ版SH-04Lの仕様とR5Gとの違い" },
   { href: "/android/aquos-r5g/", label: "AQUOS R5Gの買取", desc: "ドコモ版SH-51Aの付属品とR6との違い" },
   { href: "/android/aquos-r2/", label: "AQUOS R2の買取", desc: "ドコモ版SH-03Kの3色とR3との見分け方" },
   { href: "/android/aquos-r10/", label: "AQUOS R10の買取", desc: "ドコモ版SH-51Fと外寸が同じR9との見分け方" },

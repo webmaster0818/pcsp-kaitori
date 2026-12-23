@@ -261,6 +261,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-s9/", label: "Galaxy S9の買取", desc: "ドコモ版SC-02KとS9+の見分け方" },
   { href: "/android/galaxy-s20/", label: "Galaxy S20の買取", desc: "SC-51A・SCG01の6件が同額の価格の行と修理受付の終了" },
   {
     "href": "/android/galaxy/",

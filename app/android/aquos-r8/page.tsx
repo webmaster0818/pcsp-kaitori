@@ -221,6 +221,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/aquos-r7/", label: "AQUOS R7の買取", desc: "ドコモ版SH-52Cの修理受付の期限とR6・R8との違い" },
   { href: "/android/aquos-r9/", label: "AQUOS R9の買取", desc: "3つの型番6件が同額の価格の行とR9 proとの違い" },
   {
     "href": "/android/aquos-sense8/",

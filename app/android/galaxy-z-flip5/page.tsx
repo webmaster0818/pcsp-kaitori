@@ -250,6 +250,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/galaxy-z-flip4/", label: "Galaxy Z Flip4の買取", desc: "ドコモ版SC-54Cの修理の負担額とFlip3との違い" },
   {
     "href": "/android/galaxy-z-flip6/",
     "label": "Galaxy Z Flip6の買取",

@@ -250,6 +250,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/aquos-r3/", label: "AQUOS R3の買取", desc: "ドコモ版SH-04Lの仕様とR5Gとの違い" },
   {
     "href": "/android/aquos-r5g/",
     "label": "AQUOS R5Gの買取",
