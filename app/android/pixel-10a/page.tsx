@@ -246,6 +246,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-11/", label: "Pixel 11の買取", desc: "寸法が同じPixel 10との見分け方とモデル番号GUJ0N" },
   {
     "href": "/android/pixel-10/",
     "label": "Pixel 10の買取",

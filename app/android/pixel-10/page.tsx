@@ -302,6 +302,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-11/", label: "Pixel 11の買取", desc: "寸法が同じPixel 10との見分け方とモデル番号GUJ0N" },
   { href: "/android/pixel-10a/", label: "Pixel 10aの買取", desc: "色ごとの容量とPixel 9aとの違い" },
   { href: "/android/pixel-10-pro-xl/", label: "Pixel 10 Pro XLの買取", desc: "18件の価格の行と外寸が同じ9 Pro XLとの見分け方" },
   { href: "/android/pixel-10-pro/", label: "Pixel 10 Proの買取", desc: "21件が容量で2段に分かれる価格の行とXLとの違い" },

@@ -90,6 +90,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-11-pro/", label: "Pixel 11 Proの買取", desc: "容量で変わるメモリとPro XL・10 Proとの違い" },
   { href: "/android/pixel-10-pro-fold/", label: "Pixel 10 Pro Foldの買取", desc: "256GB・512GBの確認と9 Pro Foldとの違い" },
   { href: "/android/pixel-9-pro-fold/", label: "Pixel 9 Pro Foldの買取", desc: "容量で2段の価格の行とドコモの修理受付の期限" },
   { href: "/android/pixel-9/", label: "Pixel 9の買取", desc: "9・9a・9 Pro・XL・Foldの見分け方と価格一覧の内訳" },

@@ -326,6 +326,7 @@ const faqs = [
 ];
 
 const related = [
+  { href: "/android/pixel-11-pro/", label: "Pixel 11 Proの買取", desc: "容量で変わるメモリとPro XL・10 Proとの違い" },
   {
     "href": "/android/pixel-10-pro/",
     "label": "Pixel 10 Proの買取",
