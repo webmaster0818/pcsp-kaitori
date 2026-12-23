@@ -78,6 +78,8 @@ export interface Company {
     heading: string;
     points: string[];
     short: string;
+    /** 買取の新規受付そのものを止めている場合に true（DosparaStopNote の表示条件） */
+    intakeStop?: boolean;
     sources: { label: string; url: string }[];
   } | null;
   /** 業者別の追加セクション（流れ・条件の整理。公式の記載にもとづき出典・確認日を付ける） */

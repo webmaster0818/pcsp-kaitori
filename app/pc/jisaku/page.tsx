@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import DosparaStopNote from "@/components/DosparaStopNote";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
@@ -153,6 +154,7 @@ export default function JisakuPcPage() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           自作PCは、メーカー製PCと違って型番では査定できないため、各社ともパーツ構成から査定します。本ページでは、ドスパラ、パソコン工房、パソコン買取.comの公式ページを{CHECKED}に開いて確認した受付条件と、査定でつまずきやすいOSのライセンスの扱いを整理しています。自作PCの買取店の金額は当サイトでは掲載しておりません。
         </p>
+        <DosparaStopNote />
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
           <h2 className="font-display text-lg text-steel-900">3社とも、自作PCを買取の対象に含めています</h2>

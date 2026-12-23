@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import DosparaStopNote from "@/components/DosparaStopNote";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
@@ -393,6 +394,7 @@ export default function Page() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           {"古いパソコンを買い取るかどうかは、店によって基準が異なります。ドスパラはIntel 第8世代以降のCPU、パソコン工房はWindows 10以降の搭載機種、ハードオフは基本的に製造後7年以内を条件としています。一方、PC WRAPとパソコン買取.comは、古い機種や故障したパソコンも対象と記載しています。本ページは、5社の公式ページを2026年12月15日に開いて確認した内容です。買取の金額は機種と状態で変わるため掲載しておりません。"}
         </p>
+        <DosparaStopNote />
 
         {sections.map((s, i) =>
           i === 0 ? (

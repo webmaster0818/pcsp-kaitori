@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import DosparaStopNote from "@/components/DosparaStopNote";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
@@ -135,6 +136,7 @@ export default function GamingPcPage() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           ゲーミングPCは、同じメーカーの同じ型番でも構成が異なることが多く、パソコン工房とドスパラはパーツのスペックを選んで金額の目安を出す形をとっています。本ページでは、2社の公式ページを{CHECKED}に開いて確認した入力項目と、買取対象外になる条件を整理しています。ゲーミングPCの買取店の金額は当サイトでは掲載しておりません。
         </p>
+        <DosparaStopNote />
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
           <h2 className="font-display text-lg text-steel-900">2社とも、グラフィックボードの型番を選んで査定します</h2>

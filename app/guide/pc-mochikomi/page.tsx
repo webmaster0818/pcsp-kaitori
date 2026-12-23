@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import DosparaStopNote from "@/components/DosparaStopNote";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
@@ -431,6 +432,7 @@ export default function Page() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           {"パソコンを持ち込んで売れる店には、ドスパラ、パソコン工房、ハードオフ、パソコン買取.comがあります。ドスパラはパソコンの査定時間の目安を最短60分からとし、当日の対応は営業終了の1時間前までの持ち込みを目安としています。ハードオフは予約不要です。本人確認書類が必要で、使える書類は店によって異なります。本ページは、各社の公式ページを2026年12月15日に開いて確認した内容です。"}
         </p>
+        <DosparaStopNote />
 
         {sections.map((s, i) =>
           i === 0 ? (
