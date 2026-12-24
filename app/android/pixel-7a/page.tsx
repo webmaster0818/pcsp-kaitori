@@ -201,7 +201,7 @@ export default function Pixel7aPage() {
             </table>
           </div>
           <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
-            Googleのヘルプでは、Pixel 7aはPixel 7・7 Pro・6a・6・6 Pro・Foldとあわせて、アップデートの提供期間が米国の Google Store でのデバイス販売開始日から5年間とされています。容量は1種類のため、買取の申し込みでは販路と状態の選び方が主な確認事項になります。
+            Googleのヘルプでは、Pixel 7aはPixel 7・7 Pro・6a・Foldとあわせて、アップデートの提供期間が米国の Google Store でのデバイス販売開始日から5年間とされています。容量は1種類のため、買取の申し込みでは販路と状態の選び方が主な確認事項になります。
           </p>
           <p className="mt-3 text-xs leading-loose text-steel-500">
             出典：<a href={SRC.spec.url} className="underline" rel="nofollow noopener" target="_blank">{SRC.spec.label}</a>／<a href={SRC.upd.url} className="underline" rel="nofollow noopener" target="_blank">{SRC.upd.label}</a>（{CHECKED}確認）

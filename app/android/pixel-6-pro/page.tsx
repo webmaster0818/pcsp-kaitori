@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "Google Pixel 6 Proの買取｜ソフトバンク版とSIMフリー版の12件の価格の行と、5年間のアップデート【2026年12月8日確認】";
+const TITLE = "Google Pixel 6 Proの買取｜ソフトバンク版とSIMフリー版の12件の価格の行と、アップデートの提供終了【2026年12月8日確認】";
 const DESC =
   "Google Pixel 6 Proの買取について、ゲオの「Pixel 6 Pro」検索結果140件のうちPixel 6 Proの12件（ソフトバンク・SIMフリー、128GB・256GB）の金額の分かれ方、にこスマ買取の掲載、Googleのアップデート提供期間と仕様を整理しました（2026年12月8日確認）。";
 const PATH = "/android/pixel-6-pro/";
@@ -22,7 +22,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-08",
-  dateModified: "2026-12-08",
+  dateModified: "2026-12-24",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -122,10 +122,10 @@ const sections: Sec[] = [
     ]
   },
   {
-    "h": "アップデートの提供期間は、販売開始の2021年10月から5年間です",
+    "h": "OSとセキュリティのアップデートは、提供が終了しています",
     "paras": [
-      "Google Pixel ヘルプでは、Pixel 6・Pixel 6 Pro・Pixel 7などのアップデートの提供期間は、米国のGoogle Storeでのデバイス販売開始日から5年間と記載されています。OSとセキュリティのアップデートを含みます。販売開始日の一覧では、Pixel 6とPixel 6 Proは2021年10月です。",
-      "販売開始の2021年10月から数えると、確認日の2026年12月の時点で5年を過ぎています。提供の終了日そのものは、ヘルプには記載されていません。"
+      "Google Pixel ヘルプでは、Pixel 6 Proは「Google Pixel 6 以前」の一覧に入っており、Androidのバージョンアップとセキュリティアップデートの提供は終了したと記載されています（2026年12月24日確認）。販売開始日の一覧では、Pixel 6とPixel 6 Proは2021年10月です。",
+      "販売開始から5年間の対象として記載されているのは、Pixel 6a・7・7 Pro・7aとPixel Foldです。Pixel 6 Proの提供が終了した日付は、ヘルプには記載されていません。"
     ],
     "src": [
       "upd",
@@ -221,7 +221,7 @@ const faqs = [
   },
   {
     "q": "Pixel 6 Proのアップデートはまだ提供されていますか？",
-    "a": "Google Pixel ヘルプでは、提供期間は米国のGoogle Storeでの販売開始日から5年間と記載されており、Pixel 6 Proの販売開始日は2021年10月です。終了日そのものはヘルプに記載されていないため、端末の設定のシステムアップデートでご確認ください（2026年12月8日確認）。"
+    "a": "Google Pixel ヘルプでは、Pixel 6 ProのAndroidのバージョンアップとセキュリティアップデートの提供は終了したと記載されています。終了した日付は記載されていません（2026年12月24日確認）。"
   },
   {
     "q": "au版やドコモ版のPixel 6 Proはありますか？",
@@ -268,7 +268,7 @@ const related = [
   {
     "href": "/android/pixel-6/",
     "label": "Google Pixel 6の買取",
-    "desc": "au・ソフトバンク・SIMフリー版の価格の行と5年間のアップデート"
+    "desc": "au・ソフトバンク・SIMフリー版の価格の行とアップデートの提供終了"
   }
 ];
 

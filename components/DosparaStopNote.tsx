@@ -8,7 +8,7 @@ export default function DosparaStopNote() {
   const [y, m, d] = n.checked.split("-").map(Number);
   return (
     <p className="mt-6 max-w-3xl border-l-4 border-vermilion bg-vermilion-faint px-4 py-3 text-[13px] leading-loose text-steel-800" role="note">
-      ドスパラは、緊急メンテナンスのため、買取の申し込みと問い合わせの新規受付を停止しています（{y}年{m}月{d}日公式確認・再開時期の記載なし）。
+      ドスパラは、緊急メンテナンスのため、買取の申し込みと問い合わせフォームの新規受付を停止しています（{y}年{m}月{d}日公式確認・再開時期の記載なし）。
       本ページのドスパラの条件は、停止の前に確認した内容です。詳しくは
       <Link href="/kaitori/dospara-kaitori/" className="text-vermilion underline underline-offset-4">ドスパラ中古買取</Link>
       に掲載しています。

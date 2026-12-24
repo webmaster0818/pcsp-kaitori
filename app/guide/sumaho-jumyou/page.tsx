@@ -22,7 +22,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-01",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-24",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -68,8 +68,8 @@ const limits = [
     src: { label: "Apple サポート「iPhoneのバッテリーとパフォーマンス」", url: SRC_APPLE_HEALTH },
   },
   {
-    t: "ソフトウェアの更新：Pixel 8以降は7年間、Pixel 6・7シリーズは5年間",
-    d: "Googleは、Pixel 8以降のスマートフォンにアップデートが提供される期間を「米国の Google Store でのデバイス販売開始日から 7 年間」、Pixel 6・7シリーズ（Pixel Foldを含む）を同じく5年間と公表しています。期間を過ぎた端末はセキュリティアップデートが届かなくなるため、使い続けられても買い替えを検討する一つの区切りになります。",
+    t: "ソフトウェアの更新：Pixel 8以降は7年間、Pixel 7シリーズ・6aは5年間",
+    d: "Googleは、Pixel 8以降のスマートフォンにアップデートが提供される期間を「米国の Google Store でのデバイス販売開始日から 7 年間」、Pixel 7・7 Pro・7a・6aとPixel Foldを同じく5年間と公表しています。Pixel 6・6 Pro以前は、提供が終了しています（2026年12月24日確認）。期間を過ぎた端末はセキュリティアップデートが届かなくなるため、使い続けられても買い替えを検討する一つの区切りになります。",
     src: { label: "Google Pixel ヘルプ（アップデートの提供期間）", url: SRC_PIXEL },
   },
   {
@@ -175,7 +175,7 @@ export default function SumahoJumyouGuidePage() {
               "内閣府「消費動向調査」（令和8年3月実施）で、2025年4月〜2026年3月に携帯電話を買い替えた二人以上の世帯の平均使用年数は4.6年でした。調査対象の11品目のなかで最も短い値です。",
               "2005年3月調査の2.4年と比べると約2倍に伸びています。買い替え理由は「故障」32.4%、「上位品目への移行」25.6%で、新しい機種への乗り換えを理由とする割合は2005年の49.7%から下がっています。",
               "会社で使うタブレットの法定耐用年数は、パソコンと同じ用途なら「パーソナルコンピュータ」の4年が目安です。国税庁の表に「タブレット」という区分はありません。",
-              "端末側の区切りとしては、iPhoneのバッテリーは500回（iPhone 14以前）または1,000回（iPhone 15以降）のフル充電で容量80%が設計上の目安、Pixelのアップデート提供期間は5年（Pixel 6・7）または7年（Pixel 8以降）と公表されています。",
+              "端末側の区切りとしては、iPhoneのバッテリーは500回（iPhone 14以前）または1,000回（iPhone 15以降）のフル充電で容量80%が設計上の目安、Pixelのアップデート提供期間は5年（Pixel 7シリーズ・6a）または7年（Pixel 8以降）と公表されています。",
             ].map((c) => (
               <li key={c} className="flex gap-2 text-sm leading-loose text-steel-800">
                 <span aria-hidden="true" className="mt-2 inline-block h-2 w-2 shrink-0 bg-vermilion" />

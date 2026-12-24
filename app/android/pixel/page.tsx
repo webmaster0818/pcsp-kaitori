@@ -6,7 +6,7 @@ import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
 const TITLE = "Google Pixelの買取価格の調べ方｜価格一覧554件の世代別内訳と、アップデート期間7年・5年・終了の区分【2026年12月7日確認】";
 const DESC =
-  "Google Pixelの買取価格を調べる前に、ゲオの検索結果からスマートフォン554件を世代別・販路別・容量別に集計し、Googleが公表するアップデートの提供期間（Pixel 8以降は7年、Pixel 6〜7・Foldは5年、5a以前は終了）で区分しました（2026年12月7日確認）。";
+  "Google Pixelの買取価格を調べる前に、ゲオの検索結果からスマートフォン554件を世代別・販路別・容量別に集計し、Googleが公表するアップデートの提供期間（Pixel 8以降は7年、Pixel 6a・7・Foldは5年、6・6 Proと5a以前は終了）で区分しました（2026年12月7日確認）。";
 const PATH = "/android/pixel/";
 const CHECKED = "2026年12月7日";
 
@@ -22,7 +22,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-07",
-  dateModified: "2026-12-07",
+  dateModified: "2026-12-24",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -51,7 +51,7 @@ const sections: Sec[] = [
   {
     "h": "ゲオの「Google Pixel」592件のうち、スマートフォンは554件でした",
     "paras": [
-      "ゲオで「Google Pixel」を検索した結果は592件で、スマートフォンが554件、Pixel Watchが18件、Pixel Budsが20件でした。スマートフォン554件を世代ごとに分けると、Pixel 10の世代が136件で最も多く、Pixel 9の世代が125件、Pixel 11の世代が103件と続きます。右の列は、Google Pixel ヘルプに記載されたアップデートの提供期間の区分です。"
+      "ゲオで「Google Pixel」を検索した結果は592件で、スマートフォンが554件、Pixel Watchが18件、Pixel Budsが20件でした。スマートフォン554件を世代ごとに分けると、Pixel 10の世代が136件で最も多く、Pixel 9の世代が125件、Pixel 11の世代が103件と続きます。右の列は、Google Pixel ヘルプに記載されたアップデートの提供期間の区分です（2026年12月24日確認）。"
     ],
     "table": {
       "head": [
@@ -95,7 +95,7 @@ const sections: Sec[] = [
           "Pixel 6",
           "36件",
           "6・6 Pro・6a",
-          "5年間"
+          "6・6 Proは提供終了、6aは5年間"
         ],
         [
           "Pixel Fold（初代）",
@@ -124,7 +124,7 @@ const sections: Sec[] = [
       ]
     },
     "after": [
-      "提供期間で合計すると、7年間の区分が421件、5年間の区分が82件、提供が終了した区分が51件です。",
+      "提供期間で合計すると、7年間の区分が421件、5年間の区分が55件、提供が終了した区分が78件です。Pixel 6の世代の36件は、Pixel 6の15件とPixel 6 Proの12件を終了の区分に、Pixel 6aの9件を5年間の区分に入れました。",
       "販路の内訳は、SIMフリー版を含む「その他」が162件、SoftBank/Y!mobileが158件、au/UQ mobileが114件、docomoが82件、楽天モバイルが38件でした。容量は256GBが240件、128GBが214件、512GBが72件、64GBが26件、1TBが2件です。"
     ],
     "src": [
@@ -135,8 +135,8 @@ const sections: Sec[] = [
   {
     "h": "アップデートの提供期間は、米国のGoogle Storeでの販売開始日から数えます",
     "paras": [
-      "Google Pixel ヘルプでは、Pixel 8以降のスマートフォンにアップデートが提供される期間は、米国のGoogle Storeでのデバイス販売開始日から7年間と記載されています。Pixel 7a・7・7 Pro・6a・6・6 Pro・Pixel Foldは、同じく販売開始日から5年間です。",
-      "Pixel 5a（5G）・5・4a（5G）・4a・4・4 XL・3a・3a XL以前は、Androidのバージョンアップとセキュリティアップデートの提供が終了したと記載されています。売る機種がどの区分に入るかは、表の右の列でご確認ください。"
+      "Google Pixel ヘルプでは、Pixel 8以降のスマートフォンにアップデートが提供される期間は、米国のGoogle Storeでのデバイス販売開始日から7年間と記載されています。Pixel 7a・7・7 Pro・6a・Pixel Foldは、同じく販売開始日から5年間です。",
+      "Pixel 6・6 Proと、Pixel 5a（5G）・5・4a（5G）・4a・4・4 XL・3a・3a XL以前は、Androidのバージョンアップとセキュリティアップデートの提供が終了したと記載されています（2026年12月24日確認）。売る機種がどの区分に入るかは、表の右の列でご確認ください。"
     ],
     "src": [
       "upd"
@@ -213,7 +213,7 @@ const faqs = [
   },
   {
     "q": "自分のPixelのアップデートはいつまで提供されますか？",
-    "a": "Google Pixel ヘルプでは、Pixel 8以降は米国のGoogle Storeでの販売開始日から7年間、Pixel 6・7の世代とPixel Foldは5年間と記載されています。Pixel 5a（5G）以前は提供が終了しています（2026年12月7日確認）。"
+    "a": "Google Pixel ヘルプでは、Pixel 8以降は米国のGoogle Storeでの販売開始日から7年間、Pixel 6a・7・7 Pro・7aとPixel Foldは5年間と記載されています。Pixel 6・6 ProとPixel 5a（5G）以前は提供が終了しています（2026年12月24日確認）。"
   },
   {
     "q": "Pixel WatchやPixel Budsも買取の対象ですか？",
@@ -270,7 +270,7 @@ const related = [
   {
     "href": "/android/pixel-6/",
     "label": "Google Pixel 6の買取",
-    "desc": "au・ソフトバンク・SIMフリー版の価格の行と5年間のアップデート"
+    "desc": "au・ソフトバンク・SIMフリー版の価格の行とアップデートの提供終了"
   }
 ];
 

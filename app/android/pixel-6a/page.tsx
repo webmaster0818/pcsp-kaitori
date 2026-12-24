@@ -224,7 +224,7 @@ const related = [
   {
     "href": "/android/pixel-6-pro/",
     "label": "Google Pixel 6 Proの買取",
-    "desc": "ソフトバンク版とSIMフリー版の価格の行と5年間のアップデート"
+    "desc": "ソフトバンク版とSIMフリー版の価格の行とアップデートの提供終了"
   },
   {
     "href": "/android/pixel-5a/",
@@ -264,7 +264,7 @@ const related = [
   {
     "href": "/android/pixel-6/",
     "label": "Google Pixel 6の買取",
-    "desc": "au・ソフトバンク・SIMフリー版の価格の行と5年間のアップデート"
+    "desc": "au・ソフトバンク・SIMフリー版の価格の行とアップデートの提供終了"
   }
 ];
 
