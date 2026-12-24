@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR, PUBLISHED_DATE } from "@/lib/site";
 
-const TITLE = "アクティベーションロックの確認方法と「探す」の解除｜iPhone・iPad・Mac売却前の手順";
+const TITLE = "アクティベーションロックの解除方法と確認方法｜iPhone・iPad・Mac売却前の手順";
 const DESC =
   "アクティベーションロックはAppleの「探す」に紐づく盗難防止機能で、解除せずに送ると減額・買取不可の原因になります。かかっているかの確認方法（Apple公式の手順）、iPhone・iPad・Mac・Apple Watchの「探す」をオフにする手順、iCloud.comからの削除、ロックが残る場合の対処を整理しました。";
 const PATH = "/guide/activation-lock/";
@@ -21,7 +21,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PUBLISHED_DATE,
-  dateModified: "2026-12-12",
+  dateModified: "2026-12-24",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -29,9 +29,9 @@ const articleLd = {
 
 export default function ActivationLockGuidePage() {
   const conclusions = [
+    "アクティベーションロックの解除方法は、「設定 → 自分の名前 → 探す → オフ」の操作を行ったうえで、Apple ID からサインアウトすることです。パスワードが必要なため、忘れている場合は先にリセットしておきます。",
     "アクティベーションロックがかかっているかは、自分の端末なら「設定 → 自分の名前 → 探す」で「iPhone を探す」がオンかどうかで確認できます。Apple は「探す」をオンにするとアクティベーションロックが自動的に有効になると案内しています。初期化後や中古の端末は、電源を入れて初期設定を進め、以前の持ち主の Apple アカウントの入力を求められるかで確認します（下記「確認方法」）。",
     "アクティベーションロックは、Apple の「探す」をオンにすると自動で有効になる盗難防止機能です。初期化しても元の Apple ID を入力しないと端末が使えないため、解除しないまま送付すると買取業者は再販できず、一般に減額や買取不可の扱いとなります。",
-    "解除の方法は、「設定 → 自分の名前 → 探す → オフ」の操作を行ったうえで、Apple ID からサインアウトすることです。パスワードが必要なため、忘れている場合は先にリセットしておきます。",
     "すでに発送した端末や、画面が割れて操作できない端末は、別の端末のブラウザから iCloud.com にサインインし、「探す」のデバイス一覧から「アカウントから削除」すれば遠隔で解除できるのが一般的です。",
     "Android にも同じ目的の機能（端末保護機能：FRP）があり、Google アカウントを端末から削除してから初期化しないと、次の持ち主がセットアップできません。仕組みは異なりますが、アカウントを外してから初期化するという手順は共通です。",
   ];
@@ -299,7 +299,7 @@ export default function ActivationLockGuidePage() {
         <section className="mt-14">
           <h2 className="section-title mb-2">アクティベーションロックとは何か</h2>
           <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
-            アクティベーションロックは、Apple の「探す」（旧「iPhone を探す」）をオンにすると自動的に有効になる機能です。端末と Apple ID の組み合わせが Apple のサーバー側に記録され、初期化後の初期設定でその Apple ID のパスワードを入力しない限り、端末を使い始めることができません。盗難対策として有効な一方で、持ち主自身が解除しない限り、ほかの誰も解除できない機能でもあります。
+            アクティベーションロックは、Apple の「探す」（旧「iPhone を探す」）をオンにすると自動的に有効になる機能です。端末と Apple ID の組み合わせが Apple のサーバー側に記録され、初期化後の初期設定でその Apple ID のパスワードを入力しない限り、端末を使い始めることができません。解除できるのは、原則として持ち主だけです。持ち主のアカウントが分からない場合は、購入証明書があれば Apple にサポートをリクエストできます。
           </p>
           <div className="overflow-x-auto border border-chalk-line">
             <table className="spec-table">
