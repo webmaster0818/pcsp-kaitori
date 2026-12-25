@@ -11,6 +11,9 @@ const DESC =
 const PATH = "/guide/carrier-shitadori/";
 const PAGE_DATE = "2026-09-23";
 const PAGE_DATE_LABEL = "2026年9月23日";
+const MODIFIED = "2026-12-25";
+/** ソフトバンク・楽天モバイルだけを公式と再照合した日 */
+const RECHECK_LABEL = "2026年12月25日";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -24,7 +27,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: MODIFIED,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -129,7 +132,7 @@ export default function CarrierShitadoriGuidePage() {
     {
       label: "楽天モバイル",
       value:
-        "下取り不可製品として、下取り対象外の製品、各種ロック（スクリーン、アクティベーション、おサイフケータイを含む）の解除が行われていない製品、刻印がある製品、改造品、盗難紛失品、ネットワーク利用制限該当品などが挙げられています。該当する場合は下取り不成立となり返送されます。「電源が入らない」場合の明示的な取り扱いは、公式では確認できませんでした。",
+        "下取り不可製品として、下取り対象外の製品、各種ロック（スクリーン、アクティベーション、おサイフケータイを含む）の解除が行われていない製品、刻印がある製品、改造品、盗難紛失品、ネットワーク利用制限該当品などが挙げられています。電源をオンにし、入れたままの状態にできない製品と、製品を探す機能が有効なままの製品も不可です。該当する場合は査定価格が0円となり、下取り不成立で返送されます。",
     },
   ];
 
@@ -198,7 +201,7 @@ export default function CarrierShitadoriGuidePage() {
     {
       label: "楽天モバイル",
       value:
-        "引取り日時を予約したうえで、下取り申し込み日から14日以内に製品を配達員に渡す必要があります。14日以内に到着しなかった場合は、申し込み時の下取り価格から変更となること、あるいは下取り不可として返却されることがあります。",
+        "引取り日時を予約したうえで、下取り申し込み日から14日以内に製品を配達員に渡す必要があります。14日以内に到着しなかった場合は、申し込み時の下取り価格から変更となること、あるいは下取り不可として返却されることがあります。査定は製品の到着後7日程度ですが、2026年12月25日（金）〜2027年1月3日（日）は、倉庫作業の一部停止により通常より時間がかかると案内しています（2026年12月18日のお知らせ）。製品の受け取りは通常どおりです。",
     },
   ];
 
@@ -240,7 +243,7 @@ export default function CarrierShitadoriGuidePage() {
     },
     {
       q: "端末を渡した後でキャンセルできますか？",
-      a: "記載は各社で同じではありません。ソフトバンクは、良品でないと査定された場合でもキャンセルや返却はできず、申し込み時に減額基準に該当した場合の返却を申し出たときのみ返却するとしています。ドコモは不備がある場合や条件を満たさない場合に返送、auは対象機種以外や故障・水濡れ反応が見受けられた場合に返却、楽天モバイルは下取り不成立の場合に返送と記載しています。詳細は各社の窓口にご確認ください。",
+      a: "記載は各社で同じではありません。ソフトバンクは、良品でないと査定された場合でもキャンセルや返却はできず、申し込み時に減額基準に該当した場合の返却を申し出たときのみ返却するとしています。ドコモは不備がある場合や条件を満たさない場合に返送、auは対象機種以外や故障・水濡れ反応が見受けられた場合に返却、楽天モバイルは、申し込みのキャンセルを当日の23:59までとし、査定額が見積もりを下回った場合は、申し込み時に「下回る場合も承諾する」に同意していなければ着払いで返却、0円の査定は同社の負担で返送としています。詳細は各社の窓口にご確認ください。",
     },
   ];
 
@@ -311,7 +314,7 @@ export default function CarrierShitadoriGuidePage() {
           なお、<strong className="font-display text-steel-900">本ページでは機種別の下取り価格を掲載しておりません</strong>。下取り価格は機種・状態・時期によって変わり、各社が公式の対象機種一覧で個別に公開しているためです。本ページでは、価格を確認する前に把握しておくべき仕組みと条件を整理しています。
         </p>
         <p className="mt-4 text-xs text-steel-500">
-          確認日：{PAGE_DATE_LABEL}（各社公式サイトの記載にもとづく）
+          確認日：{PAGE_DATE_LABEL}（各社公式サイトの記載にもとづく）。ソフトバンクと楽天モバイルは{RECHECK_LABEL}に再確認
         </p>
 
         {/* 結論先出し */}
@@ -348,7 +351,7 @@ export default function CarrierShitadoriGuidePage() {
         ))}
 
         <p className="mt-4 text-xs leading-loose text-steel-500">
-          ※ 上記7項目はすべて各社公式サイトの記載にもとづくもので、{PAGE_DATE_LABEL}に確認しました。「公式では確認できず」は、確認範囲の公式ページで該当する記載を見つけられなかったことを示します。記載がないことと条件が存在しないことは同じではありません。判断に迷う項目は各社の窓口にご確認ください。
+          ※ 上記7項目はすべて各社公式サイトの記載にもとづくもので、{PAGE_DATE_LABEL}に確認しました（ソフトバンクと楽天モバイルは{RECHECK_LABEL}に再確認）。「公式では確認できず」は、確認範囲の公式ページで該当する記載を見つけられなかったことを示します。記載がないことと条件が存在しないことは同じではありません。判断に迷う項目は各社の窓口にご確認ください。
         </p>
 
         {/* 注意点 */}
@@ -410,7 +413,7 @@ export default function CarrierShitadoriGuidePage() {
         <section className="mt-14">
           <h2 className="section-title mb-4">確認した公式ページ</h2>
           <p className="mb-4 max-w-3xl text-sm leading-loose text-steel-600">
-            本ページの各社の記載は、次の公式ページを{PAGE_DATE_LABEL}に確認したものです。条件は変更される場合があるため、申し込みの前に各社の公式ページで最新の内容をご確認ください。
+            本ページの各社の記載は、次の公式ページを{PAGE_DATE_LABEL}に確認したものです（ソフトバンクと楽天モバイルは{RECHECK_LABEL}に再確認）。条件は変更される場合があるため、申し込みの前に各社の公式ページで最新の内容をご確認ください。
           </p>
           <div className="overflow-x-auto border border-chalk-line">
             <table className="spec-table">
@@ -429,7 +432,7 @@ export default function CarrierShitadoriGuidePage() {
                 </tr>
                 <tr>
                   <th className="w-32 md:w-40">楽天モバイル</th>
-                  <td>スマホ下取りサービス（network.mobile.rakuten.co.jp のサービス案内ページおよびFAQ）</td>
+                  <td>スマホ下取りサービス（network.mobile.rakuten.co.jp のサービス案内ページおよびFAQ、2026年12月18日のお知らせ「年末年始の対応について」）</td>
                 </tr>
               </tbody>
             </table>

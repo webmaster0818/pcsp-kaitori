@@ -23,7 +23,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PUBLISHED,
-  dateModified: PUBLISHED,
+  dateModified: "2026-12-25",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -103,7 +103,7 @@ export default function HoujinLeaseShisanChuiPage() {
     {
       label: "取得価額による扱いの違い",
       value:
-        "取得価額の水準によって、資産として計上するのか、取得した期に費用として処理しているのかが異なります。どの扱いになっているかは自社の会計方針と取得時の処理によるため、当サイトでは判断できません。経理部門にご確認ください。",
+        "法人税では、取得価額が10万円未満の資産は使い始めた事業年度に全額を損金にでき、20万円未満の資産は3年間で償却する方法（一括償却資産）を選べます。青色申告をする中小企業者等には、40万円未満（2026年3月31日までに取得したものは30万円未満）の資産を、年間の合計300万円まで取得価額の全額を損金にできる特例があります（いずれも貸付用などの例外あり）。どの方法で処理した端末かによって台帳での扱いが変わるため、手放す前に経理部門へご確認ください。",
     },
     {
       label: "除却と売却の違い",
@@ -293,6 +293,8 @@ export default function HoujinLeaseShisanChuiPage() {
             </table>
           </div>
           <p className="mt-3 text-xs text-steel-500">
+            出典：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5403.htm" rel="noopener" target="_blank" className="underline">国税庁 No.5403 少額の減価償却資産になるかどうかの判定の例示</a>／<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5408.htm" rel="noopener" target="_blank" className="underline">国税庁 No.5408 中小企業者等の少額減価償却資産の取得価額の損金算入の特例</a>（2026年12月25日確認）
+            <br />
             ※ 会計処理・税務上の扱いは会計方針により異なります。当サイトは具体的な処理方法を示すものではありません。経理部門・顧問税理士にご確認ください。
           </p>
         </section>

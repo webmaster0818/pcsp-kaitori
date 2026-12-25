@@ -28,8 +28,8 @@ export default function PcPage() {
         columns: ["売り方", "向いている場合", "送料・費用", "支払い", "掲載社"],
         rows: [
           {
-            cells: ["店頭買取", "その日に現金を受け取りたい。持ち運べる大きさである", "送料はかからない", "ハードオフは予約不要で即日現金化、ツクモは現金で精算（混雑などで当日に支払えない場合がある）"],
-            links: [{ href: "/kaitori/hardoff/", label: "ハードオフ" }, { href: "/kaitori/tsukumo-kaitori/", label: "ツクモ" }, { href: "/guide/pc-mochikomi/", label: "持ち込み買取の比較" }],
+            cells: ["店頭買取", "その日に現金を受け取りたい。持ち運べる大きさである", "送料はかからない", "ハードオフは予約不要で即日現金化、ドスパラはその場で現金払い（混雑などで後日の対応になる場合がある）、ツクモは現金で精算（混雑などで当日に支払えない場合がある）"],
+            links: [{ href: "/kaitori/hardoff/", label: "ハードオフ" }, { href: "/kaitori/dospara-kaitori/", label: "ドスパラ" }, { href: "/kaitori/tsukumo-kaitori/", label: "ツクモ" }, { href: "/guide/pc-mochikomi/", label: "持ち込み買取の比較" }],
           },
           {
             cells: ["宅配買取", "近くに店がない。自宅から送りたい", "高く売れるドットコムは送料も返送料も無料。PC WRAPは査定額3,001円以上なら送料無料。ツクモと買取けんさく君は送料が利用者負担", "PC WRAPは商品到着後の翌営業日、ハードオフは契約成立後2〜4営業日"],
@@ -46,7 +46,7 @@ export default function PcPage() {
         ],
         note: <>
           ※ 各社の公式サイトの記載の要約です（確認日と出典は各社のページに記載）。
-          {dospara?.intakeStop && <>ドスパラは買取の新規受付を停止しているため、表に含めていません（{jaDate(dospara.checked)}公式確認。<Link href="/kaitori/dospara-kaitori/" className="text-vermilion underline underline-offset-4">ドスパラ中古買取</Link>）。</>}
+          {dospara?.intakeStop && <>ドスパラは宅配買取の申し込みを停止しているため、宅配買取の行に含めていません。店頭買取は受け付けています（{jaDate(dospara.checked)}公式確認。<Link href="/kaitori/dospara-kaitori/" className="text-vermilion underline underline-offset-4">ドスパラ中古買取</Link>）。</>}
         </>,
       }}
       h1="パソコンの売り方｜店頭・宅配・出張・下取りの比較と、Windows PC・ノートPCの買取条件"

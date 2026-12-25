@@ -79,7 +79,7 @@ export interface Company {
     heading: string;
     points: string[];
     short: string;
-    /** 買取の新規受付そのものを止めている場合に true（DosparaStopNote の表示条件） */
+    /** 宅配買取の申し込みを止めている場合に true（店頭買取は受付中）（DosparaStopNote の表示条件） */
     intakeStop?: boolean;
     sources: { label: string; url: string }[];
   } | null;

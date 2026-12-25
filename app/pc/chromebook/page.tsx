@@ -196,7 +196,7 @@ export default function ChromebookPage() {
           </div>
           {stop?.intakeStop && (
             <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">
-              ドスパラは、Chromebook 以外の品目も含めて、買取の新規受付を停止しています（{jaDate(stop.checked)}公式確認）。
+              ドスパラは、Chromebook 以外の品目も含めて、宅配買取の申し込みを停止しています（{jaDate(stop.checked)}公式確認。店頭買取は受付中）。
             </p>
           )}
           <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-800">

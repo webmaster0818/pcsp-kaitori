@@ -21,7 +21,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PUBLISHED_DATE,
-  dateModified: PUBLISHED_DATE,
+  dateModified: "2026-12-25",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -79,8 +79,8 @@ export default function DataShokyoGuidePage() {
       d: "モバイル Suica・iD・QUICPay・楽天 Edy・nanaco・WAON などは、アプリ側で「機種変更」の手続きを先に行い、残高をサーバーに預ける形にします。この手続きをしないまま初期化すると残高の取り戻しに時間がかかることがあります。詳細は後述します。",
     },
     {
-      t: "画面ロック（PIN・パターン・指紋・顔）を解除しておく",
-      d: "Googleアカウントの削除やリセットにはロック解除が求められます。また、画面ロックが残ったまま初期化しても Google の端末保護機能（FRP）が有効なままになることがあるため、先に設定 → セキュリティから画面ロックを「なし」にしておくと安全です。",
+      t: "画面ロックのPIN・パターン・パスワードを確認しておく",
+      d: "設定から初期化する際は、画面ロックの解除に使うPIN・パターン・パスワードの入力を求められます。Google の端末保護機能（FRP）は、次の工程で端末から Google アカウントを削除すると無効になります。Google アカウントのパスワードを再設定した直後は、24時間待ってから初期化するよう Google が案内しています。",
     },
     {
       t: "Googleアカウントを端末から削除する",
@@ -107,7 +107,7 @@ export default function DataShokyoGuidePage() {
     },
     {
       t: "「このPCを初期状態に戻す」→「すべて削除」→「ドライブのクリーニング」",
-      d: "設定 → 「システム」→「回復」→「このPCを初期状態に戻す」→「すべて削除」の順に進みます。Windows の再インストール方法を選んだあとの「追加の設定」で「設定の変更」を開き、「データのクリーニングを実行しますか？」を「はい」にします。単なる「ファイルの削除」は復元される可能性が残るため、手放す前提では「ドライブのクリーニング」を選ぶのが一般的です。所要時間は数時間になることもあるので、電源に接続した状態で実行してください。Windows 10 と 11 で文言が多少異なります。",
+      d: "設定 → 「システム」→「回復」→「このPCを初期状態に戻す」→「すべて削除」の順に進みます。Windows の再インストール方法を選んだあとの「追加の設定」で「設定の変更」を開き、「データの消去」を有効にします。ファイルの削除に加えてドライブも消去する設定で、Microsoft は PC を販売・寄付・リサイクルする場合に使うよう案内しています。本ページの「ドライブのクリーニング」は、この設定を指します。単なる「ファイルの削除」は復元される可能性が残るため、手放す前提では「ドライブのクリーニング」を選ぶのが一般的です。所要時間は数時間になることもあるので、電源に接続した状態で実行してください。Windows 10 と 11 で文言が多少異なります。",
     },
     {
       t: "Microsoft アカウントの「デバイス」から端末を削除する",
@@ -181,7 +181,7 @@ export default function DataShokyoGuidePage() {
     { item: "Apple Watch のペアリングを解除した", os: "iPhone" },
     { item: "「探す」をオフにして Apple ID からサインアウトした", os: "iPhone・iPad・Mac" },
     { item: "Google アカウント（メーカーアカウントも）を端末から削除した", os: "Android" },
-    { item: "画面ロックを解除した", os: "Android" },
+    { item: "画面ロックのPIN・パターン・パスワードを確認した", os: "Android" },
     { item: "BitLocker の状態を確認し、回復キーを控えた", os: "Windows" },
     { item: "ライセンス認証の解除（Microsoft 365・Adobe など）", os: "PC・Mac" },
     { item: "初期化を実行した（Windows は「ドライブのクリーニング」あり）", os: "共通" },
@@ -230,6 +230,13 @@ export default function DataShokyoGuidePage() {
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           スマホや PC を買取に出す際は、査定額とあわせてデータの扱いにも注意が必要です。写真・連絡先・決済情報・パスワードが入った端末を第三者に渡す以上、「初期化した」だけでは足りない工程がいくつかあります。本ページでは、バックアップからアカウントの解除、OS 別の初期化、SIM・SD カードの取り出し、おサイフケータイや認証アプリの移行までを、一般的な手順として順にご説明します。機種・OS バージョンにより名称や手順が異なるため、ご不明な点は各メーカーのサポートページでお使いの機種の表記をご確認ください。
+        </p>
+        <p className="mt-3 max-w-3xl text-xs leading-relaxed text-steel-500">
+          Android の初期化と端末保護、Windows の「データの消去」の出典：
+          <a href="https://support.google.com/android/answer/6088915?hl=ja" rel="noopener" target="_blank" className="underline">Google「Android デバイスを出荷時の設定にリセットする」</a>
+          ／<a href="https://support.google.com/android/answer/9459346?hl=ja" rel="noopener" target="_blank" className="underline">Google「他人に無断で使用されないようにデバイスを保護する」</a>
+          ／<a href="https://support.microsoft.com/ja-jp/windows/experience/backup-recovery/reset-your-pc" rel="noopener" target="_blank" className="underline">Microsoft「PC を初期状態に戻す」</a>
+          （2026年12月25日確認）
         </p>
 
         {/* 冒頭の要点 */}
