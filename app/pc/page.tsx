@@ -120,6 +120,7 @@ export default function PcPage() {
         { href: "/pc/dell/", label: "DELL（デル）の買取", desc: "買取店ごとの対象の記載とゲオの検索結果、回収の窓口" },
         { href: "/pc/hp/", label: "HPパソコンの買取", desc: "買取店ごとの対象の記載とゲオの検索結果23件の内訳、日本HPの回収" },
         { href: "/pc/asus/", label: "ASUS（エイスース）の買取", desc: "ゲオの検索結果291件の内訳とパソコンの対象の記載、ASUSの回収" },
+        { href: "/pc/fujitsu/", label: "富士通パソコン（FMV・LIFEBOOK）の買取", desc: "対象に挙げる2社の条件と、富士通の回収窓口" },
         { href: "/pc/dynabook/", label: "dynabook（ダイナブック）の買取", desc: "買取店の「東芝」の記載とdynabookリサイクルセンターの回収" },
         { href: "/pc/mouse-computer/", label: "マウスコンピューターの買取・下取り", desc: "公式の下取りサービスの条件と家庭系パソコンの回収" },
         { href: "/guide/furui-pc/", label: "古いパソコンの買取", desc: "CPUの世代・OS・製造年の条件を5社の公式ページで比較" },

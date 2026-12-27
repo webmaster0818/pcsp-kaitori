@@ -229,6 +229,11 @@ const related = [
     "desc": "買取店の「東芝」の記載とdynabookリサイクルセンターの回収"
   },
   {
+    "href": "/pc/fujitsu/",
+    "label": "富士通パソコンの買取",
+    "desc": "対象に挙げる2社の条件と富士通の回収窓口"
+  },
+  {
     "href": "/pc/lenovo/",
     "label": "Lenovo（レノボ）の買取",
     "desc": "PCの受付状況とタブレットの価格一覧の内訳"
