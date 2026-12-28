@@ -60,7 +60,7 @@ const SRC: Record<string, { label: string; url: string }> = {
   },
   "mark": {
     "label": "パソコン3R推進協会「PCリサイクルマークについて」",
-    "url": "https://www.pc3r.jp/home/pcrecycle_mark.html"
+    "url": "https://www.pc3r.jp/"
   }
 };
 

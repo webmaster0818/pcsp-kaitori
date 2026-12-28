@@ -47,7 +47,7 @@ const SRC: Record<string, { label: string; url: string }> = {
   },
   "pl": {
     "label": "パソコン3R推進協会「メーカー等受付窓口一覧」",
-    "url": "https://www.pc3r.jp/home/partner_list.html"
+    "url": "https://www.pc3r.jp/"
   },
   "ms": {
     "label": "Microsoft Learn「Windows 10 Home and Pro」ライフサイクル",
