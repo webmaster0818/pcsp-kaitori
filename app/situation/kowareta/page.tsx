@@ -22,7 +22,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PUBLISHED_DATE,
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-30",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -148,7 +148,7 @@ export default function KowaretaSituationPage() {
     },
     {
       t: "暗号化の有無による違い",
-      d: "近年のiPhoneやAndroidはストレージが標準で暗号化されており、パスコードなしで内容を取り出すことは難しいとされています。一方、古いWindows PCなどでBitLockerや同等の暗号化を有効にしていない場合、ストレージを取り出して別のPCに接続すれば読める可能性があります。特にPCの場合は、遠隔削除ができない点も含めて慎重な判断が必要です。",
+      d: "Android 6以上のスマホは、保存したデータが自動で暗号化され、画面ロックを解除したときに読める状態に戻ります。画面ロックを設定していない端末では、この保護に頼れません。一方、古いWindows PCなどでBitLockerや同等の暗号化を有効にしていない場合、ストレージを取り出して別のPCに接続すれば読める可能性があります。特にPCの場合は、遠隔削除ができない点も含めて慎重な判断が必要です。",
     },
     {
       t: "業者のデータ消去ポリシーの確認",
@@ -340,6 +340,9 @@ export default function KowaretaSituationPage() {
               </div>
             ))}
           </div>
+          <p className="mt-3 text-xs leading-loose text-steel-500">
+            Androidの暗号化についての出典：<a href="https://www.android.com/intl/ja_jp/articles/343/" className="underline" rel="nofollow noopener" target="_blank">Android公式「Android スマホの暗号化とは？」</a>（2026年12月30日確認・当サイトで要約）。
+          </p>
         </section>
 
         {/* 処分先 */}

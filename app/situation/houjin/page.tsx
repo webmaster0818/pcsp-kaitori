@@ -39,7 +39,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PUBLISHED_DATE,
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-30",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -113,7 +113,7 @@ export default function HoujinSituationPage() {
     },
     {
       t: "Apple Business Manager・自動デバイス登録",
-      d: "Apple Business Manager（ABM）に登録されたiPhone・iPad・Macは、初期化しても組織に紐づいた状態で再登録される仕組みです。売却前にABMの管理者が端末を組織から「リリース」する必要があるとされています。リリースは取り消せない操作のため、台帳と照合してから実行します。",
+      d: "Apple Business Manager（ABM）を使っている会社では、売却する端末の登録が残っていないかを、初期化の前にABMの管理者が確かめます。登録を外す方法と、外した後に元へ戻せるかどうかは、Appleの管理者向けの案内で確認し、台帳と照合してから実行してください。",
     },
     {
       t: "Activation Lock（「探す」）の組織アカウント解除",
@@ -136,7 +136,7 @@ export default function HoujinSituationPage() {
     },
     {
       t: "補助金・助成金で購入した機器",
-      d: "補助金で取得した機器には、一定期間の処分制限（財産処分の制限）が付されることがあるとされています。対象の機器を売却する場合は、交付元の規程で処分の手続きが必要かどうかを確認します。",
+      d: "国の補助金で取得し、政令で定める財産にあたる機器は、交付の目的に反して売却などをする前に、大臣などの承認が必要です（補助金適正化法第22条）。対象になる機器と制限の期間は補助金ごとに異なるため、交付元に確認してから売却します。",
     },
   ];
 
@@ -216,7 +216,7 @@ export default function HoujinSituationPage() {
     },
     {
       q: "MDMの登録を解除しないまま送ってしまうとどうなりますか？",
-      a: "初期化後も端末が組織の管理下に戻る設定になっていることがあり、買取業者側で再利用できないため、買取不可や差し戻し、減額の原因になるとされています。Apple Business Managerに登録されたApple製品は、管理者が組織から端末をリリースしないと同様の状態が続きます。送付前に管理コンソールで登録解除を済ませてください。",
+      a: "初期化後も端末が組織の管理下に戻る設定になっていることがあります。買い取れるか、返送されるかは店の規定によります。Apple Business Managerを使っている場合は、そちらの登録も確認します。送付前に管理コンソールで登録解除を済ませてください。",
     },
     {
       q: "リースが満了した端末は売却できますか？",
@@ -441,6 +441,9 @@ export default function HoujinSituationPage() {
               </div>
             ))}
           </div>
+          <p className="mt-3 text-xs leading-loose text-steel-500">
+            補助金で取得した機器についての出典：<a href="https://www.mhlw.go.jp/topics/2020/12/dl/tpr021228-1a.pdf" className="underline" rel="nofollow noopener" target="_blank">厚生労働省「厚生労働省所管一般会計補助金等に係る財産処分について」（PDF）</a>（2026年12月30日確認・当サイトで要約）。ほかの省庁や自治体の補助金は、それぞれの決まりを確認してください。
+          </p>
           <p className="mt-4 max-w-3xl text-sm leading-loose text-steel-600">
             所有権による仕分け方法、契約書の確認箇所、資産計上された端末について経理部門と相談すべき項目は、
             <Link href="/situation/houjin/lease-shisan-chui/" className="text-vermilion underline underline-offset-4">リース品・資産計上した端末を手放す際の注意点</Link>

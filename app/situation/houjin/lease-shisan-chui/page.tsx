@@ -23,7 +23,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PUBLISHED,
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-30",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -62,7 +62,7 @@ export default function HoujinLeaseShisanChuiPage() {
     {
       label: "補助金・助成金で取得した機器",
       value:
-        "取得の経緯によっては、処分の際に交付元への手続きが必要になる場合があるとされています。該当する可能性のある機器がある場合は、交付決定の書類や交付元の規程を確認し、手続きの要否を交付元に問い合わせてください。",
+        "国の補助金で取得し、政令で定める財産にあたる機器は、交付の目的に反して売却などをする前に、大臣などの承認が必要です（補助金適正化法第22条）。該当する可能性のある機器がある場合は、交付決定の書類や交付元の規程を確認し、手続きの要否を交付元に問い合わせてください。",
     },
     {
       label: "従業員の私物（BYOD）",
@@ -186,7 +186,7 @@ export default function HoujinLeaseShisanChuiPage() {
     },
     {
       q: "補助金で買ったPCを売ってもよいですか。",
-      a: "補助金で取得した機器には、処分に関する手続きが定められている場合があるとされています。該当するかどうかは交付の条件によるため、交付決定の書類と交付元の規程を確認し、必要に応じて交付元にお問い合わせください。当サイトでは可否を判断することはできません。",
+      a: "国の補助金で取得し、政令で定める財産にあたる機器は、承認を受けないまま、交付の目的に反して売ることはできません（補助金適正化法第22条・2026年12月30日確認）。該当するかどうかは交付の条件によるため、交付決定の書類と交付元の規程を確認し、必要に応じて交付元にお問い合わせください。当サイトでは可否を判断することはできません。",
     },
     {
       q: "売却した代金はどう処理すればよいですか。",
@@ -293,7 +293,7 @@ export default function HoujinLeaseShisanChuiPage() {
             </table>
           </div>
           <p className="mt-3 text-xs text-steel-500">
-            出典：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5403.htm" rel="noopener" target="_blank" className="underline">国税庁 No.5403 少額の減価償却資産になるかどうかの判定の例示</a>／<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5408.htm" rel="noopener" target="_blank" className="underline">国税庁 No.5408 中小企業者等の少額減価償却資産の取得価額の損金算入の特例</a>（2026年12月25日確認）
+            出典：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5403.htm" rel="noopener" target="_blank" className="underline">国税庁 No.5403 少額の減価償却資産になるかどうかの判定の例示</a>／<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5408.htm" rel="noopener" target="_blank" className="underline">国税庁 No.5408 中小企業者等の少額減価償却資産の取得価額の損金算入の特例</a>（2026年12月25日確認）／<a href="https://www.mhlw.go.jp/topics/2020/12/dl/tpr021228-1a.pdf" className="underline" rel="nofollow noopener" target="_blank">厚生労働省「厚生労働省所管一般会計補助金等に係る財産処分について」（PDF）</a>（2026年12月30日確認）。いずれも当サイトで要約
             <br />
             ※ 会計処理・税務上の扱いは会計方針により異なります。当サイトは具体的な処理方法を示すものではありません。経理部門・顧問税理士にご確認ください。
           </p>
