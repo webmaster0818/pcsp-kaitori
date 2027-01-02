@@ -22,7 +22,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-22",
-  dateModified: "2026-12-22",
+  dateModified: "2027-01-02",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -179,7 +179,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "このページにXperia 10 IIIの買取金額は載っていますか？",
-    "a": "載せていません。各買取店の公式の価格表で、ドコモ版の型番SO-52Bと一致する行を確かめてください。"
+    "a": "買取金額は時期と端末の状態で変わるため、このページでは型番と仕様、申し込み前の確認事項を扱っています。金額は、各社の公式の価格表でドコモ版の型番SO-52Bの行をご確認ください。"
   },
   {
     "q": "Xperia 10 IIIは5Gで使えますか？",
@@ -323,7 +323,7 @@ export default function Page() {
           Xperia 10 IIIの買取｜ドコモ版SO-52Bの仕様と、5G非対応の10 IIとの違い
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          {"Xperia 10 IIIのドコモ版は型番SO-52Bで、発売日は2021年6月18日です。NTTドコモは故障修理受付とソフトウェアアップデートの配信を終えています。一つ前のXperia 10 II（SO-41A）は5G非対応ですが、SO-52Bはドコモの仕様表で5G対応となっており、申し込みでは世代と型番を取り違えないことが大切です。本ページはNTTドコモの公式ページを2026年12月22日に開いて確かめた内容で、買取店の金額は載せていません。"}
+          {"Xperia 10 IIIのドコモ版は型番SO-52Bで、発売日は2021年6月18日です。NTTドコモは故障修理受付とソフトウェアアップデートの配信を終えています。一つ前のXperia 10 II（SO-41A）は5G非対応ですが、SO-52Bはドコモの仕様表で5G対応となっており、申し込みでは世代と型番を取り違えないことが大切です。本ページはNTTドコモの公式ページを2026年12月22日に開いて確かめた内容です。買取金額は各社の公式の価格表でご確認ください。"}
         </p>
 
         {sections.map((s, i) =>

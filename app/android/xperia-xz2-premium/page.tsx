@@ -22,7 +22,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-22",
-  dateModified: "2026-12-22",
+  dateModified: "2027-01-02",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -188,7 +188,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "Xperia XZ2 Premiumの買取価格はこのページで分かりますか？",
-    "a": "このページには買取店の金額を載せていません。各社の公式の価格表で、ドコモ版の型番SO-04Kの行を選んでください。"
+    "a": "買取金額は時期と端末の状態で変わるため、このページでは型番と仕様、申し込み前の確認事項を扱っています。金額は、各社の公式の価格表でドコモ版の型番SO-04Kの行をご確認ください。"
   },
   {
     "q": "Xperia XZ2 PremiumとXperia XZ2はどう見分けますか？",

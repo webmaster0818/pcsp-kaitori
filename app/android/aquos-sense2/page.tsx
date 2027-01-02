@@ -22,7 +22,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-22",
-  dateModified: "2026-12-22",
+  dateModified: "2027-01-02",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -190,7 +190,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "AQUOS sense2の買取価格はこのページにありますか？",
-    "a": "このページには買取店の金額を載せていません。各社の公式の価格表で、ドコモ版の型番SH-01Lと一致する行をご確認ください。"
+    "a": "買取金額は時期と端末の状態で変わるため、このページでは型番と仕様、申し込み前の確認事項を扱っています。金額は、各社の公式の価格表でドコモ版の型番SH-01Lの行をご確認ください。"
   },
   {
     "q": "AQUOS sense2はAndroid 10にできますか？",

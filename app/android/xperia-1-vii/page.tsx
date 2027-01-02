@@ -22,7 +22,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-12-22",
-  dateModified: "2026-12-22",
+  dateModified: "2027-01-02",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -267,7 +267,7 @@ const sections: Sec[] = [
 const faqs = [
   {
     "q": "Xperia 1 VIIの買取価格はこのページで確認できますか？",
-    "a": "買取店の金額は載せていません。各社の公式の価格表で、ドコモ版の型番SO-51Fが一致する行をご確認ください。"
+    "a": "買取金額は時期と端末の状態で変わるため、このページでは型番と仕様、申し込み前の確認事項を扱っています。金額は、各社の公式の価格表でドコモ版の型番SO-51Fの行をご確認ください。"
   },
   {
     "q": "無償交換の対象かどうかはどう調べますか？",
